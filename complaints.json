@@ -1795103,8 +1795103,8 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Improper use of body-worn camera",
     "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "nypd_disposition": "APU Command Discipline B",
+    "penalty_desc": "Forfeit vacation 6 days / Command Discipline B"
   },
   {
     "officer_id": "952439",
@@ -1795113,8 +1795113,8 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Property damaged",
     "board_disposition": "Substantiated (Command Discipline B)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "nypd_disposition": "APU Command Discipline B",
+    "penalty_desc": "Forfeit vacation 6 days / Command Discipline B"
   },
   {
     "officer_id": "952439",
@@ -1795123,8 +1795123,8 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Search of Premises",
     "board_disposition": "Substantiated (Command Discipline B)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "nypd_disposition": "APU Command Discipline B",
+    "penalty_desc": "Forfeit vacation 6 days / Command Discipline B"
   },
   {
     "officer_id": "952439",
@@ -1795141,8 +1795141,8 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Vehicle search",
     "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "nypd_disposition": "APU Command Discipline B",
+    "penalty_desc": "Forfeit vacation 6 days / Command Discipline B"
   },
   {
     "officer_id": "955616",
@@ -1987172,8 +1987172,8 @@
     "fado_type": "Offensive Language",
     "allegation": "Disability",
     "board_disposition": "Substantiated (Charges)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "nypd_disposition": "APU Guilty",
+    "penalty_desc": "Forfeit vacation 1 days / Command Discipline A"
   },
   {
     "officer_id": "966005",
@@ -1998405,8 +1998405,8 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Failure to Explain",
     "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "nypd_disposition": "APU Guilty",
+    "penalty_desc": "Forfeit vacation 6 days / Command Discipline B"
   },
   {
     "officer_id": "953298",
@@ -1998415,8 +1998415,8 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Failure to provide RTKA card",
     "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "nypd_disposition": "APU Guilty",
+    "penalty_desc": "Forfeit vacation 6 days / Command Discipline B"
   },
   {
     "officer_id": "953298",
@@ -1998425,8 +1998425,8 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Frisk",
     "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "nypd_disposition": "APU Guilty",
+    "penalty_desc": "Forfeit vacation 6 days / Command Discipline B"
   },
   {
     "officer_id": "953298",
@@ -1998435,8 +1998435,8 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Stop",
     "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "nypd_disposition": "APU Guilty",
+    "penalty_desc": "Forfeit vacation 6 days / Command Discipline B"
   },
   {
     "officer_id": "959508",
@@ -1998445,8 +1998445,8 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Failure to Explain",
     "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "nypd_disposition": "APU Guilty",
+    "penalty_desc": "Forfeit vacation 8 days / Command Discipline B"
   },
   {
     "officer_id": "959508",
@@ -1998455,8 +1998455,8 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Stop",
     "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "nypd_disposition": "APU Guilty",
+    "penalty_desc": "Forfeit vacation 8 days / Command Discipline B"
   },
   {
     "officer_id": "959508",
@@ -1998465,8 +1998465,8 @@
     "fado_type": "Force",
     "allegation": "Physical force",
     "board_disposition": "Substantiated (Charges)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "nypd_disposition": "APU Guilty",
+    "penalty_desc": "Forfeit vacation 8 days / Command Discipline B"
   },
   {
     "officer_id": "970616",
@@ -2027605,8 +2027605,8 @@
     "fado_type": "Force",
     "allegation": "Nonlethal restraining device",
     "board_disposition": "Substantiated (Charges)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "nypd_disposition": "APU Guilty",
+    "penalty_desc": "Forfeit vacation 5 days / Command Discipline A"
   },
   {
     "officer_id": "973170",
@@ -2125234,7 +2125234,9 @@
     "complaint_date": "2025-06-04",
     "fado_type": "Abuse of Authority",
     "allegation": "Entry of Premises",
-    "board_disposition": "Substantiated (Formalized Training)"
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
   },
   {
     "officer_id": "975898",
@@ -2125242,7 +2125244,9 @@
     "complaint_date": "2025-06-04",
     "fado_type": "Abuse of Authority",
     "allegation": "Property damaged",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
   },
   {
     "officer_id": "946550",
@@ -2125714,7 +2125718,9 @@
     "complaint_date": "2025-06-08",
     "fado_type": "Abuse of Authority",
     "allegation": "Vehicle search",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
   },
   {
     "officer_id": "950589",
@@ -2181176,14 +2181182,6 @@
     "fado_type": "Force",
     "allegation": "Physical force",
     "board_disposition": "Complainant Unavailable"
-  },
-  {
-    "officer_id": "978796",
-    "complaint_id": "202608716",
-    "complaint_date": "2026-08-17",
-    "fado_type": "Abuse of Authority",
-    "allegation": "Other",
-    "board_disposition": "Closed - Pending Litigation"
   },
   {
     "officer_id": "967166",

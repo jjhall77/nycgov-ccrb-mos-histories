@@ -36728,7 +36728,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 921679,No,02/08/2001 06:12:23 PM,Travis,Pfeffer,White,Male,POM,Police Officer,073 PCT,03666,3,0
 921680,No,11/01/2022 10:17:58 AM,Gilbert,Pierrelouis,Hispanic,Male,DT1,Detective,INT CIS,06930,2,1
 921681,No,08/01/2025 12:44:45 PM,Sacha,Pierrelouis,Black,Male,DT1,Detective,P S B,05105,0,0
-921682,Yes,12/01/2026 09:03:25 AM,Oscar,Polanco,Hispanic,Male,PO,Police Officer,071 PCT,00672,4,1
+921682,Yes,12/01/2026 09:03:25 AM,Oscar,Polanco,Hispanic,Male,PO,Police Officer,071 PCT,00672,5,1
 921684,No,02/08/2001 06:12:23 PM,Gregory,Poli,White,Male,POM,Police Officer,049 PCT,04143,0,0
 921685,Yes,12/01/2026 09:03:25 AM,Susan,Porcello,White,Female,PO,Police Officer,068 PCT,31142,1,0
 921686,No,10/01/2015 01:01:34 PM,Alice,Powell,Black,Female,POF,Police Officer,049 PCT,27889,4,0
@@ -49356,7 +49356,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 936210,Yes,12/01/2026 09:03:25 AM,Chancellor,Bishop,Black,Male,LT,Lieutenant,QAS,00000,5,0
 936211,Yes,12/01/2026 09:03:25 AM,Rodolfo,Bisono,Hispanic,Male,DT2,Detective,DB MNHM,04530,4,0
 936212,No,02/02/2026 11:31:25 AM,Christopher,Bivona,White,Male,LT,Lieutenant,101 PCT,00000,0,0
-936213,No,10/05/2026 03:26:45 PM,Eric,Blake,Black,Male,DT2,Detective,PSA6 VIPER1,00261,7,0
+936213,No,10/05/2026 03:26:45 PM,Eric,Blake,Black,Male,DT2,Detective,PSA6 VIPER1,00261,8,0
 936214,Yes,12/01/2026 09:03:25 AM,Troy,Blake,Black,Male,DT3,Detective,BN GRAND LARC,00326,4,0
 936215,Yes,12/01/2026 09:03:25 AM,Kevin,Blanding,Black,Male,LT,Lieutenant,AVIATION,00000,0,0
 936216,No,09/19/2007 01:16:06 PM,Christophe,Blessington,White,Male,POM,Police Officer,050 PCT,25332,0,0
@@ -51850,7 +51850,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 938780,No,04/04/2023 11:30:11 AM,Justin,Knudsen,White,Male,CPT,Captain,094 PCT,00000,2,0
 938781,No,07/01/2025 11:12:21 AM,Joseph,Kober,White,Male,PO,Police Officer,114 PCT,01627,3,0
 938782,No,08/01/2025 12:44:45 PM,Jeremy,Kocivar,White,Male,PO,Police Officer,INS TRN,13092,0,0
-938783,Yes,12/01/2026 09:03:25 AM,Vlad,Kogan,White,Male,SGT,Sergeant,009 PCT,01999,3,0
+938783,Yes,12/01/2026 09:03:25 AM,Vlad,Kogan,White,Male,SGT,Sergeant,009 PCT,01999,4,0
 938784,No,06/01/2021 10:11:02 AM,Demetrios,Kola,White,Male,POM,Police Officer,006 PCT,07439,12,1
 938785,No,11/01/2007 02:32:55 PM,Michael,Komarnicki,White,Male,POM,Police Officer,075 PCT,17909,1,0
 938786,No,07/01/2025 11:12:21 AM,Jabez,Kong,Asian,Male,SGT,Sergeant,HWY 1,03781,8,0
@@ -52972,7 +52972,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 939948,No,06/21/2007 04:44:44 PM,Rodger,Buckle,Black,Male,POM,Police Officer,TB DT04,00120,0,0
 939949,No,09/10/2008 11:42:41 AM,Christophe,Buckley,White,Male,POM,Police Officer,010 PCT,05173,2,0
 939950,No,03/29/2013 09:33:58 AM,Donald,Buda,White,Male,POM,Police Officer,REC TNG,04022,0,0
-939951,Yes,12/01/2026 09:03:25 AM,John,Bulerin,Hispanic,Male,PO,Police Officer,PSA 1,31371,0,0
+939951,Yes,12/01/2026 09:03:25 AM,John,Bulerin,Hispanic,Male,PO,Police Officer,PSA 1,31371,1,1
 939952,No,01/02/2024 12:38:11 PM,Randolph,Burgher,Black,Male,SGT,Sergeant,TD 32,02962,5,0
 939953,No,01/16/2008 03:10:44 PM,Thomas,Burns,White,Male,POM,Police Officer,061 PCT,02359,0,0
 939955,No,02/03/2025 10:54:00 AM,Michael,Byank,White,Male,PO,Police Officer,FTS,12834,1,0
@@ -53026,7 +53026,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 940005,No,10/01/2025 03:16:06 PM,Robert,Chung,Asian,Male,SGT,Sergeant,QM SEC,02918,0,0
 940006,No,01/02/2026 12:00:15 PM,Yuriy,Chuyko,White,Male,SGT,Sergeant,JUV CRM,00880,1,0
 940007,Yes,12/01/2026 09:03:25 AM,Michael,Cillis,White,Male,PO,Police Officer,111 PCT,06160,3,0
-940008,Yes,12/01/2026 09:03:25 AM,Frank,Cinolauro,White,Male,LT SA,Lieutenant,062 PCT,00000,7,0
+940008,Yes,12/01/2026 09:03:25 AM,Frank,Cinolauro,White,Male,LT SA,Lieutenant,062 PCT,00000,8,1
 940009,No,12/01/2014 12:00:55 PM,Peter,Ciollo,White,Male,POM,Police Officer,M E L D,07834,1,0
 940010,No,04/01/2026 02:55:10 PM,Daniel,Clark,White,Male,PO,Police Officer,006 PCT,06118,2,0
 940011,No,01/04/2021 09:10:03 AM,Keisha,Clarke,Black,Female,POF,Police Officer,052 PCT,29569,1,0
@@ -53958,7 +53958,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 940992,Yes,12/01/2026 09:03:25 AM,Orlando,Colon,Hispanic,Male,DT1,Detective,P S B,03254,9,1
 940993,Yes,12/01/2026 09:03:25 AM,Steven,Colon,Hispanic,Male,DT3,Detective,043 DET,06832,1,0
 940994,No,05/01/2018 11:44:46 AM,Robert,Colucci,White,Male,POM,Police Officer,MED DIV,05766,3,0
-940995,Yes,12/01/2026 09:03:25 AM,Daniel,Conforti,White,Male,SGT,Sergeant,ESU,01237,19,0
+940995,Yes,12/01/2026 09:03:25 AM,Daniel,Conforti,White,Male,SGT,Sergeant,ESU,01237,20,0
 940996,No,11/05/2006 12:10:30 PM,Shaun,Conley,White,Male,POM,Police Officer,052 PCT,26435,0,0
 940997,No,02/22/2006 07:44:57 AM,Ezequiel,Cordero,Hispanic,Male,POM,Police Officer,P A T U,00000,0,0
 940999,No,01/02/2026 12:00:15 PM,Edgardo,Cortes,Hispanic,Male,PO,Police Officer,BX COURT,24341,0,0
@@ -54827,7 +54827,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 941902,Yes,12/01/2026 09:03:25 AM,James,Hickson,Black,Male,DT1,Detective,GVSU Z1,03899,1,0
 941903,No,09/01/2026 02:27:49 PM,Kieran,Higgins,White,Male,LT,Lieutenant,TD 30,00000,2,0
 941904,Yes,12/01/2026 09:03:25 AM,Stephen,Hillmann,White,Male,SGT DS,Sergeant,MSS TF,05359,3,2
-941905,Yes,12/01/2026 09:03:25 AM,Forrest,Hirsch,White,Male,LT SA,Lieutenant,BK COURT,00000,18,7
+941905,Yes,12/01/2026 09:03:25 AM,Forrest,Hirsch,White,Male,LT SA,Lieutenant,BK COURT,00000,19,7
 941906,No,07/01/2026 02:27:18 PM,Stephanie,Leguizamon,White,Female,PO,Police Officer,OPS DIV,19494,1,0
 941907,Yes,12/01/2026 09:03:25 AM,Andrew,Ho,Asian,Male,SGT SA,Sergeant,INT FIO PRG,05155,13,4
 941908,No,08/03/2026 03:51:12 PM,Ronald,Hobson,Black,Male,DT3,Detective,WARRSEC,03861,7,1
@@ -54979,7 +54979,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 942062,Yes,12/01/2026 09:03:25 AM,Jason,Liff,White,Male,LT SA,Lieutenant,WF MGMT & REC,00000,4,0
 942063,No,04/12/2011 01:01:59 PM,Daniel,Lillis,White,Male,POM,Police Officer,023 PCT,22620,1,0
 942064,No,12/06/2006 08:49:27 PM,Richard,Ling,Asian,Male,POM,Police Officer,P A T U,00000,0,0
-942065,No,07/01/2026 02:27:18 PM,Avery,Lippel,White,Male,PO,Police Officer,066 PCT,04095,1,0
+942065,No,07/01/2026 02:27:18 PM,Avery,Lippel,White,Male,PO,Police Officer,066 PCT,04095,2,0
 942067,Yes,12/01/2026 09:03:25 AM,Robert,Livingston,White,Male,SGT,Sergeant,SRG 1,01303,1,0
 942068,No,05/03/2016 09:42:59 AM,Besnik,Llakatura,White,Male,POM,Police Officer,120 PCT,13834,4,0
 942069,No,03/01/2024 10:12:10 AM,Shawn,Loftus,White,Male,PO,Police Officer,048 PCT,11288,6,0
@@ -56189,7 +56189,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 943346,Yes,12/01/2026 09:03:25 AM,Danielle,Hankerson,Black,Female,PO,Police Officer,028 PCT,23415,3,0
 943347,No,03/03/2025 04:59:07 PM,Brian,Hansen,White,Male,DTS,Detective,INT DIV,01060,1,0
 943348,Yes,12/01/2026 09:03:25 AM,John,Hansen,White,Male,SGT DS,Sergeant,AUTO CR,02200,11,1
-943349,Yes,12/01/2026 09:03:25 AM,Niazul,Haque,Asian,Male,SGT,Sergeant,025 PCT,01502,13,1
+943349,Yes,12/01/2026 09:03:25 AM,Niazul,Haque,Asian,Male,SGT,Sergeant,025 PCT,01502,14,1
 943350,No,02/05/2007 05:28:21 PM,Edyta,Haracz,White,Female,POF,Police Officer,P A T U,00000,0,0
 943351,Yes,12/01/2026 09:03:25 AM,Oriade,Harbor,Black,Male,DTS,Detective,MGMT ANL,05106,0,0
 943352,Yes,12/01/2026 09:03:25 AM,Bryant,Harinarain,Hispanic,Male,LT,Lieutenant,026 PCT,00000,4,3
@@ -56565,7 +56565,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 943754,No,05/01/2024 09:57:12 AM,Cal,Rolon,Hispanic,Male,DTS,Detective,FAM SUPP TEAM,06105,0,0
 943755,No,02/05/2007 05:28:21 PM,Joseph,Romano,White,Male,POM,Police Officer,P A T U,00000,0,0
 943756,Yes,12/01/2026 09:03:25 AM,Luigi,Romeo,White,Male,PO,Police Officer,MTS PCT,05859,0,0
-943757,Yes,12/01/2026 09:03:25 AM,Adan,Rosa,Hispanic,Male,SGT,Sergeant,BXS CRIME ANL,02522,6,0
+943757,Yes,12/01/2026 09:03:25 AM,Adan,Rosa,Hispanic,Male,SGT,Sergeant,BXS CRIME ANL,02522,7,0
 943758,Yes,12/01/2026 09:03:25 AM,David,Rosario,Hispanic,Male,PO,Police Officer,CRC,13511,1,0
 943759,Yes,12/01/2026 09:03:25 AM,Fidel,Rosario,Hispanic,Male,LT CD,Lieutenant,BX VICE,00000,5,2
 943760,No,02/22/2007 01:01:22 PM,Sonia,Rosario,Hispanic,Female,POF,Police Officer,P A T U,00000,0,0
@@ -58958,7 +58958,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 946248,Yes,12/01/2026 09:03:25 AM,Eduard,Shtotland,White,Male,LT,Lieutenant,CAD CAS,00000,2,1
 946249,Yes,12/01/2026 09:03:25 AM,Steven,Siciliano,White,Male,LT,Lieutenant,IAB IU 53,00000,2,0
 946250,Yes,12/01/2026 09:03:25 AM,Nurul,Siddiqui,Asian,Male,PO,Police Officer,062 PCT,17508,3,0
-946251,Yes,12/01/2026 09:03:25 AM,Marko,Sikiric,White,Male,DTS,Detective,ESU,04016,13,1
+946251,Yes,12/01/2026 09:03:25 AM,Marko,Sikiric,White,Male,DTS,Detective,ESU,04016,14,1
 946252,No,01/16/2008 03:10:44 PM,Eduardo,Silva,Hispanic,Male,POM,Police Officer,P A T U,00000,0,0
 946253,No,10/16/2009 01:34:32 PM,Jose,Silva,Hispanic,Male,POM,Police Officer,043 PCT,26407,0,0
 946254,Yes,12/01/2026 09:03:25 AM,Jiyong,Sim,Asian,Male,SGT DS,Sergeant,RTCC SMART,05377,0,0
@@ -59017,7 +59017,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 946307,No,11/01/2018 12:17:35 PM,Anil,Tageram,Hispanic,Male,POM,Police Officer,BKLN CT,00027,2,0
 946308,No,01/16/2008 03:10:44 PM,Michael,Talmadge,White,Male,POM,Police Officer,P A T U,00000,0,0
 946309,No,10/27/2010 02:39:39 PM,Kathleen,Tancredi,White,Female,POF,Police Officer,007 PCT,10318,0,0
-946310,Yes,12/01/2026 09:03:25 AM,Jesus,Tavarez,Hispanic,Male,DTS,Detective,ESU,05486,2,0
+946310,Yes,12/01/2026 09:03:25 AM,Jesus,Tavarez,Hispanic,Male,DTS,Detective,ESU,05486,3,0
 946311,No,05/27/2009 01:07:01 PM,Charles,Taylor,White,Male,POM,Police Officer,075 PCT,13476,0,0
 946312,Yes,12/01/2026 09:03:25 AM,George,Trufin,White,Male,LT,Lieutenant,BK COURT,00000,6,3
 946313,No,01/16/2008 03:10:44 PM,Sherkeyt,Taylor,Black,Female,POF,Police Officer,P A T U,00000,0,0
@@ -60905,7 +60905,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 948279,Yes,12/01/2026 09:03:25 AM,Barbara,Micyk,White,Female,PO,Police Officer,POL LAB,27297,0,0
 948280,Yes,12/01/2026 09:03:25 AM,Hammad,Syed,Asian,Male,SGT,Sergeant,STDS & ASMTS SEC,02659,4,0
 948281,No,10/16/2009 01:34:32 PM,Shamika,Thomas,Black,Female,POF,Police Officer,P A T U,27309,0,0
-948282,Yes,12/01/2026 09:03:25 AM,Max,Vasquez,Hispanic,Male,SGT,Sergeant,048 PCT,05508,5,1
+948282,Yes,12/01/2026 09:03:25 AM,Max,Vasquez,Hispanic,Male,SGT,Sergeant,048 PCT,05508,6,2
 948283,Yes,12/01/2026 09:03:25 AM,Lawrence,Wang,Asian,Male,CPT,Captain,HWY 3,00000,4,1
 948284,Yes,12/01/2026 09:03:25 AM,Randall,Yan,Asian,Male,CPT,Captain,ITSD,00000,3,0
 948285,Yes,12/01/2026 09:03:25 AM,Mobeen,Yasin,Asian,Male,DI,Deputy Inspector,CAB,00000,7,2
@@ -60923,7 +60923,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 948297,Yes,12/01/2026 09:03:25 AM,Monzur,Alahi,Asian,Male,LT,Lieutenant,045 PCT,00000,2,0
 948298,Yes,12/01/2026 09:03:25 AM,Daniel,Altadonna,White,Male,PO,Police Officer,HWY 1,25584,2,0
 948299,Yes,12/01/2026 09:03:25 AM,Joseph,Alvino,White,Male,SGT,Sergeant,CJB,00717,0,0
-948300,Yes,12/01/2026 09:03:25 AM,Reuben,Antwi,Black,Male,SGT,Sergeant,044 PCT,00155,14,7
+948300,Yes,12/01/2026 09:03:25 AM,Reuben,Antwi,Black,Male,SGT,Sergeant,044 PCT,00155,15,7
 948301,No,02/02/2026 11:31:25 AM,Raymond,Aquino,Asian,Male,SGT,Sergeant,M COURT,00914,5,0
 948302,Yes,12/01/2026 09:03:25 AM,Kathleen,Ausman,White,Female,SGT,Sergeant,028 PCT,01158,0,0
 948303,No,12/02/2024 06:52:10 PM,Stephen,Barone,White,Male,PO,Police Officer,MELD,27068,0,0
@@ -61543,7 +61543,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 948935,No,07/26/2010 12:56:25 PM,Stephen,Ennis,White,Male,POM,Police Officer,REC TNG,00000,0,0
 948936,No,09/01/2015 11:27:55 AM,Henry,Erazo,Hispanic,Male,POM,Police Officer,MTS PCT,10375,0,0
 948937,Yes,12/01/2026 09:03:25 AM,Ryan,Eskridge,White,Male,PO,Police Officer,HWY 3,00652,0,0
-948938,Yes,12/01/2026 09:03:25 AM,Michael,Espenberg,White,Male,PO,Police Officer,044 PCT,03086,15,2
+948938,Yes,12/01/2026 09:03:25 AM,Michael,Espenberg,White,Male,PO,Police Officer,044 PCT,03086,16,2
 948939,Yes,12/01/2026 09:03:25 AM,Sandy,Espinal,Hispanic,Male,LT,Lieutenant,034 DET,00000,6,0
 948940,Yes,12/01/2026 09:03:25 AM,Edward,Estrella,Hispanic,Male,SGT,Sergeant,BN CRIME ANL,03380,3,0
 948941,Yes,12/01/2026 09:03:25 AM,Donald,Evans,Black,Male,CPT,Captain,104 PCT,00000,1,1
@@ -61709,7 +61709,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 949103,Yes,12/01/2026 09:03:25 AM,Ramon,Hernandez,Hispanic,Male,LT,Lieutenant,TD 12,00000,2,1
 949104,No,09/04/2012 11:40:26 AM,Ricardo,Hernandez,Hispanic,Male,POM,Police Officer,ADM SUP,05232,2,0
 949105,Yes,12/01/2026 09:03:25 AM,Richard,Hicks,White,Male,PO,Police Officer,PB CAD,05776,1,0
-949106,Yes,12/01/2026 09:03:25 AM,Dennis,Hoe,Asian,Male,PO,Police Officer,TB SSTF,03915,4,1
+949106,Yes,12/01/2026 09:03:25 AM,Dennis,Hoe,Asian,Male,PO,Police Officer,TB SSTF,03915,5,1
 949107,No,05/03/2016 09:42:59 AM,Kevin,Hoffman,White,Male,POM,Police Officer,105 PCT,23557,3,0
 949108,No,11/04/2015 01:13:03 PM,Randolph,Holder,Black,Male,DT1,Detective,PSA 5,29108,0,0
 949109,Yes,12/01/2026 09:03:25 AM,Steven,Hollander,White,Male,LT,Lieutenant,PBXS,00000,3,0
@@ -62743,7 +62743,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 950155,No,10/01/2013 04:48:29 PM,Joseph,Capo,White,Male,POM,Police Officer,009 PCT,19599,0,0
 950156,Yes,12/01/2026 09:03:25 AM,Michael,Cappellano,White,Male,LT,Lieutenant,083 PCT,00000,4,2
 950157,No,09/01/2022 11:13:54 AM,Anthony,Caputo,White,Male,PO,Police Officer,AVIATION,15653,0,0
-950158,Yes,12/01/2026 09:03:25 AM,Michael,Caracciolo,White,Male,SGT,Sergeant,WARRSEC,03313,5,1
+950158,Yes,12/01/2026 09:03:25 AM,Michael,Caracciolo,White,Male,SGT,Sergeant,WARRSEC,03313,6,2
 950159,No,06/02/2017 09:36:00 AM,Michael,Carbone,White,Male,POM,Police Officer,052 PCT,12540,4,0
 950160,Yes,12/01/2026 09:03:25 AM,Justin,Carlin,White,Male,LT,Lieutenant,006 PCT,00000,0,0
 950161,Yes,12/01/2026 09:03:25 AM,John,Carnevale,White,Male,SGT,Sergeant,020 PCT,02074,5,2
@@ -63157,7 +63157,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 950577,Yes,12/01/2026 09:03:25 AM,Shaun,Healy,White,Male,PO,Police Officer,101 PCT,14104,15,5
 950578,No,12/05/2022 10:21:03 AM,Joseph,Hegmann,White,Male,SGT,Sergeant,UPTU,05105,1,0
 950579,No,02/02/2026 11:31:25 AM,Luke,Henke,White,Male,PO,Police Officer,102 PCT,25567,0,0
-950580,Yes,12/01/2026 09:03:25 AM,Brian,Henn,White,Male,PO,Police Officer,069 PCT,19752,15,5
+950580,Yes,12/01/2026 09:03:25 AM,Brian,Henn,White,Male,PO,Police Officer,069 PCT,19752,16,5
 950581,Yes,12/01/2026 09:03:25 AM,Paula,Oconnor,Black,Female,SGT,Sergeant,010 PCT,03654,1,0
 950582,Yes,12/01/2026 09:03:25 AM,Shereka,Henry,Black,Female,DT2,Detective,046 DET,04207,1,0
 950583,Yes,12/01/2026 09:03:25 AM,Pascual,Heredia,Hispanic,Male,PO,Police Officer,CRC,00753,2,0
@@ -63304,7 +63304,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 950730,Yes,12/01/2026 09:03:25 AM,Edwin,Lau,Asian,Male,DT3,Detective,024 DET,04443,11,2
 950731,Yes,12/01/2026 09:03:25 AM,Jeffrey,Lau,Asian,Male,LT,Lieutenant,IAB GRP 27,00000,1,0
 950732,Yes,12/01/2026 09:03:25 AM,Zachary,Lavender,White,Male,DT3,Detective,AC ZONE II,00402,7,1
-950733,Yes,12/01/2026 09:03:25 AM,Kerlens,Lazarre,Black,Male,DTS,Detective,PSA 1,06992,15,1
+950733,Yes,12/01/2026 09:03:25 AM,Kerlens,Lazarre,Black,Male,DTS,Detective,PSA 1,06992,16,1
 950734,Yes,12/01/2026 09:03:25 AM,Kenneth,Lechner,White,Male,DT3,Detective,069 DET,03239,3,0
 950735,No,05/02/2017 08:45:21 AM,Gregory,Lecrann,White,Male,POM,Police Officer,PSA 9,23974,0,0
 950736,No,05/01/2024 09:57:12 AM,Danny,Lee,Asian,Male,PO,Police Officer,114 PCT,27304,0,0
@@ -63597,7 +63597,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 951026,Yes,12/01/2026 09:03:25 AM,John,Pedersen,White,Male,SGT,Sergeant,120 PCT,05153,5,2
 951027,No,12/01/2011 01:27:01 PM,Christina,Peduto,White,Female,POF,Police Officer,REC TNG,03363,0,0
 951028,Yes,12/01/2026 09:03:25 AM,Michael,Peknic,White,Male,DT3,Detective,FORCE ID,01833,0,0
-951029,Yes,12/01/2026 09:03:25 AM,Mirzad,Pelinkovic,White,Male,DT3,Detective,043 DET,07095,2,0
+951029,Yes,12/01/2026 09:03:25 AM,Mirzad,Pelinkovic,White,Male,DT3,Detective,043 DET,07095,3,0
 951030,No,12/01/2011 01:27:01 PM,Benedetto,Peluso,White,Male,POM,Police Officer,REC TNG,04233,0,0
 951031,Yes,12/01/2026 09:03:25 AM,Luigi,Peluso,White,Male,PO,Police Officer,PBSI SU FERRY,01683,1,0
 951032,No,08/01/2025 12:44:45 PM,Maurice,Pennant,Black,Male,PO,Police Officer,SS DIV,23307,2,1
@@ -63941,7 +63941,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 951382,Yes,12/01/2026 09:03:25 AM,Jose,Velasquez,Asian,Male,PO,Police Officer,034 PCT,12426,9,2
 951383,Yes,12/01/2026 09:03:25 AM,Jason,Velez,Hispanic,Male,SGT,Sergeant,SIB OSI,03295,1,0
 951384,Yes,12/01/2026 09:03:25 AM,Ronnie,Velez,Hispanic,Male,DT3,Detective,BX ASCS,07515,2,0
-951385,Yes,12/01/2026 09:03:25 AM,Matthew,Velger,White,Male,PO,Police Officer,042 DET,10295,11,2
+951385,Yes,12/01/2026 09:03:25 AM,Matthew,Velger,White,Male,PO,Police Officer,042 DET,10295,12,3
 951386,Yes,12/01/2026 09:03:25 AM,Christopher,Ventura,White,Male,PO,Police Officer,044 PCT,13743,0,0
 951387,Yes,12/01/2026 09:03:25 AM,Alldon,Verdejo,Hispanic,Male,SGT,Sergeant,047 PCT,03317,6,0
 951388,No,09/01/2023 12:55:00 PM,Brianne,Randazzo,White,Female,SGT,Sergeant,112 PCT,01460,1,0
@@ -64102,7 +64102,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 951545,Yes,12/01/2026 09:03:25 AM,Anish,Bhardwaj,Asian,Male,PO,Police Officer,WARRSEC,13732,0,0
 951546,Yes,12/01/2026 09:03:25 AM,Edyta,Bielicka,White,Female,PO,Police Officer,PAID DTL,13370,0,0
 951547,Yes,12/01/2026 09:03:25 AM,Adam,Bischoff,White,Male,SGT,Sergeant,CD OFF,03862,0,0
-951548,Yes,12/01/2026 09:03:25 AM,Jose,Blanco,Hispanic,Male,SGT,Sergeant,PBQN SU NST,01144,4,1
+951548,Yes,12/01/2026 09:03:25 AM,Jose,Blanco,Hispanic,Male,SGT,Sergeant,PBQN SU NST,01144,5,1
 951549,No,10/03/2017 12:53:37 PM,Christophe,Boaro,White,Male,POM,Police Officer,102 PCT,14658,0,0
 951550,Yes,12/01/2026 09:03:25 AM,Frank,Bobick,White,Male,LT,Lieutenant,110 PCT,00000,2,0
 951551,Yes,12/01/2026 09:03:25 AM,Jabed,Miah,Hispanic,Male,DT3,Detective,INT CIS,00690,1,0
@@ -64300,7 +64300,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 951745,Yes,12/01/2026 09:03:25 AM,Kevin,Franco,Hispanic,Male,SGT,Sergeant,PSA 2,02870,1,0
 951746,Yes,12/01/2026 09:03:25 AM,James,Freck,White,Male,PO,Police Officer,TB ATU,17391,0,0
 951747,Yes,12/01/2026 09:03:25 AM,Kevin,Fulham,White,Male,SGT,Sergeant,DB GB VP & TRN,02919,1,0
-951748,Yes,12/01/2026 09:03:25 AM,Jackson,Funaro,White,Male,PO,Police Officer,083 PCT,01672,1,0
+951748,Yes,12/01/2026 09:03:25 AM,Jackson,Funaro,White,Male,PO,Police Officer,083 PCT,01672,2,0
 951749,Yes,12/01/2026 09:03:25 AM,Benjamin,Fung,Asian,Male,LT,Lieutenant,FAM ASSIST,00000,1,0
 951750,No,07/06/2022 11:29:33 AM,Philip,Galasso,White,Male,PO,Police Officer,INTEL BUR,04484,0,0
 951751,Yes,12/01/2026 09:03:25 AM,John,Galbo,White,Male,DT3,Detective,INT FIO PRG,02774,3,2
@@ -65414,7 +65414,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 952891,Yes,12/01/2026 09:03:25 AM,Clifford,Jean,Black,Male,DT3,Detective,NARCBMS,03173,0,0
 952892,Yes,12/01/2026 09:03:25 AM,Michael,Jenkins,Black,Male,DT3,Detective,BXS OP NIGHT,07715,5,0
 952893,No,03/01/2018 12:34:46 PM,Roni,Jenkins,Black,Female,POF,Police Officer,PSA 4,01589,0,0
-952894,Yes,12/01/2026 09:03:25 AM,Tchekie,Mars,Black,Female,PO,Police Officer,OPS UNIT,22239,5,1
+952894,Yes,12/01/2026 09:03:25 AM,Tchekie,Mars,Black,Female,PO,Police Officer,OPS UNIT,22239,6,2
 952895,Yes,12/01/2026 09:03:25 AM,Jairo,Jimenez,Hispanic,Male,LT SA,Lieutenant,TD 1,00000,1,1
 952896,Yes,12/01/2026 09:03:25 AM,Johnny,Jimenez,Hispanic,Male,DT3,Detective,INT EPU,04466,2,0
 952897,Yes,12/01/2026 09:03:25 AM,Miguel,Jimenez,Hispanic,Male,PO,Police Officer,SRG 1,10055,2,0
@@ -66047,7 +66047,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 953532,Yes,12/01/2026 09:03:25 AM,Christopher,Villaverde,Hispanic,Male,PO,Police Officer,EXT LV,06061,0,0
 953533,Yes,12/01/2026 09:03:25 AM,Louis,Villegas,Hispanic,Male,SGT,Sergeant,113 PCT,01814,12,2
 953534,Yes,12/01/2026 09:03:25 AM,Roman,Vilnyanskiy,White,Male,DTS,Detective,CSO,06538,2,0
-953535,Yes,12/01/2026 09:03:25 AM,Moses,Vincent,Black,Male,PO,Police Officer,121 PCT,24548,1,0
+953535,Yes,12/01/2026 09:03:25 AM,Moses,Vincent,Black,Male,PO,Police Officer,121 PCT,24548,2,0
 953536,Yes,12/01/2026 09:03:25 AM,Michael,Visintin,White,Male,PO,Police Officer,PSA 7,14001,9,4
 953537,No,09/01/2016 01:09:50 PM,Christophe,Vitale,White,Male,POM,Police Officer,PBMS,18852,2,0
 953538,No,10/11/2016 10:51:47 AM,Dominick,Vitale,White,Male,POM,Police Officer,077 PCT,21711,2,0
@@ -66469,7 +66469,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 953966,No,03/29/2013 09:33:58 AM,Sandra,Herrera,Hispanic,Female,POF,Police Officer,REC TNG,06762,0,0
 953967,No,10/01/2015 01:01:34 PM,James,Heyder,White,Male,POM,Police Officer,077 PCT,20446,1,0
 953968,Yes,12/01/2026 09:03:25 AM,Carlina,Hidalgo,Hispanic,Female,PO,Police Officer,041 PCT,22452,0,0
-953969,Yes,12/01/2026 09:03:25 AM,Justin,Hoff,White,Male,DTS,Detective,ESU,03582,7,2
+953969,Yes,12/01/2026 09:03:25 AM,Justin,Hoff,White,Male,DTS,Detective,ESU,03582,8,2
 953970,Yes,12/01/2026 09:03:25 AM,Timothy,Hoffman,White,Male,DT3,Detective,SVU COMPSTAT,02203,2,0
 953971,No,06/01/2020 10:45:34 AM,Chad,Hofsiss,White,Male,POM,Police Officer,PB CAD,06801,2,1
 953972,Yes,12/01/2026 09:03:25 AM,Andrew,Hong,Asian,Male,LT,Lieutenant,HWY 2,00000,7,0
@@ -66947,7 +66947,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 954448,No,03/05/2014 01:46:24 PM,Raymond,Coletti,White,Male,POM,Police Officer,044 PCT,21544,0,0
 954449,No,02/01/2016 02:15:31 PM,Jose,Borrero,Hispanic,Male,SDS,Sergeant,083 DET,2778,0,0
 954451,No,06/02/2022 10:48:42 AM,Anthony,Abadia,Hispanic,Male,PO,Police Officer,M COURT,14835,0,0
-954452,Yes,12/01/2026 09:03:25 AM,Amar,Abbas,Asian,Male,LT,Lieutenant,PSA 3,00000,3,1
+954452,Yes,12/01/2026 09:03:25 AM,Amar,Abbas,Asian,Male,LT,Lieutenant,PSA 3,00000,4,1
 954453,No,10/02/2018 06:55:00 AM,Joseph,Abbondola,White,Male,POM,Police Officer,PBMS,22601,0,0
 954454,Yes,12/01/2026 09:03:25 AM,Roman,Abinader,Hispanic,Male,DT3,Detective,OPS DIV,00625,0,0
 954455,Yes,12/01/2026 09:03:25 AM,Christina,Moncion,Hispanic,Female,SGT,Sergeant,050 PCT,00451,18,8
@@ -67049,7 +67049,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 954553,Yes,12/01/2026 09:03:25 AM,Nicholas,Blake,White,Male,PO,Police Officer,CPK PCT,23324,2,0
 954554,No,09/01/2017 12:56:41 PM,Daniel,Blanchfield,White,Male,POM,Police Officer,C O S U,17956,2,0
 954555,Yes,12/01/2026 09:03:25 AM,Eugene,Blyumenfeld,White,Male,DT3,Detective,BS OP NIGHT,04044,2,0
-954556,Yes,12/01/2026 09:03:25 AM,Besnik,Bojkovic,White,Male,LT,Lieutenant,076 PCT,00000,6,2
+954556,Yes,12/01/2026 09:03:25 AM,Besnik,Bojkovic,White,Male,LT,Lieutenant,076 PCT,00000,7,2
 954557,Yes,12/01/2026 09:03:25 AM,Shamere,Boland,Black,Male,DT3,Detective,AC ZONE I,07714,0,0
 954558,Yes,12/01/2026 09:03:25 AM,Brian,Bollettieri,White,Male,SGT,Sergeant,MN CRIME ANL,00681,1,0
 954559,Yes,12/01/2026 09:03:25 AM,John,Bonhomme,Hispanic,Male,LT,Lieutenant,POL ACAD,00000,8,2
@@ -67139,7 +67139,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 954645,Yes,12/01/2026 09:03:25 AM,Kyle,Clavin,White,Male,PO,Police Officer,113 PCT,08777,8,2
 954646,Yes,12/01/2026 09:03:25 AM,Christopher,Clinco,White,Male,PO,Police Officer,103 PCT,18876,3,1
 954647,Yes,12/01/2026 09:03:25 AM,Philip,Clottin,White,Male,SGT,Sergeant,QAS,01169,2,0
-954648,Yes,12/01/2026 09:03:25 AM,Daniel,Cody,White,Male,SGT,Sergeant,INT FIO PRG,00955,5,2
+954648,Yes,12/01/2026 09:03:25 AM,Daniel,Cody,White,Male,SGT,Sergeant,INT FIO PRG,00955,6,2
 954649,Yes,12/01/2026 09:03:25 AM,Nicole,Pierre,White,Female,SGT,Sergeant,BS CRIME ANL,02763,0,0
 954650,Yes,12/01/2026 09:03:25 AM,Thomas,Colabella,White,Male,SGT,Sergeant,ID UNIT,02286,1,0
 954651,No,10/01/2015 01:01:34 PM,Nicholas,Colamussi,White,Male,POM,Police Officer,PBMS,12920,0,0
@@ -67618,7 +67618,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 955132,No,06/04/2024 11:23:29 AM,Christopher,Martinez,Hispanic,Male,PO,Police Officer,MS TIMES SQ,24897,0,0
 955133,Yes,12/01/2026 09:03:25 AM,Edilberto,Martinez,Hispanic,Male,SGT,Sergeant,034 PCT,04282,1,0
 955134,No,03/01/2022 01:49:51 PM,Geury,Martinez,Hispanic,Male,PO,Police Officer,PSA 3,21751,1,0
-955135,Yes,12/01/2026 09:03:25 AM,Jelinson,Martinez,Hispanic,Male,DT3,Detective,INT FIO PRG,03884,4,0
+955135,Yes,12/01/2026 09:03:25 AM,Jelinson,Martinez,Hispanic,Male,DT3,Detective,INT FIO PRG,03884,5,1
 955136,Yes,12/01/2026 09:03:25 AM,Manuel,Martinez,Hispanic,Male,SGT,Sergeant,INT FIO PRG,04215,4,3
 955137,Yes,12/01/2026 09:03:25 AM,Pearce,Martinez,Hispanic,Male,LT,Lieutenant,H BKLYN,00000,7,3
 955138,Yes,12/01/2026 09:03:25 AM,Raymon,Martinez,Hispanic,Male,SGT,Sergeant,CPK PCT,03993,0,0
@@ -67980,7 +67980,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 955506,No,09/01/2017 12:56:41 PM,Jonathan,Smith,White,Male,POM,Police Officer,044 PCT,5836,0,0
 955507,Yes,12/01/2026 09:03:25 AM,Katelynn,Mclaughlin,White,Female,PO,Police Officer,EXT LV,09961,0,0
 955508,No,11/03/2020 10:52:53 AM,Kevin,Smith,White,Male,POM,Police Officer,033 PCT,10832,0,0
-955509,Yes,12/01/2026 09:03:25 AM,Elizabeth,Encarnacion,Hispanic,Female,PO,Police Officer,049 PCT,04739,5,0
+955509,Yes,12/01/2026 09:03:25 AM,Elizabeth,Encarnacion,Hispanic,Female,PO,Police Officer,049 PCT,04739,6,0
 955510,Yes,12/01/2026 09:03:25 AM,Sean,Smith,White,Male,PO,Police Officer,105 PCT,03542,0,0
 955511,Yes,12/01/2026 09:03:25 AM,Shari,Shubdar,Asian,Female,LT,Lieutenant,107 PCT,00000,3,0
 955512,Yes,12/01/2026 09:03:25 AM,Christopher,Conner,White,Male,SGT,Sergeant,066 PCT,00746,1,0
@@ -68252,7 +68252,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 955782,Yes,12/01/2026 09:03:25 AM,Robert,Candela,White,Male,LT,Lieutenant,041 PCT,00000,3,0
 955783,Yes,12/01/2026 09:03:25 AM,Nicholas,Caniglia,White,Male,DT3,Detective,020 DET,02355,1,1
 955784,Yes,12/01/2026 09:03:25 AM,Laurie,Caputo,White,Female,DTS,Detective,P S B,03397,2,0
-955785,Yes,12/01/2026 09:03:25 AM,Michael,Caputo,White,Male,SGT,Sergeant,INT FIO PRG,02806,0,0
+955785,Yes,12/01/2026 09:03:25 AM,Michael,Caputo,White,Male,SGT,Sergeant,INT FIO PRG,02806,1,1
 955786,Yes,12/01/2026 09:03:25 AM,Octavio,Carlo,Hispanic,Male,PO,Police Officer,OPS DIV,10974,6,2
 955787,No,09/02/2014 10:56:48 AM,Meaghan,Carroll,White,Female,POF,Police Officer,101 PCT,28845,0,0
 955788,Yes,12/01/2026 09:03:25 AM,Brittany,Carter,Black,Female,SGT,Sergeant,113 PCT,05182,8,1
@@ -68404,7 +68404,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 955938,Yes,12/01/2026 09:03:25 AM,David,Gamez,Hispanic,Male,PO,Police Officer,122 PCT,06463,3,0
 955939,Yes,12/01/2026 09:03:25 AM,Scott,Gandasegui,White,Male,SGT,Sergeant,EXT LV,01190,1,0
 955940,Yes,12/01/2026 09:03:25 AM,Donna,Foley,White,Female,PO,Police Officer,WAREHOUSE,00722,2,0
-955941,Yes,12/01/2026 09:03:25 AM,Michael,Gargallo,White,Male,PO,Police Officer,042 PCT,15091,10,2
+955941,Yes,12/01/2026 09:03:25 AM,Michael,Gargallo,White,Male,PO,Police Officer,042 PCT,15091,11,2
 955942,Yes,12/01/2026 09:03:25 AM,Frank,Gashi,White,Male,DT3,Detective,WARRSEC,00678,3,2
 955943,Yes,12/01/2026 09:03:25 AM,Raymond,Gasson,Black,Male,PO,Police Officer,TD 1,13024,0,0
 955945,Yes,12/01/2026 09:03:25 AM,Chasidy,Genao,Hispanic,Female,PO,Police Officer,070 DET,13690,1,0
@@ -68420,7 +68420,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 955955,Yes,12/01/2026 09:03:25 AM,Joshua,Gomez,Hispanic,Male,PO,Police Officer,111 PCT,15211,0,0
 955956,Yes,12/01/2026 09:03:25 AM,Angel,Gonzalez,Hispanic,Male,SGT,Sergeant,070 PCT,03758,7,1
 955957,Yes,12/01/2026 09:03:25 AM,Tiffany,Gonzalez,Hispanic,Female,DT2,Detective,071 DET,06223,1,0
-955958,Yes,12/01/2026 09:03:25 AM,Jose,Goris,Hispanic,Male,SGT,Sergeant,049 PCT,04766,1,1
+955958,Yes,12/01/2026 09:03:25 AM,Jose,Goris,Hispanic,Male,SGT,Sergeant,049 PCT,04766,2,1
 955959,No,10/03/2022 02:09:50 PM,Derek,Graf,White,Male,PO,Police Officer,DBMS,09093,2,0
 955960,No,02/01/2017 09:48:35 AM,Steven,Grange,White,Male,POM,Police Officer,105 PCT,10739,1,0
 955961,Yes,12/01/2026 09:03:25 AM,Brandon,Grasser,White,Male,SGT,Sergeant,IAB GRP 26,03461,8,2
@@ -69671,7 +69671,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 957243,No,09/02/2014 10:56:48 AM,James,Vanholt,White,Male,POM,Police Officer,REC TNG,15231,0,0
 957244,Yes,12/01/2026 09:03:25 AM,Daniel,Vargas,Hispanic,Male,DTS,Detective,GVSU Z2,04865,5,1
 957245,Yes,12/01/2026 09:03:25 AM,Dennis,Vargas,Hispanic,Male,DT3,Detective,050 DET,07630,13,7
-957246,Yes,12/01/2026 09:03:25 AM,Soney,Varghese,Asian,Male,SGT,Sergeant,079 DET,03931,21,6
+957246,Yes,12/01/2026 09:03:25 AM,Soney,Varghese,Asian,Male,SGT,Sergeant,079 DET,03931,22,6
 957247,Yes,12/01/2026 09:03:25 AM,Zayira,Vasquez,Hispanic,Female,PO,Police Officer,PBSI SU FERRY,09856,0,0
 957248,Yes,12/01/2026 09:03:25 AM,Karla,Vega,Hispanic,Female,PO,Police Officer,TB BK TF,09103,0,0
 957249,Yes,12/01/2026 09:03:25 AM,Luis,Velandia,Hispanic,Male,DT3,Detective,M CHILD,05959,1,0
@@ -71580,7 +71580,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 959180,No,02/01/2016 02:15:31 PM,Paul,Sabo,White,Male,POM,Police Officer,090 PCT,17892,0,0
 959182,Yes,12/01/2026 09:03:25 AM,Debashish,Saha,Asian,Male,SGT,Sergeant,TD 20,01083,1,0
 959183,Yes,12/01/2026 09:03:25 AM,Dipok,Saha,Asian,Male,PO,Police Officer,TD 23,17418,1,0
-959184,Yes,12/01/2026 09:03:25 AM,Johanne,Saintjean,Black,Female,PO,Police Officer,TD 23,07965,3,1
+959184,Yes,12/01/2026 09:03:25 AM,Johanne,Saintjean,Black,Female,PO,Police Officer,TD 23,07965,4,2
 959185,Yes,12/01/2026 09:03:25 AM,Adam,Salah,White,Male,PO,Police Officer,LEG BUR,19686,0,0
 959186,Yes,12/01/2026 09:03:25 AM,Ahmed,Salameh,White,Male,DT3,Detective,IAB,06669,0,0
 959187,Yes,12/01/2026 09:03:25 AM,Azarias,Salas,Hispanic,Male,PO,Police Officer,052 PCT,17419,0,0
@@ -72026,7 +72026,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 959635,No,09/01/2017 12:56:41 PM,Shane,Filomena,White,Male,POM,Police Officer,105 PCT,21473,0,0
 959636,No,12/02/2019 12:43:11 PM,Kevin,Fleming,White,Male,POM,Police Officer,MTS PCT,19456,0,0
 959637,Yes,12/01/2026 09:03:25 AM,Jair,Flores,Hispanic,Male,DT3,Detective,INT EPU,05883,3,1
-959638,Yes,12/01/2026 09:03:25 AM,Rafael,Flores,Hispanic,Male,SGT,Sergeant,090 PCT,02700,2,0
+959638,Yes,12/01/2026 09:03:25 AM,Rafael,Flores,Hispanic,Male,SGT,Sergeant,090 PCT,02700,3,0
 959639,Yes,12/01/2026 09:03:25 AM,Kenneth,Flynn,White,Male,DT3,Detective,MSS TF,04172,3,1
 959640,Yes,12/01/2026 09:03:25 AM,Steven,Foley,White,Male,DTS,Detective,109 PCT,04574,0,0
 959641,No,12/02/2025 08:15:54 AM,Ron,Francois,Black,Male,PO,Police Officer,M COURT,21366,0,0
@@ -72179,7 +72179,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 959792,Yes,12/01/2026 09:03:25 AM,Daniel,Martin,White,Male,SGT,Sergeant,045 PCT,00929,2,0
 959793,Yes,12/01/2026 09:03:25 AM,Antonio,Martinez,Hispanic,Male,SGT,Sergeant,081 PCT,00918,1,1
 959794,Yes,12/01/2026 09:03:25 AM,Briggitte,Martinez,Hispanic,Female,DTS,Detective,TB MAN TF,05424,5,0
-959795,Yes,12/01/2026 09:03:25 AM,Jared,Martinez,Hispanic,Male,SGT,Sergeant,MTN PCT,02530,6,1
+959795,Yes,12/01/2026 09:03:25 AM,Jared,Martinez,Hispanic,Male,SGT,Sergeant,MTN PCT,02530,7,1
 959796,No,07/06/2022 11:29:33 AM,Joshua,Martinez,Hispanic,Male,PO,Police Officer,048 PCT,21830,1,0
 959797,Yes,12/01/2026 09:03:25 AM,Rafael,Martinez,Hispanic,Male,PO,Police Officer,TD 20,21624,0,0
 959798,Yes,12/01/2026 09:03:25 AM,Justin,Mateo,Hispanic,Male,SGT,Sergeant,QAS,04819,0,0
@@ -72660,7 +72660,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 960287,Yes,12/01/2026 09:03:25 AM,Anthony,Brucato,White,Male,DT3,Detective,MC UNIT,01091,5,1
 960288,Yes,12/01/2026 09:03:25 AM,Nicholas,Bruccoleri,White,Male,DT3,Detective,WARRSEC,03946,3,1
 960289,No,12/15/2021 09:13:17 AM,Melissa,Arvelo,White,Female,PO,Police Officer,114 PCT,10036,2,1
-960290,Yes,12/01/2026 09:03:25 AM,Mario,Bueno,Hispanic,Male,PO,Police Officer,PSA1 VIPER13,11861,8,3
+960290,Yes,12/01/2026 09:03:25 AM,Mario,Bueno,Hispanic,Male,PO,Police Officer,PSA1 VIPER13,11861,9,4
 960291,No,01/04/2021 09:10:03 AM,Luiggi,Bunaycarcelen,Hispanic,Male,POM,Police Officer,PSA 3,04328,0,0
 960292,Yes,12/01/2026 09:03:25 AM,Darwin,Burgos,Hispanic,Male,PO,Police Officer,TD 4,14976,4,0
 960293,No,04/04/2023 11:30:11 AM,Allison,Burke,White,Female,PO,Police Officer,CD BODY CAM,14092,0,0
@@ -73331,7 +73331,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 960973,Yes,12/01/2026 09:03:25 AM,Joseph,Mortensen,White,Male,PO,Police Officer,EXT LV,16857,1,0
 960974,Yes,12/01/2026 09:03:25 AM,Nikoma,Morton,Black,Female,PO,Police Officer,108 PCT,17899,0,0
 960975,Yes,12/01/2026 09:03:25 AM,Taylor,Morton,Black,Female,PO,Police Officer,043 DV SQD,09252,2,0
-960976,Yes,12/01/2026 09:03:25 AM,Joshua,Moscoso,Hispanic,Male,PO,Police Officer,046 DET,11260,25,7
+960976,Yes,12/01/2026 09:03:25 AM,Joshua,Moscoso,Hispanic,Male,PO,Police Officer,046 DET,11260,26,7
 960977,No,01/04/2023 10:52:01 AM,Corey,Mott,Hispanic,Male,PO,Police Officer,077 PCT,22688,1,0
 960978,Yes,12/01/2026 09:03:25 AM,Ahmed,Mourad,White,Male,DT3,Detective,WARRSEC,02197,5,1
 960979,Yes,12/01/2026 09:03:25 AM,Nicholas,Mouzakes,White,Male,SGT,Sergeant,INT FIO PRG,04334,1,0
@@ -73568,7 +73568,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 961217,Yes,12/01/2026 09:03:25 AM,Kamaal,Ryan,Black,Male,DT3,Detective,IAB,07214,1,0
 961218,Yes,12/01/2026 09:03:25 AM,Patrick,Ryan,White,Male,PO,Police Officer,EXT LV,02935,0,0
 961219,Yes,12/01/2026 09:03:25 AM,Sean,Ryan,White,Male,PO,Police Officer,WTC CMD,10398,0,0
-961220,Yes,12/01/2026 09:03:25 AM,Tyler,Ryan,White,Male,SGT,Sergeant,071 PCT,01035,4,1
+961220,Yes,12/01/2026 09:03:25 AM,Tyler,Ryan,White,Male,SGT,Sergeant,071 PCT,01035,5,1
 961221,No,01/04/2021 09:10:03 AM,Andrew,Saade,Hispanic,Male,POM,Police Officer,TB DT04,04845,1,0
 961222,No,06/01/2021 10:11:02 AM,Vincent,Sabella,White,Male,POM,Police Officer,023 PCT,18273,1,0
 961223,No,01/02/2025 09:52:14 AM,Patrick,Sadowski,White,Male,DT3,Detective,094 DET,02186,1,0
@@ -73594,7 +73594,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 961244,Yes,12/01/2026 09:03:25 AM,Rosanny,Santos,Hispanic,Female,DT3,Detective,BX CHILD,05364,0,0
 961245,Yes,12/01/2026 09:03:25 AM,Raul,Sariol,Hispanic,Male,PO,Police Officer,112 PCT,09930,14,2
 961246,Yes,12/01/2026 09:03:25 AM,Arthur,Saroff,White,Male,PO,Police Officer,070 PCT,00859,0,0
-961247,Yes,12/01/2026 09:03:25 AM,Yevgeniy,Saulkin,White,Male,SGT,Sergeant,060 PCT,05227,0,0
+961247,Yes,12/01/2026 09:03:25 AM,Yevgeniy,Saulkin,White,Male,SGT,Sergeant,060 PCT,05227,1,0
 961248,No,02/01/2024 09:15:05 AM,Michael,Savastano,White,Male,PO,Police Officer,052 PCT,17951,1,0
 961249,No,08/05/2020 11:02:32 AM,Nick,Sawh,Asian,Male,POM,Police Officer,066 PCT,02955,0,0
 961250,Yes,12/01/2026 09:03:25 AM,Joseph,Scala,White,Male,SGT,Sergeant,SI COURT,03997,5,1
@@ -73981,7 +73981,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 961643,Yes,12/01/2026 09:03:25 AM,Nicole,Betancourt,Hispanic,Female,DT3,Detective,041 DET,00148,1,0
 961644,Yes,12/01/2026 09:03:25 AM,Drewali,Bey,Black,Male,DT3,Detective,DB LPS,00850,0,0
 961645,Yes,12/01/2026 09:03:25 AM,Berat,Bicakci,White,Male,PO,Police Officer,044 PCT,18662,4,0
-961646,Yes,12/01/2026 09:03:25 AM,Francisco,Billini,Hispanic,Male,PO,Police Officer,TD 32,15364,5,0
+961646,Yes,12/01/2026 09:03:25 AM,Francisco,Billini,Hispanic,Male,PO,Police Officer,TD 32,15364,6,0
 961647,No,09/01/2017 01:56:37 PM,Barbara,Binet,Hispanic,Female,POF,Police Officer,REC TNG,17037,0,0
 961648,No,10/11/2016 10:51:47 AM,Alwin,Black,Black,Male,POM,Police Officer,REC TNG,09244,0,0
 961649,Yes,12/01/2026 09:03:25 AM,Anthony,Boccio,White,Male,SGT,Sergeant,113 PCT,04907,3,0
@@ -74094,7 +74094,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 961758,Yes,12/01/2026 09:03:25 AM,Jose,Fernandez,Hispanic,Male,SGT,Sergeant,010 PCT,01977,1,0
 961759,Yes,12/01/2026 09:03:25 AM,Rieguy,Fernandez,Hispanic,Male,DT3,Detective,WARRSEC,00578,3,0
 961760,Yes,12/01/2026 09:03:25 AM,Julio,Ferreira,Hispanic,Male,DT3,Detective,EXT LV,00004,0,0
-961761,Yes,12/01/2026 09:03:25 AM,Jiovanni,Fierro,Hispanic,Male,PO,Police Officer,088 PCT,08212,3,1
+961761,Yes,12/01/2026 09:03:25 AM,Jiovanni,Fierro,Hispanic,Male,PO,Police Officer,088 PCT,08212,4,1
 961762,Yes,12/01/2026 09:03:25 AM,Anthony,Fiore,White,Male,PO,Police Officer,044 PCT,12343,3,1
 961763,Yes,12/01/2026 09:03:25 AM,Matthew,Fischer,White,Male,PO,Police Officer,116 PCT,10128,1,0
 961765,Yes,12/01/2026 09:03:25 AM,Michael,Fontana,White,Male,PO,Police Officer,PSAC II SEC,14122,1,1
@@ -74175,7 +74175,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 961841,No,05/01/2018 11:44:46 AM,Jeffery,Jones,Black,Male,POM,Police Officer,113 PCT,01234,0,0
 961842,Yes,12/01/2026 09:03:25 AM,Rashard,Jones,Black,Male,DT3,Detective,050 DET,07690,9,2
 961843,No,01/02/2019 12:24:36 PM,Daniel,Jordan,White,Male,POM,Police Officer,052 PCT,18728,0,0
-961844,Yes,12/01/2026 09:03:25 AM,Maria,Jorgesanchez,Hispanic,Female,SGT,Sergeant,TD 3,03884,0,0
+961844,Yes,12/01/2026 09:03:25 AM,Maria,Jorgesanchez,Hispanic,Female,SGT,Sergeant,TD 3,03884,1,0
 961845,Yes,12/01/2026 09:03:25 AM,Nathalie,Josephjean,Black,Female,SGT,Sergeant,PB HRD,00824,1,0
 961846,Yes,12/01/2026 09:03:25 AM,John,Joyce,White,Male,DT3,Detective,WARRSEC,00358,7,3
 961847,Yes,12/01/2026 09:03:25 AM,Zuleysha,Redford,Hispanic,Female,DT3,Detective,Q CHILD,00881,2,0
@@ -74203,7 +74203,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 961869,Yes,12/01/2026 09:03:25 AM,Kevin,Koziol,White,Male,SGT,Sergeant,108 PCT,01362,2,0
 961870,No,10/11/2016 10:51:47 AM,David,Kramer,White,Male,POM,Police Officer,REC TNG,02368,0,0
 961871,No,06/02/2022 10:48:42 AM,Nicholas,Krissow,White,Male,PO,Police Officer,103 PCT,13551,0,0
-961872,Yes,12/01/2026 09:03:25 AM,Billiejean,Kuppler,White,Female,PO,Police Officer,043 PCT,16163,1,0
+961872,Yes,12/01/2026 09:03:25 AM,Billiejean,Kuppler,White,Female,PO,Police Officer,043 PCT,16163,2,0
 961873,Yes,12/01/2026 09:03:25 AM,Brett,Kuras,White,Male,PO,Police Officer,020 PCT,18001,1,0
 961874,Yes,12/01/2026 09:03:25 AM,Jason,Kwan,Asian,Male,DT2,Detective,GVSU Z1 VR,06810,8,2
 961875,Yes,12/01/2026 09:03:25 AM,Victor,Kwok,Asian,Male,PO,Police Officer,070 PCT,14855,5,1
@@ -74250,7 +74250,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 961916,Yes,12/01/2026 09:03:25 AM,Eddie,Marrero,Hispanic,Male,PO,Police Officer,046 PCT,11785,1,0
 961917,Yes,12/01/2026 09:03:25 AM,Enerolisa,Marte,Hispanic,Female,PO,Police Officer,PBBN,05410,0,0
 961918,Yes,12/01/2026 09:03:25 AM,James,Marte,Hispanic,Male,DTS,Detective,PSA 1,05407,3,0
-961919,No,09/01/2026 02:27:49 PM,Juan,Marte,Hispanic,Male,PO,Police Officer,049 PCT,15986,8,4
+961919,No,09/01/2026 02:27:49 PM,Juan,Marte,Hispanic,Male,PO,Police Officer,049 PCT,15986,9,4
 961920,Yes,12/01/2026 09:03:25 AM,Anthony,Martinez,Hispanic,Male,PO,Police Officer,Q COURT,24683,1,0
 961921,Yes,12/01/2026 09:03:25 AM,Elwin,Martinez,Hispanic,Male,DT3,Detective,WARRSEC,00043,3,1
 961922,Yes,12/01/2026 09:03:25 AM,Gustavo,Martinez,Hispanic,Male,PO,Police Officer,103 PCT,08370,3,0
@@ -74489,7 +74489,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 962161,Yes,12/01/2026 09:03:25 AM,Alex,Weine,White,Male,PO,Police Officer,Q NIGHT WATCH,11263,2,0
 962162,Yes,12/01/2026 09:03:25 AM,Philip,Weisbord,White,Male,DTS,Detective,ITB,00780,0,0
 962163,Yes,12/01/2026 09:03:25 AM,Michael,Werner,White,Male,PO,Police Officer,HWY STS,18819,2,0
-962164,Yes,12/01/2026 09:03:25 AM,Byron,White,Black,Male,PO,Police Officer,M COURT,17708,1,0
+962164,Yes,12/01/2026 09:03:25 AM,Byron,White,Black,Male,PO,Police Officer,M COURT,17708,2,0
 962165,No,06/02/2017 09:36:00 AM,Kimberly,Wickhamherman,Black,Female,POF,Police Officer,REC TNG,8017,0,0
 962166,Yes,12/01/2026 09:03:25 AM,Kelly,Waugh,White,Female,PO,Police Officer,103 PCT,18363,2,1
 962167,No,12/02/2024 06:52:10 PM,Dean,Will,White,Male,PO,Police Officer,TD 32,09190,0,0
@@ -74602,7 +74602,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 962279,No,11/01/2024 10:14:15 AM,Daniel,Burke,White,Male,PO,Police Officer,MTN PCT,13384,0,0
 962280,Yes,12/01/2026 09:03:25 AM,Thomas,Burns,White,Male,SGT,Sergeant,DB FIU,01061,0,0
 962281,No,08/02/2021 08:58:04 AM,Jervon,Bush,Black,Male,POM,Police Officer,YTH SD,23419,1,0
-962282,Yes,12/01/2026 09:03:25 AM,Yohanna,Bustamante,Hispanic,Female,PO,Police Officer,TD 11,24721,2,0
+962282,Yes,12/01/2026 09:03:25 AM,Yohanna,Bustamante,Hispanic,Female,PO,Police Officer,TD 11,24721,3,0
 962283,Yes,12/01/2026 09:03:25 AM,Muhammad,Saeed,Asian,Male,PO,Police Officer,TD 30,21372,2,0
 962284,Yes,12/01/2026 09:03:25 AM,Alexander,Caballery,Hispanic,Male,DT3,Detective,070 DET,03984,8,3
 962285,Yes,12/01/2026 09:03:25 AM,Jonathan,Cabanfigueroa,Hispanic,Male,PO,Police Officer,115 RSVLT TF,24848,2,0
@@ -74624,7 +74624,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 962301,Yes,12/01/2026 09:03:25 AM,Bellaine,Cayo,Black,Female,PO,Police Officer,AUTO PNDS,02518,0,0
 962302,No,10/30/2021 05:24:00 PM,Ethan,Cedzich,White,Male,PO,Police Officer,081 PCT,22994,2,0
 962303,Yes,12/01/2026 09:03:25 AM,Michael,Cefarello,White,Male,DT3,Detective,DB LPS,00091,1,0
-962304,Yes,12/01/2026 09:03:25 AM,Anthony,Celano,White,Male,SGT,Sergeant,M COURT,05415,1,0
+962304,Yes,12/01/2026 09:03:25 AM,Anthony,Celano,White,Male,SGT,Sergeant,M COURT,05415,2,0
 962305,Yes,12/01/2026 09:03:25 AM,Jerry,Celus,Black,Male,PO,Police Officer,073 PCT,24856,6,1
 962306,Yes,12/01/2026 09:03:25 AM,Amir,Cepeda,Hispanic,Male,PO,Police Officer,044 PCT,24724,4,0
 962307,Yes,12/01/2026 09:03:25 AM,Arundeep,Chaggar,Asian,Male,SGT,Sergeant,034 PCT,04687,4,0
@@ -75372,7 +75372,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 963076,Yes,12/01/2026 09:03:25 AM,Anes,Ibrahimagic,White,Male,PO,Police Officer,OPS DIV,23973,1,1
 963077,No,10/01/2025 03:16:06 PM,Brooks,Ingram,Black,Male,PO,Police Officer,PSA2 VIPER2,22859,2,0
 963078,No,01/04/2021 09:10:03 AM,Aaron,Irizarry,Hispanic,Male,POM,Police Officer,TB ATU,25058,0,0
-963079,Yes,12/01/2026 09:03:25 AM,Elethia,Jenkins,Black,Female,PO,Police Officer,076 PCT,21292,0,0
+963079,Yes,12/01/2026 09:03:25 AM,Elethia,Jenkins,Black,Female,PO,Police Officer,076 PCT,21292,1,0
 963080,No,06/02/2017 09:36:00 AM,Isha,John,Black,Female,POF,Police Officer,REC TNG,22969,0,0
 963081,No,11/01/2018 12:17:35 PM,Christophe,Johnson,White,Male,POM,Police Officer,104 PCT,20622,0,0
 963082,Yes,12/01/2026 09:03:25 AM,Samuel,Joseph,Black,Male,PO,Police Officer,NARCBBN,23982,0,0
@@ -75587,7 +75587,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 963298,Yes,12/01/2026 09:03:25 AM,John,Tepedino,White,Male,PO,Police Officer,120 PCT,20966,2,1
 963299,No,11/03/2025 03:48:47 PM,Stephanil,Then,Hispanic,Female,PO,Police Officer,NARCBBX,21778,0,0
 963300,Yes,12/01/2026 09:03:25 AM,Joshua,Thomas,Black,Male,PO,Police Officer,030 PCT,20672,1,0
-963301,Yes,12/01/2026 09:03:25 AM,Samuel,Fernandez,Hispanic,Male,PO,Police Officer,044 PCT,21638,3,0
+963301,Yes,12/01/2026 09:03:25 AM,Samuel,Fernandez,Hispanic,Male,PO,Police Officer,044 PCT,21638,4,0
 963302,No,09/02/2025 06:46:16 PM,Erica,Torres,Hispanic,Female,PO,Police Officer,040 PCT,21214,0,0
 963303,No,06/02/2022 10:48:42 AM,Roberto,Torres,Hispanic,Male,PO,Police Officer,TD 12,25339,0,0
 963304,Yes,12/01/2026 09:03:25 AM,Tatiana,Torres,Hispanic,Female,DT3,Detective,BX ASCS,07919,1,0
@@ -75793,7 +75793,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 963507,Yes,12/01/2026 09:03:25 AM,Kennisha,Ettienne,Black,Female,SGT,Sergeant,083 DV SQD,01256,0,0
 963508,Yes,12/01/2026 09:03:25 AM,Elisamparo,Fanas,Hispanic,Female,PO,Police Officer,043 DV SQD,09669,2,0
 963509,Yes,12/01/2026 09:03:25 AM,Jenelle,Farrell,Black,Female,PO,Police Officer,PBQS,02561,0,0
-963510,Yes,12/01/2026 09:03:25 AM,Michael,Fasano,White,Male,PO,Police Officer,120 PCT,00410,2,0
+963510,Yes,12/01/2026 09:03:25 AM,Michael,Fasano,White,Male,PO,Police Officer,120 PCT,00410,3,0
 963511,No,02/01/2023 05:06:11 PM,Adeed,Fayaz,Asian,Male,PO,Police Officer,066 PCT,03652,2,0
 963512,Yes,12/01/2026 09:03:25 AM,Marleny,Felipe,Hispanic,Female,PO,Police Officer,044 DV SQD,05307,1,0
 963513,No,06/02/2022 10:48:42 AM,Ariel,Fernandez,Hispanic,Male,PO,Police Officer,067 PCT,01897,0,0
@@ -76108,7 +76108,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 963834,No,07/06/2022 11:29:33 AM,Angeliesse,Acevedo,Hispanic,Female,PO,Police Officer,POL ACAD,27313,0,0
 963835,Yes,12/01/2026 09:03:25 AM,Isaac,Acosta,Hispanic,Male,SGT,Sergeant,024 PCT,00543,2,0
 963836,No,07/06/2020 12:10:29 PM,Michael,Rivera,Hispanic,Male,POM,Police Officer,044 PCT,15745,0,0
-963837,Yes,12/01/2026 09:03:25 AM,Omar,Aguilarmartinez,Hispanic,Male,DT3,Detective,NARCBBXS,03316,12,4
+963837,Yes,12/01/2026 09:03:25 AM,Omar,Aguilarmartinez,Hispanic,Male,DT3,Detective,NARCBBXS,03316,13,5
 963838,No,01/04/2021 09:10:03 AM,Christophe,Ahearn,White,Male,POM,Police Officer,005 PCT,15776,0,0
 963839,Yes,12/01/2026 09:03:25 AM,Aizah,Ahmed,Asian,Female,PO,Police Officer,P S B,25951,0,0
 963840,Yes,12/01/2026 09:03:25 AM,Sukhrob,Akhmedov,White,Male,SGT,Sergeant,IAB,00218,0,0
@@ -76220,12 +76220,12 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 963949,No,12/01/2023 11:56:45 AM,Luis,Delpezo,Hispanic,Male,PO,Police Officer,049 PCT,17506,3,1
 963951,Yes,12/01/2026 09:03:25 AM,Carmen,Delvalle,Hispanic,Female,PO,Police Officer,SSD YRT,15868,6,1
 963952,No,01/04/2023 10:52:01 AM,Jose,Deleon,Hispanic,Male,PO,Police Officer,PSA 8,22217,0,0
-963953,Yes,12/01/2026 09:03:25 AM,Michael,Delia,White,Male,SGT,Sergeant,114 PCT,01641,15,5
+963953,Yes,12/01/2026 09:03:25 AM,Michael,Delia,White,Male,SGT,Sergeant,114 PCT,01641,16,5
 963954,Yes,12/01/2026 09:03:25 AM,Tiffany,Dempsey,White,Female,SGT,Sergeant,IAB GRP 51,03489,1,0
 963955,No,09/01/2022 11:13:54 AM,Eduardo,Deoliveira,Hispanic,Male,PO,Police Officer,TD 30,23791,0,0
 963956,Yes,12/01/2026 09:03:25 AM,Breanna,Depasquale,White,Female,DT3,Detective,GVSU Z1 VR,06694,3,0
 963957,Yes,12/01/2026 09:03:25 AM,Vincent,Difinizio,White,Male,PO,Police Officer,101 PCT,26148,0,0
-963958,Yes,12/01/2026 09:03:25 AM,Doha,Diany,White,Female,SGT,Sergeant,TD 4,01383,0,0
+963958,Yes,12/01/2026 09:03:25 AM,Doha,Diany,White,Female,SGT,Sergeant,TD 4,01383,1,0
 963959,No,01/04/2021 09:10:03 AM,Brandon,Diaz,Hispanic,Male,POM,Police Officer,083 PCT,18233,0,0
 963960,Yes,12/01/2026 09:03:25 AM,Larissa,Diaz,Hispanic,Female,PO,Police Officer,HBM,25779,1,0
 963961,Yes,12/01/2026 09:03:25 AM,Kayla,Difiglia,White,Female,PO,Police Officer,076 PCT,25514,0,0
@@ -76478,7 +76478,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 964215,No,06/02/2022 10:48:42 AM,Steven,Piazza,White,Male,PO,Police Officer,083 PCT,21590,0,0
 964216,No,02/03/2020 10:58:44 AM,Joseph,Pidoto,Hispanic,Male,POM,Police Officer,107 PCT,24325,0,0
 964217,No,05/01/2018 11:44:46 AM,Shaun,Pikus,White,Male,POM,Police Officer,001 PCT,15407,0,0
-964218,Yes,12/01/2026 09:03:25 AM,Alexander,Pilkington,White,Male,SGT,Sergeant,PBXS,01796,5,0
+964218,Yes,12/01/2026 09:03:25 AM,Alexander,Pilkington,White,Male,SGT,Sergeant,PBXS,01796,6,0
 964219,No,01/02/2019 12:24:36 PM,Thomas,Pirrone,White,Male,POM,Police Officer,106 PCT,23632,0,0
 964220,No,04/02/2018 01:35:54 PM,Joseph,Polak,White,Male,POM,Police Officer,105 PCT,21592,0,0
 964221,Yes,12/01/2026 09:03:25 AM,Nestor,Amarantepolanco,Hispanic,Male,SGT,Sergeant,PSA 8,02652,4,2
@@ -76685,7 +76685,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 964426,Yes,12/01/2026 09:03:25 AM,Stacey,Carroll,Black,Female,PO,Police Officer,083 PCT,07083,2,1
 964427,No,09/02/2025 06:46:16 PM,Jessica,Carucci,White,Female,PO,Police Officer,MED DIV,08902,0,0
 964428,Yes,12/01/2026 09:03:25 AM,Deondre,Castello,Black,Male,DT2,Detective,INT EPU,04751,3,1
-964429,Yes,12/01/2026 09:03:25 AM,Sergio,Castillo,Hispanic,Male,SGT,Sergeant,120 PCT,04131,17,3
+964429,Yes,12/01/2026 09:03:25 AM,Sergio,Castillo,Hispanic,Male,SGT,Sergeant,120 PCT,04131,18,4
 964430,Yes,12/01/2026 09:03:25 AM,Daniel,Castro,Hispanic,Male,PO,Police Officer,001 PCT,01441,3,0
 964431,No,02/03/2022 10:46:04 AM,Samuel,Castro,Hispanic,Male,PO,Police Officer,084 PCT,02294,0,0
 964432,No,04/04/2023 11:30:11 AM,Robrean,Cayemitte,Black,Female,PO,Police Officer,069 PCT,05829,1,0
@@ -76949,7 +76949,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 964700,Yes,12/01/2026 09:03:25 AM,Anabell,Perez,Hispanic,Female,PO,Police Officer,OPS DIV,01099,3,1
 964701,No,07/03/2023 01:23:58 PM,Christopher,Perez,Hispanic,Male,PO,Police Officer,044 PCT,04068,0,0
 964702,Yes,12/01/2026 09:03:25 AM,Joseph,Peters,White,Male,PO,Police Officer,110 PCT,05558,3,1
-964703,Yes,12/01/2026 09:03:25 AM,Michael,Petrino,White,Male,SGT,Sergeant,120 PCT,05035,5,1
+964703,Yes,12/01/2026 09:03:25 AM,Michael,Petrino,White,Male,SGT,Sergeant,120 PCT,05035,6,1
 964704,Yes,12/01/2026 09:03:25 AM,Joseph,Petronio,White,Male,DTS,Detective,ESS 01,01738,3,0
 964705,Yes,12/01/2026 09:03:25 AM,Franklyn,Phillip,Black,Male,PO,Police Officer,115 PCT,10468,0,0
 964706,Yes,12/01/2026 09:03:25 AM,Crystal,Pineda,Hispanic,Female,SGT,Sergeant,GUARD TF,01559,0,0
@@ -78219,7 +78219,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 965999,Yes,12/01/2026 09:03:25 AM,Kelsey,Columna,Hispanic,Female,SGT,Sergeant,046 PCT,00399,0,0
 966000,Yes,12/01/2026 09:03:25 AM,Jonathan,Connors,White,Male,DTS,Detective,071 PCT,01439,1,1
 966001,No,11/03/2023 11:08:17 AM,James,Cook,White,Male,PO,Police Officer,047 PCT,13507,2,0
-966002,Yes,12/01/2026 09:03:25 AM,Salvador,Cornejocastillo,Hispanic,Male,PO,Police Officer,040 PCT,09217,6,1
+966002,Yes,12/01/2026 09:03:25 AM,Salvador,Cornejocastillo,Hispanic,Male,PO,Police Officer,040 PCT,09217,7,1
 966003,Yes,12/01/2026 09:03:25 AM,John,Corry,White,Male,SGT,Sergeant,105 PCT,03414,2,0
 966004,Yes,12/01/2026 09:03:25 AM,Ranfiel,Cortorreal,Hispanic,Male,PO,Police Officer,006 PCT,09248,1,0
 966005,Yes,12/01/2026 09:03:25 AM,Sadique,Cottlehaddaway,Black,Male,SGT,Sergeant,113 PCT,03335,12,3
@@ -78273,7 +78273,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 966054,Yes,12/01/2026 09:03:25 AM,Glen,Figueroa,Hispanic,Male,PO,Police Officer,TB ATU,14701,0,0
 966055,No,03/01/2019 12:00:54 PM,Andre,Figueroa,Hispanic,Male,POM,Police Officer,063 PCT,14129,0,0
 966056,No,07/02/2021 08:54:22 AM,Franco,Fino,White,Male,POM,Police Officer,049 PCT,00281,0,0
-966057,Yes,12/01/2026 09:03:25 AM,Steven,Fiorenza,White,Male,PO,Police Officer,062 PCT,27533,5,0
+966057,Yes,12/01/2026 09:03:25 AM,Steven,Fiorenza,White,Male,PO,Police Officer,062 PCT,27533,6,1
 966058,No,06/04/2024 11:23:29 AM,Scott,Fiske,White,Male,PO,Police Officer,047 DET,13610,2,0
 966059,Yes,12/01/2026 09:03:25 AM,Latifah,Fitzalbert,Black,Female,PO,Police Officer,CAB COD,09484,1,1
 966060,No,05/02/2023 09:58:57 AM,Albert,Flores,Hispanic,Male,PO,Police Officer,047 PCT,09585,2,0
@@ -78498,7 +78498,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 966285,No,02/03/2020 10:58:44 AM,Amanda,Pyne,White,Female,POF,Police Officer,108 PCT,00540,0,0
 966287,Yes,12/01/2026 09:03:25 AM,Brian,Jaquez,Hispanic,Male,PO,Police Officer,042 PCT,13354,4,0
 966288,Yes,12/01/2026 09:03:25 AM,Jorge,Quiles,Hispanic,Male,PO,Police Officer,061 PCT,07970,6,3
-966289,Yes,12/01/2026 09:03:25 AM,Mahbubur,Rahman,Asian,Male,SGT,Sergeant,IAB IU 33,05000,2,1
+966289,Yes,12/01/2026 09:03:25 AM,Mahbubur,Rahman,Asian,Male,SGT,Sergeant,IAB IU 33,05000,3,1
 966290,Yes,12/01/2026 09:03:25 AM,Taroon,Ramharakh,Asian,Male,PO,Police Officer,025 PCT,11597,6,1
 966291,Yes,12/01/2026 09:03:25 AM,Alan,Ramirez,Hispanic,Male,PO,Police Officer,TD 33,11241,4,1
 966292,No,06/01/2021 10:11:02 AM,Alexandre,Ramirez,Hispanic,Male,POM,Police Officer,044 PCT,06982,0,0
@@ -78697,7 +78697,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 966488,No,12/02/2019 12:43:11 PM,Wayne,Caldicott,White,Male,POM,Police Officer,103 PCT,12656,0,0
 966489,No,03/01/2021 10:57:30 AM,Paola,Callejas,Hispanic,Female,POF,Police Officer,073 PCT,17042,0,0
 966490,Yes,12/01/2026 09:03:25 AM,Alexander,Camera,White,Male,PO,Police Officer,MTN PCT,15606,1,0
-966491,Yes,12/01/2026 09:03:25 AM,Jonathan,Cancel,Hispanic,Male,PO,Police Officer,044 PCT,02493,5,2
+966491,Yes,12/01/2026 09:03:25 AM,Jonathan,Cancel,Hispanic,Male,PO,Police Officer,044 PCT,02493,6,2
 966492,Yes,12/01/2026 09:03:25 AM,Shqipe,Vidal,White,Female,PO,Police Officer,TD 1,12672,0,0
 966493,Yes,12/01/2026 09:03:25 AM,Eric,Caputo,White,Male,PO,Police Officer,114 PCT,02534,0,0
 966494,Yes,12/01/2026 09:03:25 AM,Jennifer,Caruso,White,Female,PO,Police Officer,010 DET,00168,6,0
@@ -78991,7 +78991,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 966792,Yes,12/01/2026 09:03:25 AM,Camica,Raffington,Black,Female,PO,Police Officer,PSA 1,07667,0,0
 966793,Yes,12/01/2026 09:03:25 AM,Nazir,Raghubir,Asian,Male,PO,Police Officer,PBBN SECURITY,18318,13,1
 966794,Yes,12/01/2026 09:03:25 AM,Mokhlesur,Rahman,Asian,Male,PO,Police Officer,TD 11,16372,0,0
-966795,Yes,12/01/2026 09:03:25 AM,Morshedur,Rahman,Asian,Male,PO,Police Officer,PSA 3,04571,0,0
+966795,Yes,12/01/2026 09:03:25 AM,Morshedur,Rahman,Asian,Male,PO,Police Officer,PSA 3,04571,1,0
 966796,No,10/01/2020 10:12:04 AM,Travis,Rambert,Black,Male,POM,Police Officer,M E L D,10523,0,0
 966797,No,03/01/2024 10:12:10 AM,Calvin,Ramdehall,Hispanic,Male,PO,Police Officer,TD 34,07835,1,0
 966798,Yes,12/01/2026 09:03:25 AM,Francisco,Ramirez,Hispanic,Male,PO,Police Officer,OPS DIV,11747,1,0
@@ -79099,7 +79099,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 966902,Yes,12/01/2026 09:03:25 AM,Anthony,Velazquez,Hispanic,Male,PO,Police Officer,OPS DIV,03355,1,0
 966903,Yes,12/01/2026 09:03:25 AM,Nicholas,Vonohlen,White,Male,PO,Police Officer,TD 34,08254,2,0
 966904,No,11/03/2020 10:52:53 AM,Matthew,Ward,Hispanic,Male,POM,Police Officer,MTS PCT,19862,0,0
-966905,Yes,12/01/2026 09:03:25 AM,Ali,Willacy,Black,Male,PO,Police Officer,BN SU ALU,12365,11,1
+966905,Yes,12/01/2026 09:03:25 AM,Ali,Willacy,Black,Male,PO,Police Officer,BN SU ALU,12365,12,1
 966906,No,12/02/2019 12:43:11 PM,Alexandra,Williams,White,Female,POF,Police Officer,MTS PCT,03387,0,0
 966907,Yes,12/01/2026 09:03:25 AM,Devon,Williams,Black,Male,PO,Police Officer,122 PCT,03397,2,0
 966908,Yes,12/01/2026 09:03:25 AM,Timothy,Williams,Black,Male,PO,Police Officer,071 PCT,04793,3,0
@@ -79185,7 +79185,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 966995,Yes,12/01/2026 09:03:25 AM,Kiersten,Chambers,White,Female,SGT,Sergeant,UPTU,04957,5,4
 966996,No,02/01/2024 09:15:05 AM,Dieunane,Vansoest,Black,Female,PO,Police Officer,041 PCT,24873,1,0
 966997,No,03/01/2019 12:00:54 PM,Maria,Charles,Black,Female,POF,Police Officer,REC TNG,23394,0,0
-966998,Yes,12/01/2026 09:03:25 AM,Arturo,Chavez,Hispanic,Male,PO,Police Officer,PSA 3,28684,3,0
+966998,Yes,12/01/2026 09:03:25 AM,Arturo,Chavez,Hispanic,Male,PO,Police Officer,PSA 3,28684,4,0
 966999,No,01/02/2024 12:38:11 PM,Sophia,Chen,Asian,Female,PO,Police Officer,TD 2,29137,0,0
 967000,Yes,12/01/2026 09:03:25 AM,Sarah,Chironno,White,Female,PO,Police Officer,116 PCT,24894,3,1
 967001,No,04/01/2019 12:23:30 PM,Amela,Cirikovic,White,Female,POF,Police Officer,REC TNG,23414,0,0
@@ -79419,7 +79419,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 967233,Yes,12/01/2026 09:03:25 AM,Cristian,Yepesalzate,Hispanic,Male,PO,Police Officer,ESS 01,24429,9,2
 967234,Yes,12/01/2026 09:03:25 AM,Robert,Orlando,Hispanic,Male,SGT,Sergeant,123 DV SQD,01878,2,0
 967236,Yes,12/01/2026 09:03:25 AM,Jorge,Ortiz,Hispanic,Male,PO,Police Officer,040 PCT,25387,6,4
-967237,Yes,12/01/2026 09:03:25 AM,Stefano,Osso,White,Male,PO,Police Officer,033 PCT,30066,2,0
+967237,Yes,12/01/2026 09:03:25 AM,Stefano,Osso,White,Male,PO,Police Officer,033 PCT,30066,3,0
 967238,Yes,12/01/2026 09:03:25 AM,Jeanette,Guerra,Hispanic,Female,PO,Police Officer,MED DIV,23620,1,0
 967239,No,05/03/2021 11:03:51 AM,Justin,Palladino,White,Male,POM,Police Officer,044 PCT,30559,1,0
 967240,Yes,12/01/2026 09:03:25 AM,Vincent,Pape,Hispanic,Male,PO,Police Officer,ESS 07,30578,2,2
@@ -79540,7 +79540,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 967358,Yes,12/01/2026 09:03:25 AM,Joseph,Sung,Asian,Male,PO,Police Officer,110 DET,29671,2,1
 967359,No,01/02/2020 02:22:15 PM,Lowell,Tapia,Hispanic,Male,POM,Police Officer,REC TNG,26275,0,0
 967360,Yes,12/01/2026 09:03:25 AM,Drew,Tatzel,White,Male,DT3,Detective,INT FIO PRG,07378,3,0
-967361,Yes,12/01/2026 09:03:25 AM,Idaniel,Taveras,Hispanic,Male,PO,Police Officer,PSA 5,25670,12,4
+967361,Yes,12/01/2026 09:03:25 AM,Idaniel,Taveras,Hispanic,Male,PO,Police Officer,PSA 5,25670,13,4
 967362,Yes,12/01/2026 09:03:25 AM,Arlene,Tejada,Hispanic,Female,PO,Police Officer,033 PCT,26288,1,0
 967363,Yes,12/01/2026 09:03:25 AM,Manny,Tejada,Hispanic,Male,PO,Police Officer,YOUTH STRAT,23659,0,0
 967364,Yes,12/01/2026 09:03:25 AM,Mdthowhed,Talukder,Asian,Male,PO,Police Officer,067 PCT,26269,0,0
@@ -79726,7 +79726,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 967551,Yes,12/01/2026 09:03:25 AM,Akmannur,Hossain,Asian,Male,PO,Police Officer,M COURT,05072,2,1
 967552,Yes,12/01/2026 09:03:25 AM,Jamshad,Hossain,Asian,Male,PO,Police Officer,TD 33,09712,1,0
 967553,Yes,12/01/2026 09:03:25 AM,Andre,Hull,Black,Male,PO,Police Officer,TD 32,09736,0,0
-967554,Yes,12/01/2026 09:03:25 AM,Berson,Hyppolite,Black,Male,DT3,Detective,WARRSEC,03125,1,0
+967554,Yes,12/01/2026 09:03:25 AM,Berson,Hyppolite,Black,Male,DT3,Detective,WARRSEC,03125,2,1
 967555,Yes,12/01/2026 09:03:25 AM,Nahounou,Ibo,Black,Male,PO,Police Officer,CW TRAF TF,15379,2,0
 967556,Yes,12/01/2026 09:03:25 AM,Paul,Incorvaia,White,Male,SGT,Sergeant,INT FIO PRG,03844,5,1
 967557,Yes,12/01/2026 09:03:25 AM,Talha,Iqbal,Asian,Male,PO,Police Officer,LEG BUR,02521,0,0
@@ -79812,7 +79812,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 967637,No,12/02/2019 12:43:11 PM,Felix,Padilla,Hispanic,Male,POM,Police Officer,REC TNG,00000,0,0
 967638,Yes,12/01/2026 09:03:25 AM,Aida,Pagan,Hispanic,Female,PO,Police Officer,050 PCT,05235,1,0
 967639,No,01/04/2021 09:10:03 AM,Nicholas,Paldino,White,Male,POM,Police Officer,110 PCT,09969,0,0
-967640,Yes,12/01/2026 09:03:25 AM,Paul,Pee,Asian,Male,PO,Police Officer,017 DET,12937,2,0
+967640,Yes,12/01/2026 09:03:25 AM,Paul,Pee,Asian,Male,PO,Police Officer,017 DET,12937,3,0
 967641,Yes,12/01/2026 09:03:25 AM,Victor,Peguero,Hispanic,Male,PO,Police Officer,TD 3,02772,1,0
 967642,Yes,12/01/2026 09:03:25 AM,Jeffrey,Peloso,White,Male,PO,Police Officer,SS DIV,12938,2,0
 967643,No,09/03/2024 12:58:56 PM,Massiel,Pena,Hispanic,Female,PO,Police Officer,046 PCT,04208,2,0
@@ -80029,7 +80029,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 967857,Yes,12/01/2026 09:03:25 AM,Ketisha,Edwards,Black,Female,PO,Police Officer,071 PCT,15424,1,1
 967858,Yes,12/01/2026 09:03:25 AM,Justin,Einwechter,White,Male,PO,Police Officer,067 DV SQD,19594,1,0
 967859,Yes,12/01/2026 09:03:25 AM,Justin,Eith,White,Male,PO,Police Officer,SRG 1,15107,1,0
-967860,Yes,12/01/2026 09:03:25 AM,Noah,Elrowmeim,White,Male,SGT,Sergeant,UPTU,01406,5,1
+967860,Yes,12/01/2026 09:03:25 AM,Noah,Elrowmeim,White,Male,SGT,Sergeant,UPTU,01406,6,1
 967861,Yes,12/01/2026 09:03:25 AM,Dennis,Elkin,White,Male,DT3,Detective,BS VICE,00545,1,0
 967862,Yes,12/01/2026 09:03:25 AM,Mohammad,Erfan,Asian,Male,SGT,Sergeant,TD 23,05190,0,0
 967863,Yes,12/01/2026 09:03:25 AM,Orlando,Espinoza,Hispanic,Male,PO,Police Officer,047 PCT,21425,2,2
@@ -80211,7 +80211,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 968043,No,06/02/2022 10:48:42 AM,Noel,Nunez,Hispanic,Male,PO,Police Officer,TD 2,18726,0,0
 968044,Yes,12/01/2026 09:03:25 AM,Samantha,Latona,White,Female,PO,Police Officer,PBSI,14731,0,0
 968045,No,12/05/2022 10:21:03 AM,Paul,Ogrady,White,Male,PO,Police Officer,043 PCT,20685,1,1
-968046,Yes,12/01/2026 09:03:25 AM,Hannah,Oreilly,White,Female,SGT,Sergeant,MED DIV,00482,2,0
+968046,Yes,12/01/2026 09:03:25 AM,Hannah,Oreilly,White,Female,SGT,Sergeant,MED DIV,00482,3,0
 968047,Yes,12/01/2026 09:03:25 AM,Maria,Olavarrianegron,Hispanic,Female,PO,Police Officer,084 PCT,20115,0,0
 968048,Yes,12/01/2026 09:03:25 AM,Johnny,Osorio,Hispanic,Male,PO,Police Officer,EXT LV,18978,1,0
 968049,Yes,12/01/2026 09:03:25 AM,Sudan,Osorio,Hispanic,Male,PO,Police Officer,ESU K9,20998,7,0
@@ -80223,7 +80223,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 968056,Yes,12/01/2026 09:03:25 AM,Md,Parvez,Asian,Male,PO,Police Officer,090 PCT,18999,1,0
 968058,Yes,12/01/2026 09:03:25 AM,Joshua,Pearaylall,Asian,Male,SGT,Sergeant,073 PCT,04358,2,2
 968059,No,08/02/2021 08:58:04 AM,Gabriel,Pecak,White,Male,POM,Police Officer,001 PCT,19339,0,0
-968060,Yes,12/01/2026 09:03:25 AM,John,Carty,Hispanic,Male,SGT,Sergeant,033 PCT,00212,12,3
+968060,Yes,12/01/2026 09:03:25 AM,John,Carty,Hispanic,Male,SGT,Sergeant,033 PCT,00212,13,3
 968061,No,08/01/2023 11:42:36 AM,Jonathan,Pena,Hispanic,Male,PO,Police Officer,007 PCT,20440,3,1
 968062,Yes,12/01/2026 09:03:25 AM,Jonathan,Pena,Hispanic,Male,PO,Police Officer,HWY 1,20141,1,0
 968063,Yes,12/01/2026 09:03:25 AM,Vidal,Pena,Hispanic,Male,PO,Police Officer,115 PCT,28357,1,0
@@ -80260,7 +80260,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 968095,Yes,12/01/2026 09:03:25 AM,Crystal,Rivera,Hispanic,Female,PO,Police Officer,YOUTH STRAT,21485,0,0
 968096,Yes,12/01/2026 09:03:25 AM,Travis,Rivera,Hispanic,Male,PO,Police Officer,048 PCT,18749,5,3
 968097,Yes,12/01/2026 09:03:25 AM,Kayfia,Robinson,Black,Female,PO,Police Officer,040 PCT,17458,2,0
-968098,Yes,12/01/2026 09:03:25 AM,Isander,Rodriguez,Hispanic,Male,PO,Police Officer,043 PCT,14148,2,0
+968098,Yes,12/01/2026 09:03:25 AM,Isander,Rodriguez,Hispanic,Male,PO,Police Officer,043 PCT,14148,3,0
 968099,Yes,12/01/2026 09:03:25 AM,Minoska,Rodriguez,Hispanic,Female,DT3,Detective,M ASCS,05554,0,0
 968100,No,08/01/2019 09:35:50 AM,Paula,Rodriguez,Hispanic,Female,POF,Police Officer,REC TNG,6665,0,0
 968101,Yes,12/01/2026 09:03:25 AM,Victor,Rodriguez,Hispanic,Male,PO,Police Officer,TD 11,20999,0,0
@@ -80513,7 +80513,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 968351,Yes,12/01/2026 09:03:25 AM,Matthew,Crudele,White,Male,PO,Police Officer,023 PCT,13243,11,7
 968352,No,06/02/2025 11:55:01 AM,Jeverson,Cruz,Hispanic,Male,PO,Police Officer,045 PCT,16760,1,1
 968353,Yes,12/01/2026 09:03:25 AM,Kenida,Cruz,Hispanic,Female,PO,Police Officer,044 PCT,09504,0,0
-968354,Yes,12/01/2026 09:03:25 AM,Marilyn,Cruz,Hispanic,Female,PO,Police Officer,050 PCT,23248,3,0
+968354,Yes,12/01/2026 09:03:25 AM,Marilyn,Cruz,Hispanic,Female,PO,Police Officer,050 PCT,23248,4,0
 968355,Yes,12/01/2026 09:03:25 AM,Randy,Cruz,Hispanic,Male,PO,Police Officer,CO RESPONSE,08475,1,0
 968356,Yes,12/01/2026 09:03:25 AM,Christie,Ramos,Hispanic,Female,PO,Police Officer,INT UOU,10713,0,0
 968357,No,11/01/2022 10:17:58 AM,Bianca,Cumberbatch,Black,Female,PO,Police Officer,073 PCT,13267,0,0
@@ -80591,7 +80591,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 968431,Yes,12/01/2026 09:03:25 AM,John,Gavan,White,Male,PO,Police Officer,112 PCT,07615,0,0
 968432,Yes,12/01/2026 09:03:25 AM,Florian,Gega,White,Male,PO,Police Officer,TARU,10702,2,0
 968433,Yes,12/01/2026 09:03:25 AM,Lisandro,Rodriguez,Hispanic,Male,PO,Police Officer,EXT LV,09145,2,1
-968434,Yes,12/01/2026 09:03:25 AM,Robert,Genao,Hispanic,Male,PO,Police Officer,050 PCT,22546,1,0
+968434,Yes,12/01/2026 09:03:25 AM,Robert,Genao,Hispanic,Male,PO,Police Officer,050 PCT,22546,2,0
 968435,Yes,12/01/2026 09:03:25 AM,Marina,Genin,White,Female,DT3,Detective,DB HATE,05869,3,1
 968436,Yes,12/01/2026 09:03:25 AM,Thomas,Geoghegan,White,Male,PO,Police Officer,SI COURT,10569,0,0
 968437,No,02/02/2026 11:31:25 AM,Brielle,George,Black,Female,PO,Police Officer,NARCBBX,07641,3,1
@@ -80870,7 +80870,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 968715,No,03/01/2023 03:17:30 PM,Kevin,Portillo,Hispanic,Male,PO,Police Officer,045 PCT,27476,0,0
 968716,Yes,12/01/2026 09:03:25 AM,Michael,Powers,White,Male,PO,Police Officer,111 PCT,18262,0,0
 968717,No,11/02/2026 08:26:02 AM,Arun,Prashad,Asian,Male,PO,Police Officer,028 PCT,07099,5,2
-968718,Yes,12/01/2026 09:03:25 AM,Irene,Prentzas,White,Female,PO,Police Officer,INT FIO PRG,27045,1,0
+968718,Yes,12/01/2026 09:03:25 AM,Irene,Prentzas,White,Female,PO,Police Officer,INT FIO PRG,27045,2,0
 968719,Yes,12/01/2026 09:03:25 AM,Jaylin,Pressley,Black,Male,PO,Police Officer,052 PCT,09005,2,1
 968720,No,11/01/2022 10:17:58 AM,Nelson,Dejesus,Hispanic,Male,PO,Police Officer,MELD,23335,0,0
 968721,Yes,12/01/2026 09:03:25 AM,Yarisa,Puello,Hispanic,Female,PO,Police Officer,PSA 7,27503,2,1
@@ -80927,7 +80927,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 968774,No,08/02/2022 02:13:34 PM,Sarena,Salonia,White,Female,PO,Police Officer,MTN PCT,22294,0,0
 968775,Yes,12/01/2026 09:03:25 AM,Joshua,Samet,White,Male,PO,Police Officer,EXT LV,18435,1,0
 968776,No,06/02/2022 10:48:42 AM,Lewis,Sanchez,Hispanic,Male,PO,Police Officer,042 PCT,06355,0,0
-968777,Yes,12/01/2026 09:03:25 AM,Joewel,Sanders,Black,Male,PO,Police Officer,010 PCT,09172,1,0
+968777,Yes,12/01/2026 09:03:25 AM,Joewel,Sanders,Black,Male,PO,Police Officer,010 PCT,09172,2,1
 968778,Yes,12/01/2026 09:03:25 AM,Liam,Sangiorgio,White,Male,PO,Police Officer,PSA 8,25948,1,0
 968779,Yes,12/01/2026 09:03:25 AM,Arselly,Santana,Hispanic,Female,PO,Police Officer,PB CAD,08121,0,0
 968780,Yes,12/01/2026 09:03:25 AM,Jonathan,Santiago,Hispanic,Male,PO,Police Officer,060 PCT,09174,1,0
@@ -81134,7 +81134,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 968989,Yes,12/01/2026 09:03:25 AM,Hugh,Campbell,Black,Male,PO,Police Officer,067 PCT,27657,2,1
 968990,Yes,12/01/2026 09:03:25 AM,Paul,Campbell,Black,Male,PO,Police Officer,001 PCT,25364,0,0
 968991,No,08/02/2022 02:13:34 PM,Philip,Campbell,White,Male,PO,Police Officer,052 PCT,29229,0,0
-968992,Yes,12/01/2026 09:03:25 AM,Alexander,Campos,Hispanic,Male,PO,Police Officer,067 DET,23389,4,0
+968992,Yes,12/01/2026 09:03:25 AM,Alexander,Campos,Hispanic,Male,PO,Police Officer,067 DET,23389,5,0
 968993,Yes,12/01/2026 09:03:25 AM,Johnny,Campoverde,Hispanic,Male,PO,Police Officer,052 PCT,07358,1,0
 968994,No,12/02/2024 06:52:10 PM,Patrick,Carlin,White,Male,PO,Police Officer,005 PCT,11356,0,0
 968995,Yes,12/01/2026 09:03:25 AM,Tyler,Carlucci,White,Male,PO,Police Officer,112 PCT,27664,2,0
@@ -81470,7 +81470,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 969338,No,07/02/2024 10:28:37 AM,Michael,Rondinelli,White,Male,PO,Police Officer,072 PCT,28951,2,0
 969339,Yes,12/01/2026 09:03:25 AM,Natalie,Rosa,Hispanic,Female,PO,Police Officer,TD 34,09468,1,0
 969340,Yes,12/01/2026 09:03:25 AM,Angel,Rosa,Hispanic,Male,PO,Police Officer,DBMS,08059,0,0
-969342,Yes,12/01/2026 09:03:25 AM,Deredel,Rosario,Hispanic,Male,PO,Police Officer,BXS CRT,23291,21,3
+969342,Yes,12/01/2026 09:03:25 AM,Deredel,Rosario,Hispanic,Male,PO,Police Officer,BXS CRT,23291,23,3
 969343,Yes,12/01/2026 09:03:25 AM,Stacy,Rozon,Hispanic,Female,PO,Police Officer,OPS DIV,09687,0,0
 969344,No,04/01/2024 10:40:49 AM,Kevin,Russo,White,Male,PO,Police Officer,044 PCT,23293,6,0
 969345,Yes,12/01/2026 09:03:25 AM,Marlan,Sabb,Black,Male,PO,Police Officer,OPS DIV,22886,0,0
@@ -81562,7 +81562,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 969432,Yes,12/01/2026 09:03:25 AM,David,Wright,Black,Male,PO,Police Officer,HARBOR,10337,3,1
 969433,Yes,12/01/2026 09:03:25 AM,Janae,Young,Black,Female,PO,Police Officer,001 PCT,27922,1,0
 969434,Yes,12/01/2026 09:03:25 AM,Kevin,Young,Black,Male,PO,Police Officer,120 PCT,27202,10,5
-969435,Yes,12/01/2026 09:03:25 AM,Karay,Yu,Asian,Male,PO,Police Officer,088 PCT,08129,2,0
+969435,Yes,12/01/2026 09:03:25 AM,Karay,Yu,Asian,Male,PO,Police Officer,088 PCT,08129,3,0
 969436,Yes,12/01/2026 09:03:25 AM,Andrew,Yuen,Asian,Male,PO,Police Officer,LIC DIV,20061,0,0
 969437,Yes,12/01/2026 09:03:25 AM,Miranda,Antuofermo,White,Female,PO,Police Officer,007 DET,25132,5,1
 969438,Yes,12/01/2026 09:03:25 AM,Stephanie,Zarro,White,Female,PO,Police Officer,BK ASCS,10475,1,0
@@ -81725,7 +81725,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 969601,No,12/02/2024 06:52:10 PM,Thomas,Conelli,White,Male,PO,Police Officer,102 PCT,21060,2,1
 969602,Yes,12/01/2026 09:03:25 AM,Vicente,Constantine,Hispanic,Male,PO,Police Officer,034 DV SQD,22367,1,1
 969603,No,10/01/2025 03:16:06 PM,Michael,Conte,White,Male,PO,Police Officer,103 PCT,25821,3,0
-969604,Yes,12/01/2026 09:03:25 AM,Kevin,Coogan,White,Male,PO,Police Officer,PA SITE&SECUR,18952,3,1
+969604,Yes,12/01/2026 09:03:25 AM,Kevin,Coogan,White,Male,PO,Police Officer,PA SITE&SECUR,18952,4,1
 969605,Yes,12/01/2026 09:03:25 AM,Jessica,Kopyta,White,Female,PO,Police Officer,PSA 2,16897,0,0
 969606,No,10/03/2023 08:51:18 AM,Daniel,Corado,Hispanic,Male,PO,Police Officer,PSA 2,17281,1,0
 969607,No,02/01/2023 05:06:11 PM,Ashley,Corby,White,Female,PO,Police Officer,114 PCT,19674,0,0
@@ -81782,7 +81782,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 969659,Yes,12/01/2026 09:03:25 AM,Nicholas,Ditore,White,Male,PO,Police Officer,123 PCT,27913,1,0
 969660,No,05/01/2024 09:57:12 AM,Michael,Doerler,White,Male,PO,Police Officer,110 PCT,24760,3,0
 969661,No,08/01/2025 12:44:45 PM,Deandre,Dorsey,Black,Male,PO,Police Officer,PSA 6,23076,1,0
-969662,Yes,12/01/2026 09:03:25 AM,Waldy,Dotelventura,Hispanic,Male,DTS,Detective,033 PCT,00446,1,0
+969662,Yes,12/01/2026 09:03:25 AM,Waldy,Dotelventura,Hispanic,Male,DTS,Detective,033 PCT,00446,2,0
 969663,No,09/01/2022 11:13:54 AM,James,Doughty,White,Male,PO,Police Officer,PSA 3,24941,0,0
 969664,No,08/02/2022 02:13:34 PM,Timothy,Dowd,White,Male,PO,Police Officer,052 PCT,25015,0,0
 969665,Yes,12/01/2026 09:03:25 AM,Nicole,Dreyfus,White,Female,PO,Police Officer,H BKLYN,25075,1,0
@@ -82261,7 +82261,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 970152,Yes,12/01/2026 09:03:25 AM,Laury,Rodriguez,Hispanic,Female,PO,Police Officer,024 PCT,14586,0,0
 970153,Yes,12/01/2026 09:03:25 AM,Yliana,Jerez,Hispanic,Female,PO,Police Officer,MN CAS,15273,2,0
 970154,No,04/01/2021 09:12:26 AM,Mirluis,Rodriguez,Hispanic,Female,POF,Police Officer,REC TNG,16316,0,0
-970155,Yes,12/01/2026 09:03:25 AM,Rafi,Rodriguezjoaquin,Hispanic,Male,PO,Police Officer,PBMN SU NST,16988,3,0
+970155,Yes,12/01/2026 09:03:25 AM,Rafi,Rodriguezjoaquin,Hispanic,Male,PO,Police Officer,PBMN SU NST,16988,4,0
 970156,No,12/01/2020 01:34:33 PM,Wilson,Rodriguezpena,Hispanic,Male,POM,Police Officer,REC TNG,00000,0,0
 970157,Yes,12/01/2026 09:03:25 AM,Carolyn,Rodriguezperez,Hispanic,Female,PO,Police Officer,108 PCT,22404,0,0
 970158,No,05/02/2022 10:01:40 AM,Daniel,Roell,White,Male,PO,Police Officer,107 PCT,22336,0,0
@@ -82601,7 +82601,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 970503,Yes,12/01/2026 09:03:25 AM,Emily,Elvir,Hispanic,Female,PO,Police Officer,001 PCT,08540,0,0
 970504,Yes,12/01/2026 09:03:25 AM,Sade,Emmanuel,Black,Female,PO,Police Officer,TD 3,01258,2,1
 970505,Yes,12/01/2026 09:03:25 AM,Alejandro,Escobarpereira,Hispanic,Male,PO,Police Officer,TD 12,05641,0,0
-970506,Yes,12/01/2026 09:03:25 AM,Christopher,Espinal,Hispanic,Male,PO,Police Officer,040 PCT,06356,2,0
+970506,Yes,12/01/2026 09:03:25 AM,Christopher,Espinal,Hispanic,Male,PO,Police Officer,040 PCT,06356,3,0
 970507,Yes,12/01/2026 09:03:25 AM,Erica,Espinal,Hispanic,Female,PO,Police Officer,PSA 5,06829,0,0
 970508,Yes,12/01/2026 09:03:25 AM,Christy,Esteban,Hispanic,Female,PO,Police Officer,026 PCT,07676,2,0
 970509,No,04/01/2021 09:12:26 AM,Ettore,Estupinan,White,Male,POM,Police Officer,REC TNG,8551,0,0
@@ -82686,7 +82686,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 970589,No,06/01/2021 10:11:02 AM,Mohammad,Hasan,Asian,Male,POM,Police Officer,REC TNG,12346,0,0
 970590,No,03/01/2023 03:17:30 PM,Sonia,Hazel,Asian,Female,PO,Police Officer,013 PCT,01360,0,0
 970591,Yes,12/01/2026 09:03:25 AM,Craig,Heffernan,White,Male,PO,Police Officer,ESU,01279,2,1
-970592,Yes,12/01/2026 09:03:25 AM,Christopher,Hendrickson,White,Male,PO,Police Officer,NARCBBXN,09384,10,3
+970592,Yes,12/01/2026 09:03:25 AM,Christopher,Hendrickson,White,Male,PO,Police Officer,NARCBBXN,09384,11,3
 970593,Yes,12/01/2026 09:03:25 AM,Altaira,Hernandez,Hispanic,Female,PO,Police Officer,019 DV SQD,02427,0,0
 970594,No,06/01/2021 10:11:02 AM,Anastasia,Hernandez,Hispanic,Female,POF,Police Officer,REC TNG,12352,0,0
 970595,Yes,12/01/2026 09:03:25 AM,Edwin,Hernandez,Hispanic,Male,PO,Police Officer,048 PCT,09387,1,0
@@ -82740,7 +82740,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 970644,Yes,12/01/2026 09:03:25 AM,Anil,Kumar,Asian,Male,PO,Police Officer,023 PCT,07986,0,0
 970645,No,08/02/2021 08:58:04 AM,Luke,Kunar,White,Male,POM,Police Officer,041 PCT,08834,0,0
 970646,No,07/02/2021 08:54:22 AM,Dior,Kurbanov,White,Male,POM,Police Officer,REC TNG,08835,0,0
-970647,Yes,12/01/2026 09:03:25 AM,David,Kurti,White,Male,PO,Police Officer,PBQN SU NST,09475,3,0
+970647,Yes,12/01/2026 09:03:25 AM,David,Kurti,White,Male,PO,Police Officer,PBQN SU NST,09475,4,0
 970648,Yes,12/01/2026 09:03:25 AM,Hiulam,Kwok,Asian,Female,PO,Police Officer,TD 33,01993,0,0
 970649,No,07/02/2021 08:54:22 AM,Haolun,Lai,Asian,Male,POM,Police Officer,REC TNG,09477,0,0
 970650,Yes,12/01/2026 09:03:25 AM,Palden,Lama,Asian,Male,PO,Police Officer,040 PCT,09526,5,0
@@ -82976,7 +82976,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 970887,Yes,12/01/2026 09:03:25 AM,Andrew,Tesoriero,White,Male,PO,Police Officer,FTS,01752,3,0
 970888,Yes,12/01/2026 09:03:25 AM,Justin,Thomas,White,Male,PO,Police Officer,INS TRN,02234,4,0
 970890,Yes,12/01/2026 09:03:25 AM,Sharmaine,Thomasjoseph,Black,Female,PO,Police Officer,073 PCT,02653,0,0
-970891,Yes,12/01/2026 09:03:25 AM,Vickram,Tilakdhari,Asian,Male,PO,Police Officer,030 PCT,03973,2,0
+970891,Yes,12/01/2026 09:03:25 AM,Vickram,Tilakdhari,Asian,Male,PO,Police Officer,030 PCT,03973,3,0
 970892,Yes,12/01/2026 09:03:25 AM,Christopher,Timothy,Hispanic,Male,DTS,Detective,023 PCT,00383,5,0
 970893,No,06/01/2021 10:11:02 AM,Nyasia,Tindal,Black,Female,POF,Police Officer,REC TNG,02667,0,0
 970894,Yes,12/01/2026 09:03:25 AM,Rafaela,Tolentinoacevedo,Hispanic,Female,DTS,Detective,023 PCT,02189,1,0
@@ -83015,7 +83015,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 970927,No,10/03/2022 02:09:50 PM,Michael,Villanueva,Hispanic,Male,PO,Police Officer,TD 33,04832,0,0
 970928,No,07/02/2024 10:28:37 AM,Samuel,Vira,White,Male,PO,Police Officer,PSA 1,04046,0,0
 970929,No,01/04/2022 08:23:15 AM,Brandon,Vivelobiscardi,White,Male,PO,Police Officer,028 PCT,04833,0,0
-970930,Yes,12/01/2026 09:03:25 AM,Sheheryar,Wali,Asian,Male,PO,Police Officer,076 PCT,05457,0,0
+970930,Yes,12/01/2026 09:03:25 AM,Sheheryar,Wali,Asian,Male,PO,Police Officer,076 PCT,05457,1,1
 970931,Yes,12/01/2026 09:03:25 AM,Rocheaa,Walker,Black,Male,PO,Police Officer,047 PCT,05475,2,0
 970932,Yes,12/01/2026 09:03:25 AM,Zheng,Wang,Asian,Male,PO,Police Officer,HWY 2,05494,2,0
 970933,Yes,12/01/2026 09:03:25 AM,Zuyang,Wang,Asian,Male,PO,Police Officer,BK COURT,01786,0,0
@@ -83201,7 +83201,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 971123,Yes,12/01/2026 09:03:25 AM,Ryan,Loeffel,Hispanic,Male,DTS,Detective,CW CRT,04617,10,1
 971124,No,03/01/2022 01:49:51 PM,Angelica,Londono,Hispanic,Female,PO,Police Officer,102 PCT,22448,0,0
 971125,No,08/02/2021 08:58:04 AM,Akshay,Luthra,Asian,Male,POM,Police Officer,REC TNG,24159,0,0
-971126,Yes,12/01/2026 09:03:25 AM,Joshua,Macancela,Hispanic,Male,PO,Police Officer,040 PCT,24896,7,1
+971126,Yes,12/01/2026 09:03:25 AM,Joshua,Macancela,Hispanic,Male,PO,Police Officer,040 PCT,24896,8,1
 971127,Yes,12/01/2026 09:03:25 AM,Andrew,Mahoney,White,Male,DT3,Detective,006 DET,03150,2,0
 971128,Yes,12/01/2026 09:03:25 AM,Wendel,March,Black,Male,PO,Police Officer,020 PCT,24904,1,0
 971129,Yes,12/01/2026 09:03:25 AM,William,Marco,White,Male,PO,Police Officer,122 PCT,22334,0,0
@@ -83279,7 +83279,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 971205,Yes,12/01/2026 09:03:25 AM,Steven,Rodriguez,Hispanic,Male,PO,Police Officer,034 PCT,22411,0,0
 971206,Yes,12/01/2026 09:03:25 AM,Lenny,Rodriguezurena,Hispanic,Male,PO,Police Officer,COD QLD,23350,0,0
 971207,Yes,12/01/2026 09:03:25 AM,Janycaly,Rojas,Hispanic,Female,PO,Police Officer,OPS DIV,26515,2,0
-971208,Yes,12/01/2026 09:03:25 AM,John,Romero,Hispanic,Male,PO,Police Officer,113 PCT,25189,4,2
+971208,Yes,12/01/2026 09:03:25 AM,John,Romero,Hispanic,Male,PO,Police Officer,113 PCT,25189,5,3
 971209,Yes,12/01/2026 09:03:25 AM,Robert,Ronacher,White,Male,PO,Police Officer,MTS PCT,26520,1,0
 971210,No,02/02/2026 11:31:25 AM,Natalie,Ronquillo,Hispanic,Female,PO,Police Officer,MELD,25393,1,0
 971211,No,06/04/2024 11:23:29 AM,James,Rosengrant,White,Male,PO,Police Officer,013 PCT,24331,1,0
@@ -83390,7 +83390,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 971324,Yes,12/01/2026 09:03:25 AM,Thaimmy,Azcona,Hispanic,Female,PO,Police Officer,019 PCT,20909,2,0
 971325,No,10/30/2021 05:24:00 PM,Emil,Babu,Asian,Male,PO,Police Officer,RTS RECRUIT,14694,0,0
 971327,Yes,12/01/2026 09:03:25 AM,Melissa,Baez,Hispanic,Female,PO,Police Officer,013 PCT,06102,0,0
-971328,Yes,12/01/2026 09:03:25 AM,Mirza,Baig,Asian,Male,DTS,Detective,CW CRT,05402,16,3
+971328,Yes,12/01/2026 09:03:25 AM,Mirza,Baig,Asian,Male,DTS,Detective,CW CRT,05402,17,4
 971329,Yes,12/01/2026 09:03:25 AM,Arben,Bajraktarevic,White,Male,PO,Police Officer,066 PCT,06312,1,0
 971330,No,01/04/2023 10:52:01 AM,Natalie,Ballato,White,Female,PO,Police Officer,115 PCT,13280,1,0
 971331,Yes,12/01/2026 09:03:25 AM,Farhanullah,Bangash,Asian,Male,PO,Police Officer,013 PCT,16069,1,0
@@ -83667,8 +83667,8 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 971616,Yes,12/01/2026 09:03:25 AM,Patrick,Polintan,Asian,Male,PO,Police Officer,ESU,21221,5,2
 971617,No,08/02/2024 08:50:25 AM,Christopher,Polizzi,White,Male,PO,Police Officer,023 PCT,20133,0,0
 971618,Yes,12/01/2026 09:03:25 AM,Logan,Powers,White,Male,PO,Police Officer,PBQN,23759,0,0
-971619,Yes,12/01/2026 09:03:25 AM,Christian,Prate,White,Male,PO,Police Officer,PBQN SU NST,21233,5,1
-971620,Yes,12/01/2026 09:03:25 AM,Michael,Prendergast,Hispanic,Male,PO,Police Officer,043 PCT,15776,3,2
+971619,Yes,12/01/2026 09:03:25 AM,Christian,Prate,White,Male,PO,Police Officer,PBQN SU NST,21233,6,1
+971620,Yes,12/01/2026 09:03:25 AM,Michael,Prendergast,Hispanic,Male,PO,Police Officer,043 PCT,15776,4,2
 971621,No,08/02/2022 02:13:34 PM,Daniel,Puerta,Hispanic,Male,PO,Police Officer,M COURT,16304,0,0
 971622,Yes,12/01/2026 09:03:25 AM,Mark,Puma,Hispanic,Male,PO,Police Officer,108 PCT,20148,4,1
 971623,Yes,12/01/2026 09:03:25 AM,Gabriel,Quintunapina,Hispanic,Male,PO,Police Officer,032 PCT,13591,0,0
@@ -83689,7 +83689,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 971640,Yes,12/01/2026 09:03:25 AM,Noemi,Rivera,Hispanic,Female,PO,Police Officer,040 PCT,15849,0,0
 971641,Yes,12/01/2026 09:03:25 AM,John,Rivoli,White,Male,PO,Police Officer,HWY STS,16316,1,0
 971642,Yes,12/01/2026 09:03:25 AM,Michael,Roberts,White,Male,PO,Police Officer,PSA 8,17158,1,0
-971643,Yes,12/01/2026 09:03:25 AM,Denis,Rocha,Hispanic,Male,PO,Police Officer,040 PCT,16318,13,5
+971643,Yes,12/01/2026 09:03:25 AM,Denis,Rocha,Hispanic,Male,PO,Police Officer,040 PCT,16318,14,5
 971644,Yes,12/01/2026 09:03:25 AM,Amanda,Rodriguez,Hispanic,Female,PO,Police Officer,PSA 2,08130,2,0
 971645,Yes,12/01/2026 09:03:25 AM,Ashley,Rodriguez,Hispanic,Female,PO,Police Officer,033 PCT,05271,2,0
 971646,Yes,12/01/2026 09:03:25 AM,Chandon,Rodriguez,Hispanic,Female,PO,Police Officer,U-VISA UNIT,17484,4,0
@@ -83973,7 +83973,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 971941,No,12/15/2021 09:13:17 AM,Welleh,Friday,Black,Female,PO,Police Officer,RTS RECRUIT,21687,0,0
 971942,Yes,12/01/2026 09:03:25 AM,Tyler,Frigerio,White,Male,PO,Police Officer,113 PCT,05167,2,0
 971944,Yes,12/01/2026 09:03:25 AM,Ana,Galvan,Hispanic,Female,PO,Police Officer,046 DV SQD,27318,2,1
-971945,Yes,12/01/2026 09:03:25 AM,Andy,Garcia,Hispanic,Male,PO,Police Officer,INT FIO PRG,27435,8,1
+971945,Yes,12/01/2026 09:03:25 AM,Andy,Garcia,Hispanic,Male,PO,Police Officer,INT FIO PRG,27435,9,2
 971946,No,02/01/2024 09:15:05 AM,Eric,Garcia,Hispanic,Male,PO,Police Officer,010 PCT,27540,0,0
 971947,Yes,12/01/2026 09:03:25 AM,Ivan,Garcia,Hispanic,Male,PO,Police Officer,017 PCT,22853,1,0
 971948,Yes,12/01/2026 09:03:25 AM,Kenly,Garcia,Hispanic,Male,PO,Police Officer,EXT LV,25244,0,0
@@ -84160,7 +84160,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 972135,No,10/01/2025 03:16:06 PM,Mustafa,Nagi,White,Male,PO,Police Officer,AUTO PNDS,27487,0,0
 972136,Yes,12/01/2026 09:03:25 AM,Christopher,Natale,White,Male,PO,Police Officer,112 PCT,24775,1,1
 972137,Yes,12/01/2026 09:03:25 AM,Mamadou,Ndiaye,Black,Male,PO,Police Officer,NARCBBXS,21471,2,0
-972138,Yes,12/01/2026 09:03:25 AM,Johnny,Nelms,Black,Male,PO,Police Officer,PSA 1,21726,6,0
+972138,Yes,12/01/2026 09:03:25 AM,Johnny,Nelms,Black,Male,PO,Police Officer,PSA 1,21726,7,0
 972139,Yes,12/01/2026 09:03:25 AM,Ngawang,Ngawang,Asian,Male,PO,Police Officer,CPK PCT,21804,0,0
 972140,Yes,12/01/2026 09:03:25 AM,Danys,Novoamejia,Hispanic,Male,PO,Police Officer,EXT LV,20483,1,0
 972141,Yes,12/01/2026 09:03:25 AM,Michael,Nuccio,Hispanic,Male,PO,Police Officer,070 DV SQD,27488,2,1
@@ -84520,7 +84520,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 972506,Yes,12/01/2026 09:03:25 AM,Hillary,Alves,Hispanic,Female,PO,Police Officer,047 PCT,03213,2,1
 972507,No,09/01/2022 11:13:54 AM,Michael,Amato,White,Male,PO,Police Officer,076 PCT,02724,0,0
 972508,No,01/02/2024 12:38:11 PM,Jeff,Andre,Black,Male,PO,Police Officer,Q COURT,01761,0,0
-972509,Yes,12/01/2026 09:03:25 AM,Nicholas,Angeles,Hispanic,Male,PO,Police Officer,MS CRT,26666,2,0
+972509,Yes,12/01/2026 09:03:25 AM,Nicholas,Angeles,Hispanic,Male,PO,Police Officer,MS CRT,26666,3,1
 972510,Yes,12/01/2026 09:03:25 AM,Frank,Annunziata,White,Male,PO,Police Officer,SCUBA UNIT,00356,2,0
 972511,No,12/02/2024 06:52:10 PM,Jesus,Anziani,Hispanic,Male,PO,Police Officer,047 PCT,04102,2,0
 972512,Yes,12/01/2026 09:03:25 AM,Emmanuel,Appiah,Black,Male,PO,Police Officer,121 PCT,02192,1,0
@@ -84689,7 +84689,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 972681,Yes,12/01/2026 09:03:25 AM,Adnan,Hadi,Asian,Male,PO,Police Officer,TD 20,06762,0,0
 972682,No,09/01/2022 11:13:54 AM,Ahmad,Hamdani,Asian,Male,PO,Police Officer,006 PCT,07082,0,0
 972683,No,04/01/2024 10:40:49 AM,Jayla,Hamilton,Black,Female,PO,Police Officer,052 PCT,02310,3,0
-972684,Yes,12/01/2026 09:03:25 AM,Christopher,Harper,Black,Male,PO,Police Officer,073 PCT,03629,8,1
+972684,Yes,12/01/2026 09:03:25 AM,Christopher,Harper,Black,Male,PO,Police Officer,073 PCT,03629,9,2
 972685,Yes,12/01/2026 09:03:25 AM,Kristen,Hartung,White,Female,PO,Police Officer,111 PCT,04262,1,1
 972686,No,12/15/2021 09:13:17 AM,Amber,Hassett,White,Female,PO,Police Officer,RTS RECRUIT,01807,0,0
 972687,No,03/01/2022 01:49:51 PM,Lashea,Haynes,Black,Female,PO,Police Officer,RTS RECRUIT,03921,0,0
@@ -84784,7 +84784,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 972779,No,10/01/2024 05:05:12 PM,Peter,Mastrandrea,White,Male,PO,Police Officer,109 PCT,03440,0,0
 972780,Yes,12/01/2026 09:03:25 AM,Joseph,Materia,White,Male,PO,Police Officer,109 PCT,05301,0,0
 972781,No,02/01/2023 05:06:11 PM,Daisy,Matias,Hispanic,Female,PO,Police Officer,033 PCT,08238,0,0
-972782,Yes,12/01/2026 09:03:25 AM,Mark,Matias,Hispanic,Male,PO,Police Officer,BXS CRT,09142,9,1
+972782,Yes,12/01/2026 09:03:25 AM,Mark,Matias,Hispanic,Male,PO,Police Officer,BXS CRT,09142,10,1
 972783,No,03/01/2022 01:49:51 PM,Rismailyn,Matosfeliz,Hispanic,Female,PO,Police Officer,RTS RECRUIT,00530,0,0
 972784,Yes,12/01/2026 09:03:25 AM,Luis,Mayancela,Hispanic,Male,PO,Police Officer,PSA 6,00919,1,0
 972785,Yes,12/01/2026 09:03:25 AM,Kishore,Mazumdar,Asian,Male,PO,Police Officer,TD 20,06478,1,0
@@ -84821,7 +84821,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 972820,Yes,12/01/2026 09:03:25 AM,Aron,Nazamy,Asian,Male,PO,Police Officer,110 PCT,09144,0,0
 972821,No,05/01/2024 09:57:12 AM,Jonathan,Necco,White,Male,PO,Police Officer,073 PCT,02893,0,0
 972822,No,03/01/2022 01:49:51 PM,Camila,Nepomuceno,Hispanic,Female,PO,Police Officer,RTS RECRUIT,03735,0,0
-972823,Yes,12/01/2026 09:03:25 AM,Ryan,Nertney,White,Male,PO,Police Officer,113 PCT,07217,4,3
+972823,Yes,12/01/2026 09:03:25 AM,Ryan,Nertney,White,Male,PO,Police Officer,113 PCT,07217,5,4
 972824,Yes,12/01/2026 09:03:25 AM,Julie,Ng,Asian,Female,PO,Police Officer,009 PCT,00533,1,0
 972825,No,06/02/2023 03:03:00 PM,Mouhamadoul,Niang,Black,Male,PO,Police Officer,MELD,07601,0,0
 972826,No,05/01/2026 04:31:35 PM,Justin,Nicolellis,White,Male,PO,Police Officer,105 PCT,07626,0,0
@@ -85036,7 +85036,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 973045,Yes,12/01/2026 09:03:25 AM,Himangshu,Zoadder,Asian,Male,PO,Police Officer,PSA 5,07339,0,0
 973046,No,12/02/2024 06:52:10 PM,William,Zoller,White,Male,PO,Police Officer,103 PCT,08701,3,0
 973047,No,05/02/2023 09:58:57 AM,Derek,Zutter,White,Male,PO,Police Officer,PSA 6,07355,1,0
-973048,Yes,12/01/2026 09:03:25 AM,Mohammed,Abed,White,Male,PO,Police Officer,079 PCT,02595,7,0
+973048,Yes,12/01/2026 09:03:25 AM,Mohammed,Abed,White,Male,PO,Police Officer,079 PCT,02595,8,0
 973050,Yes,12/01/2026 09:03:25 AM,Maria,Almonterodriguez,Hispanic,Female,PO,Police Officer,047 PCT,01141,1,0
 973051,Yes,12/01/2026 09:03:25 AM,Michael,Amankwah,Black,Male,PO,Police Officer,076 PCT,02597,0,0
 973052,Yes,12/01/2026 09:03:25 AM,Shaikh,Amin,Asian,Male,PO,Police Officer,TD 20,02188,0,0
@@ -85359,7 +85359,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 973384,No,04/01/2024 10:40:49 AM,Raieesa,Farzan,Asian,Female,PO,Police Officer,125 ST BID,29659,1,0
 973385,No,12/02/2024 06:52:10 PM,Sara,Feldman,White,Female,PO,Police Officer,107 PCT,28491,0,0
 973386,Yes,12/01/2026 09:03:25 AM,Steven,Feliz,Hispanic,Male,PO,Police Officer,047 PCT,30150,4,0
-973387,Yes,12/01/2026 09:03:25 AM,Joshua,Ferenczy,White,Male,PO,Police Officer,076 PCT,29668,9,0
+973387,Yes,12/01/2026 09:03:25 AM,Joshua,Ferenczy,White,Male,PO,Police Officer,076 PCT,29668,10,0
 973388,Yes,12/01/2026 09:03:25 AM,Kevin,Ferguson,Black,Male,DTS,Detective,CW CRT,04569,7,0
 973389,No,08/01/2023 11:42:36 AM,Ferhat,Fidan,White,Male,PO,Police Officer,125 ST BID,29851,0,0
 973390,Yes,12/01/2026 09:03:25 AM,Angel,Figuereo,Hispanic,Male,PO,Police Officer,047 PCT,22781,4,1
@@ -85373,7 +85373,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 973401,No,07/02/2024 10:28:37 AM,Efrain,Fontanet,Hispanic,Male,PO,Police Officer,081 PCT,26209,2,0
 973402,Yes,12/01/2026 09:03:25 AM,Rhondu,Forbes,Black,Male,PO,Police Officer,112 PCT,20846,0,0
 973404,Yes,12/01/2026 09:03:25 AM,Tahj,Foster,Black,Male,PO,Police Officer,084 PCT,24220,0,0
-973406,Yes,12/01/2026 09:03:25 AM,Joseph,Franco,White,Male,PO,Police Officer,072 PCT,30613,4,1
+973406,Yes,12/01/2026 09:03:25 AM,Joseph,Franco,White,Male,PO,Police Officer,072 PCT,30613,5,2
 973407,No,09/01/2023 12:55:00 PM,Britt,Franza,Hispanic,Male,PO,Police Officer,042 PCT,27324,0,0
 973408,No,10/01/2025 03:16:06 PM,Ryan,Fucci,White,Male,PO,Police Officer,MELD,30800,2,0
 973409,Yes,12/01/2026 09:03:25 AM,Nicholas,Gallagher,White,Male,PO,Police Officer,MTN PCT,31015,0,0
@@ -85594,7 +85594,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 973642,Yes,12/01/2026 09:03:25 AM,Barbara,Ordonezcantos,Hispanic,Female,PO,Police Officer,047 PCT,25981,4,1
 973643,Yes,12/01/2026 09:03:25 AM,Jack,Orourke,White,Male,PO,Police Officer,NARCBMN,28983,5,2
 973644,Yes,12/01/2026 09:03:25 AM,Walter,Ortez,Hispanic,Male,PO,Police Officer,069 PCT,26401,1,0
-973645,Yes,12/01/2026 09:03:25 AM,Alonis,Ortiz,Hispanic,Male,PO,Police Officer,041 PCT,26935,1,0
+973645,Yes,12/01/2026 09:03:25 AM,Alonis,Ortiz,Hispanic,Male,PO,Police Officer,041 PCT,26935,2,0
 973646,Yes,12/01/2026 09:03:25 AM,Maxima,Ortizbonilla,Hispanic,Female,PO,Police Officer,070 DV SQD,27551,2,0
 973647,No,09/03/2024 12:58:56 PM,Godfrey,Osorio,Hispanic,Male,PO,Police Officer,049 PCT,28705,0,0
 973648,No,01/02/2025 09:52:14 AM,Maybel,Padilla,Hispanic,Female,PO,Police Officer,023 PCT,29026,0,0
@@ -85621,7 +85621,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 973669,No,06/02/2022 10:48:42 AM,Monica,Phekoo,Asian,Female,PO,Police Officer,RTS RECRUIT,31380,0,0
 973670,Yes,12/01/2026 09:03:25 AM,David,Phelan,White,Male,PO,Police Officer,001 PCT,25163,0,0
 973671,Yes,12/01/2026 09:03:25 AM,Brianna,Phillips,Hispanic,Female,PO,Police Officer,QN SU ALU,03403,1,0
-973672,Yes,12/01/2026 09:03:25 AM,Darrien,Phillips,Black,Male,PO,Police Officer,075 PCT,23806,12,1
+973672,Yes,12/01/2026 09:03:25 AM,Darrien,Phillips,Black,Male,PO,Police Officer,075 PCT,23806,13,1
 973673,No,02/03/2022 10:46:04 AM,Shanique,Pinto,Black,Female,PO,Police Officer,RTS RECRUIT,00000,0,0
 973674,Yes,12/01/2026 09:03:25 AM,Gillian,Pisciotti,White,Female,PO,Police Officer,MS BID,26004,3,0
 973675,Yes,12/01/2026 09:03:25 AM,Luc,Pitre,Hispanic,Male,PO,Police Officer,SRG 1,26457,1,0
@@ -85922,7 +85922,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 973991,No,11/01/2022 10:17:58 AM,Miguel,Cayambe,Hispanic,Male,PO,Police Officer,RTS RECRUIT,16558,0,0
 973992,Yes,12/01/2026 09:03:25 AM,Stanley,Cazile,Black,Male,PO,Police Officer,006 PCT,05382,0,0
 973993,Yes,12/01/2026 09:03:25 AM,Theodore,Cecchini,White,Male,PO,Police Officer,046 PCT,06881,7,2
-973994,Yes,12/01/2026 09:03:25 AM,Marco,Celemin,Asian,Male,PO,Police Officer,033 PCT,13027,2,1
+973994,Yes,12/01/2026 09:03:25 AM,Marco,Celemin,Asian,Male,PO,Police Officer,033 PCT,13027,3,1
 973995,Yes,12/01/2026 09:03:25 AM,Patrick,Cesare,White,Male,PO,Police Officer,ESU,05402,0,0
 973996,No,08/02/2022 02:13:34 PM,Laura,Cespedes,Hispanic,Female,PO,Police Officer,RTS RECRUIT,12052,0,0
 973997,Yes,12/01/2026 09:03:25 AM,Elijah,Chaer,Hispanic,Male,PO,Police Officer,083 PCT,14086,3,1
@@ -86158,7 +86158,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 974246,No,01/02/2025 09:52:14 AM,Brianna,Klev,White,Female,PO,Police Officer,049 PCT,12534,0,0
 974247,Yes,12/01/2026 09:03:25 AM,Kasey,Koerner,White,Female,PO,Police Officer,109 PCT,11584,0,0
 974248,No,03/01/2024 10:12:10 AM,Zachary,Koffsky,White,Male,PO,Police Officer,009 PCT,11644,0,0
-974249,Yes,12/01/2026 09:03:25 AM,Nicholas,Kolovos,Hispanic,Male,PO,Police Officer,MS CRT,09376,4,0
+974249,Yes,12/01/2026 09:03:25 AM,Nicholas,Kolovos,Hispanic,Male,PO,Police Officer,MS CRT,09376,5,0
 974250,Yes,12/01/2026 09:03:25 AM,Mohamed,Korin,White,Male,PO,Police Officer,PSA 2,05629,5,0
 974252,Yes,12/01/2026 09:03:25 AM,Megalan,Kugaseelan,Asian,Male,PO,Police Officer,TD 20,08897,1,0
 974253,No,04/04/2023 11:30:11 AM,Antwan,Kyser,Black,Male,PO,Police Officer,067 PCT,10566,0,0
@@ -86519,7 +86519,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 974629,Yes,12/01/2026 09:03:25 AM,Justin,Vella,White,Male,PO,Police Officer,030 PCT,10719,0,0
 974630,Yes,12/01/2026 09:03:25 AM,Salvatore,Ventola,Hispanic,Male,PO,Police Officer,046 PCT,10449,0,0
 974631,No,06/02/2022 10:48:42 AM,Marino,Ventura,Hispanic,Male,PO,Police Officer,RTS RECRUIT,02003,0,0
-974632,No,06/01/2026 10:29:07 AM,Yosveli,Veras,Hispanic,Female,PO,Police Officer,042 PCT,03751,0,0
+974632,No,06/01/2026 10:29:07 AM,Yosveli,Veras,Hispanic,Female,PO,Police Officer,042 PCT,03751,1,0
 974633,No,05/01/2026 04:31:35 PM,Jayden,Victor,Black,Male,PO,Police Officer,106 PCT,04842,0,0
 974634,Yes,12/01/2026 09:03:25 AM,Alexander,Villanueva,White,Male,PO,Police Officer,PSA 1,11413,1,0
 974635,Yes,12/01/2026 09:03:25 AM,Moses,Vital,Black,Male,PO,Police Officer,EXT LV,06032,0,0
@@ -86534,7 +86534,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 974645,Yes,12/01/2026 09:03:25 AM,Desiree,Warnken,White,Female,PO,Police Officer,041 PCT,07343,1,0
 974646,No,04/01/2026 02:55:10 PM,Dionicio,Washington,Hispanic,Male,PO,Police Officer,081 DV SQD,12360,2,0
 974647,No,08/03/2026 03:51:12 PM,Joseph,Weir,Black,Male,PO,Police Officer,PB CAD,08369,0,0
-974648,Yes,12/01/2026 09:03:25 AM,Eugene,Whitehead,Black,Male,PO,Police Officer,067 PCT,09700,3,1
+974648,Yes,12/01/2026 09:03:25 AM,Eugene,Whitehead,Black,Male,PO,Police Officer,067 PCT,09700,4,1
 974649,No,04/04/2023 11:30:11 AM,Malaika,Williams,Hispanic,Female,PO,Police Officer,061 PCT,12711,0,0
 974650,Yes,12/01/2026 09:03:25 AM,Mandela,Williams,Black,Male,PO,Police Officer,073 PCT,09479,4,0
 974651,Yes,12/01/2026 09:03:25 AM,Rodney,Williams,Black,Male,PO,Police Officer,TD 23,09780,0,0
@@ -87426,7 +87426,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 975593,Yes,12/01/2026 09:03:25 AM,Arjun,Kumar,Asian,Male,PO,Police Officer,106 PCT,16282,1,1
 975594,No,03/01/2023 03:17:30 PM,Pardeep,Kumar,Asian,Male,PO,Police Officer,RTS RECRUIT,12862,0,0
 975595,Yes,12/01/2026 09:03:25 AM,Mews,Lamour,Black,Male,PO,Police Officer,109 PCT,15295,0,0
-975596,Yes,12/01/2026 09:03:25 AM,Othman,Lantir,White,Male,PO,Police Officer,104 PCT,05762,2,0
+975596,Yes,12/01/2026 09:03:25 AM,Othman,Lantir,White,Male,PO,Police Officer,104 PCT,05762,3,0
 975597,Yes,12/01/2026 09:03:25 AM,Nicholas,Lanzillotta,White,Male,PO,Police Officer,106 PCT,06081,0,0
 975598,Yes,12/01/2026 09:03:25 AM,Ackroy,Lashley,Black,Male,PO,Police Officer,010 PCT,15877,1,0
 975599,Yes,12/01/2026 09:03:25 AM,Tiffany,Lebron,Hispanic,Female,PO,Police Officer,075 PCT,04322,1,0
@@ -87681,7 +87681,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 975859,No,09/03/2024 12:58:56 PM,Christopher,Tragodara,Hispanic,Male,PO,Police Officer,TD 30,22629,0,0
 975860,Yes,12/01/2026 09:03:25 AM,Joseph,Travolino,White,Male,PO,Police Officer,DBXS VIDEO,03181,4,2
 975861,No,03/01/2023 03:17:30 PM,Adriana,Trivino,Hispanic,Female,PO,Police Officer,RTS RECRUIT,28271,0,0
-975862,Yes,12/01/2026 09:03:25 AM,Stamatios,Tsakos,White,Male,PO,Police Officer,114 PCT,18957,2,0
+975862,Yes,12/01/2026 09:03:25 AM,Stamatios,Tsakos,White,Male,PO,Police Officer,114 PCT,18957,3,0
 975863,Yes,12/01/2026 09:03:25 AM,Erhan,Umer,White,Male,PO,Police Officer,BX COURT,15142,1,0
 975864,No,04/04/2023 11:30:11 AM,Denise,Uraje,Hispanic,Female,PO,Police Officer,RTS RECRUIT,31266,0,0
 975865,No,01/02/2024 12:38:11 PM,Cristian,Urgiles,Hispanic,Male,PO,Police Officer,102 PCT,31661,0,0
@@ -87774,7 +87774,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 975959,Yes,12/01/2026 09:03:25 AM,Daniel,Almonte,Hispanic,Male,PO,Police Officer,BX COURT,02499,0,0
 975960,No,09/02/2025 06:46:16 PM,Raymond,Alston,Black,Male,PO,Police Officer,122 PCT,08884,1,0
 975961,Yes,12/01/2026 09:03:25 AM,Miguel,Alvarez,Hispanic,Male,PO,Police Officer,083 PCT,03698,2,1
-975962,Yes,12/01/2026 09:03:25 AM,Alex,Amaro,Hispanic,Male,PO,Police Officer,041 PCT,05601,5,0
+975962,Yes,12/01/2026 09:03:25 AM,Alex,Amaro,Hispanic,Male,PO,Police Officer,041 PCT,05601,6,0
 975963,No,06/01/2026 10:29:07 AM,Kelvin,Amaya,Hispanic,Male,PO,Police Officer,MELD,08900,0,0
 975965,Yes,12/01/2026 09:03:25 AM,Justin,Anormaliza,Hispanic,Male,PO,Police Officer,073 PCT,06408,17,6
 975966,Yes,12/01/2026 09:03:25 AM,Tajuddin,Ansary,Asian,Male,PO,Police Officer,TD 2,03702,0,0
@@ -87846,7 +87846,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 976036,Yes,12/01/2026 09:03:25 AM,Hamza,Chauhan,Asian,Male,PO,Police Officer,107 PCT,08509,1,0
 976037,Yes,12/01/2026 09:03:25 AM,Diana,Chavez,Hispanic,Female,PO,Police Officer,048 PCT,00865,1,0
 976038,Yes,12/01/2026 09:03:25 AM,Crystal,Chavys,Hispanic,Female,PO,Police Officer,052 PCT,01146,2,0
-976039,Yes,12/01/2026 09:03:25 AM,Douglas,Chiacchiaro,Asian,Male,PO,Police Officer,TB SSTF,08527,0,0
+976039,Yes,12/01/2026 09:03:25 AM,Douglas,Chiacchiaro,Asian,Male,PO,Police Officer,TB SSTF,08527,1,0
 976040,Yes,12/01/2026 09:03:25 AM,Justin,Chiarello,White,Male,PO,Police Officer,009 PCT,00472,3,0
 976041,Yes,12/01/2026 09:03:25 AM,Jonathan,Chimbo,Hispanic,Male,PO,Police Officer,090 PCT,01411,1,0
 976042,No,04/01/2025 10:25:24 AM,Nicholas,Chiodi,White,Male,PO,Police Officer,PSA 5,00671,2,0
@@ -87978,7 +87978,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 976177,Yes,12/01/2026 09:03:25 AM,Saqoyah,Harrison,Black,Female,PO,Police Officer,084 PCT,09155,1,1
 976180,Yes,12/01/2026 09:03:25 AM,Wildmarc,Hector,Black,Male,PO,Police Officer,069 PCT,10299,1,0
 976181,No,09/01/2023 12:55:00 PM,Kelly,Hernandez,Hispanic,Female,PO,Police Officer,075 PCT,06977,0,0
-976182,Yes,12/01/2026 09:03:25 AM,Yokairy,Hernandezroque,Hispanic,Female,PO,Police Officer,MTN PCT,08570,1,0
+976182,Yes,12/01/2026 09:03:25 AM,Yokairy,Hernandezroque,Hispanic,Female,PO,Police Officer,MTN PCT,08570,2,0
 976184,Yes,12/01/2026 09:03:25 AM,Alberto,Herrera,Hispanic,Male,PO,Police Officer,041 PCT,00148,0,0
 976185,Yes,12/01/2026 09:03:25 AM,Tianna,Holmes,Black,Female,PO,Police Officer,084 PCT,01197,1,0
 976186,Yes,12/01/2026 09:03:25 AM,Jahid,Hossain,Asian,Male,PO,Police Officer,TD 32,01203,0,0
@@ -88261,7 +88261,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 976480,Yes,12/01/2026 09:03:25 AM,Bria,Wilkins,Black,Female,PO,Police Officer,071 PCT,02399,0,0
 976481,No,01/02/2024 12:38:11 PM,Brendan,Williams,White,Male,PO,Police Officer,052 PCT,12208,0,0
 976482,Yes,12/01/2026 09:03:25 AM,Cierra,Williams,Black,Female,PO,Police Officer,032 PCT,11720,2,0
-976483,Yes,12/01/2026 09:03:25 AM,Samuel,Winsbacher,White,Male,PO,Police Officer,052 PCT,07454,0,0
+976483,Yes,12/01/2026 09:03:25 AM,Samuel,Winsbacher,White,Male,PO,Police Officer,052 PCT,07454,1,0
 976484,Yes,12/01/2026 09:03:25 AM,Corey,Wong,Asian,Male,PO,Police Officer,111 PCT,03676,0,0
 976485,No,01/02/2026 12:00:15 PM,Wilson,Woo,Asian,Male,PO,Police Officer,PBSI SU FERRY,05396,1,0
 976486,Yes,12/01/2026 09:03:25 AM,Justin,Wu,Asian,Male,PO,Police Officer,INT DIV,06387,2,0
@@ -88367,7 +88367,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 976597,No,06/02/2023 03:03:00 PM,Violet,Bowen,Black,Female,PO,Police Officer,RTS RECRUIT,00000,0,0
 976598,Yes,12/01/2026 09:03:25 AM,Dashawn,Bradley,Black,Male,PO,Police Officer,EXT LV,17914,0,0
 976599,Yes,12/01/2026 09:03:25 AM,Gilmara,Brooks,Black,Female,PO,Police Officer,077 PCT,25390,0,0
-976600,Yes,12/01/2026 09:03:25 AM,Rajhai,Brown,Black,Female,PO,Police Officer,019 PCT,14055,0,0
+976600,Yes,12/01/2026 09:03:25 AM,Rajhai,Brown,Black,Female,PO,Police Officer,019 PCT,14055,1,0
 976601,Yes,12/01/2026 09:03:25 AM,Cyjae,Bryan,Black,Male,PO,Police Officer,023 PCT,25396,0,0
 976602,Yes,12/01/2026 09:03:25 AM,Danielle,Bryan,Black,Female,PO,Police Officer,100 PCT,15733,0,0
 976603,Yes,12/01/2026 09:03:25 AM,Yuseong,Byeon,Asian,Male,PO,Police Officer,SRG 04,20713,0,0
@@ -88404,7 +88404,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 976634,Yes,12/01/2026 09:03:25 AM,Christina,Davila,Hispanic,Female,PO,Police Officer,047 PCT,24278,0,0
 976635,Yes,12/01/2026 09:03:25 AM,Johanne,Desrosiers,Black,Female,PO,Police Officer,042 PCT,15760,0,0
 976636,No,09/01/2023 12:55:00 PM,Sekou,Diarrassouba,Black,Male,PO,Police Officer,RTS RECRUIT,16637,0,0
-976637,Yes,12/01/2026 09:03:25 AM,Brian,Diaz,Hispanic,Male,PO,Police Officer,PSA 8,28299,1,0
+976637,Yes,12/01/2026 09:03:25 AM,Brian,Diaz,Hispanic,Male,PO,Police Officer,PSA 8,28299,2,0
 976638,Yes,12/01/2026 09:03:25 AM,Carlos,Diaz,Hispanic,Male,PO,Police Officer,113 PCT,25567,2,0
 976639,No,08/02/2024 08:50:25 AM,Kenny,Diaz,Hispanic,Male,PO,Police Officer,042 PCT,19525,0,0
 976641,Yes,12/01/2026 09:03:25 AM,Damion,Dorsey,Black,Male,PO,Police Officer,PSA 8,27770,1,0
@@ -88578,7 +88578,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 976819,Yes,12/01/2026 09:03:25 AM,Kimberlin,Pimentel,Hispanic,Female,PO,Police Officer,030 PCT,24844,0,0
 976820,Yes,12/01/2026 09:03:25 AM,Matthew,Pincus,White,Male,PO,Police Officer,121 PCT,25455,0,0
 976821,No,06/04/2024 11:23:29 AM,Robert,Pisano,White,Male,PO,Police Officer,050 PCT,22281,0,0
-976822,Yes,12/01/2026 09:03:25 AM,Johan,Pllaha,White,Male,PO,Police Officer,040 PCT,27988,6,2
+976822,Yes,12/01/2026 09:03:25 AM,Johan,Pllaha,White,Male,PO,Police Officer,040 PCT,27988,7,2
 976823,Yes,12/01/2026 09:03:25 AM,Peter,Powell,Black,Male,PO,Police Officer,115 PCT,22288,1,1
 976824,Yes,12/01/2026 09:03:25 AM,Dominic,Prophete,Black,Male,PO,Police Officer,PSA 8,22460,0,0
 976825,No,03/02/2026 11:00:16 AM,Jared,Racioppi,White,Male,PO,Police Officer,111 PCT,22290,0,0
@@ -88612,7 +88612,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 976856,Yes,12/01/2026 09:03:25 AM,Abi,Shuvo,Asian,Male,PO,Police Officer,043 PCT,16138,0,0
 976857,Yes,12/01/2026 09:03:25 AM,Luke,Silvestry,Hispanic,Male,PO,Police Officer,115 PCT,20204,1,0
 976858,Yes,12/01/2026 09:03:25 AM,Jamie,Simon,Black,Female,PO,Police Officer,TB MAN TF,19088,0,0
-976859,Yes,12/01/2026 09:03:25 AM,Harmandeep,Singh,Asian,Male,PO,Police Officer,047 PCT,16150,7,0
+976859,Yes,12/01/2026 09:03:25 AM,Harmandeep,Singh,Asian,Male,PO,Police Officer,047 PCT,16150,8,0
 976860,Yes,12/01/2026 09:03:25 AM,Ramneet,Singh,Asian,Male,PO,Police Officer,PB CAD,16184,0,0
 976861,No,01/02/2024 12:38:11 PM,Ryan,Smith,Asian,Male,PO,Police Officer,041 PCT,18693,0,0
 976862,Yes,12/01/2026 09:03:25 AM,Amir,Sohail,Asian,Male,PO,Police Officer,111 PCT,19096,1,0
@@ -88650,7 +88650,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 976895,Yes,12/01/2026 09:03:25 AM,Randy,Veliz,Hispanic,Male,PO,Police Officer,120 PCT,23916,3,0
 976896,No,01/02/2024 12:38:11 PM,Anthony,Vento,White,Male,PO,Police Officer,105 PCT,24883,0,0
 976897,Yes,12/01/2026 09:03:25 AM,Nicholas,Vignapiano,White,Male,PO,Police Officer,120 PCT,17787,1,0
-976898,Yes,12/01/2026 09:03:25 AM,Charles,Virella,Hispanic,Male,PO,Police Officer,120 PCT,21523,3,0
+976898,Yes,12/01/2026 09:03:25 AM,Charles,Virella,Hispanic,Male,PO,Police Officer,120 PCT,21523,4,0
 976899,No,08/03/2026 03:51:12 PM,Rodolfo,Viveros,Hispanic,Male,PO,Police Officer,049 PCT,31721,2,1
 976900,Yes,12/01/2026 09:03:25 AM,Kevin,Vizcainopacheco,Hispanic,Male,PO,Police Officer,049 PCT,20288,3,0
 976901,Yes,12/01/2026 09:03:25 AM,Joanna,Vourakis,White,Female,PO,Police Officer,121 PCT,27670,1,0
@@ -88684,7 +88684,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 976929,Yes,12/01/2026 09:03:25 AM,Matthew,Arroyo,Hispanic,Male,PO,Police Officer,049 PCT,22615,2,0
 976930,Yes,12/01/2026 09:03:25 AM,Jorge,Arteagaperez,Hispanic,Male,PO,Police Officer,046 PCT,24002,0,0
 976931,Yes,12/01/2026 09:03:25 AM,Patrick,Auguste,Black,Male,PO,Police Officer,BXS CRT,19244,3,1
-976932,Yes,12/01/2026 09:03:25 AM,Jeffrey,Baez,Hispanic,Male,PO,Police Officer,041 PCT,19267,0,0
+976932,Yes,12/01/2026 09:03:25 AM,Jeffrey,Baez,Hispanic,Male,PO,Police Officer,041 PCT,19267,1,0
 976933,Yes,12/01/2026 09:03:25 AM,Rebecca,Bandl,White,Female,PO,Police Officer,104 PCT,19283,0,0
 976934,Yes,12/01/2026 09:03:25 AM,Joseph,Bautista,Hispanic,Male,PO,Police Officer,052 PCT,27682,3,0
 976935,Yes,12/01/2026 09:03:25 AM,Caroline,Bergin,White,Female,PO,Police Officer,100 PCT,20593,1,0
@@ -89024,7 +89024,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 977289,No,06/02/2025 11:55:01 AM,Kenneth,Moreno,Hispanic,Male,PO,Police Officer,104 PCT,18015,0,0
 977290,Yes,12/01/2026 09:03:25 AM,Carolina,Morenoreinoso,Hispanic,Female,PO,Police Officer,115 PCT,15312,0,0
 977291,Yes,12/01/2026 09:03:25 AM,Denis,Morozov,White,Male,PO,Police Officer,067 PCT,28690,0,0
-977292,Yes,12/01/2026 09:03:25 AM,Emam,Mousa,White,Male,PO,Police Officer,070 PCT,25242,0,0
+977292,Yes,12/01/2026 09:03:25 AM,Emam,Mousa,White,Male,PO,Police Officer,070 PCT,25242,1,0
 977293,Yes,12/01/2026 09:03:25 AM,William,Muller,White,Male,PO,Police Officer,103 PCT,14838,2,0
 977294,Yes,12/01/2026 09:03:25 AM,Marilyn,Mundell,White,Female,PO,Police Officer,075 PCT,29194,1,0
 977295,Yes,12/01/2026 09:03:25 AM,Dominique,Murphy,Black,Male,PO,Police Officer,034 PCT,14853,0,0
@@ -89414,7 +89414,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 977707,Yes,12/01/2026 09:03:25 AM,Lynn,Oconnor,Black,Female,SURG,Chiefs and other ranks,MED DIV,00000,0,0
 977708,No,03/01/2024 10:12:10 AM,Eugene,Coughlin,White,Male,PO,Police Officer,110 PCT,09717,0,0
 977709,Yes,12/01/2026 09:03:25 AM,Suzie,Bowen,Black,Female,PO,Police Officer,CAD CAS,22617,0,0
-977710,Yes,12/01/2026 09:03:25 AM,John,Abreu,Hispanic,Male,PO,Police Officer,034 PCT,14462,0,0
+977710,Yes,12/01/2026 09:03:25 AM,John,Abreu,Hispanic,Male,PO,Police Officer,034 PCT,14462,1,0
 977711,Yes,12/01/2026 09:03:25 AM,Adam,Acevedo,Hispanic,Male,PO,Police Officer,047 PCT,23187,0,0
 977712,No,05/01/2026 04:31:35 PM,Angel,Acevedo,Hispanic,Male,PO,Police Officer,TD 20,00110,0,0
 977713,Yes,12/01/2026 09:03:25 AM,Melanie,Acevedo,Hispanic,Female,PO,Police Officer,BX COURT,03627,0,0
@@ -89459,7 +89459,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 977754,No,09/03/2024 12:58:56 PM,Armando,Bagnasco,White,Male,PO,Police Officer,111 PCT,01747,0,0
 977755,No,11/02/2026 08:26:02 AM,Jillian,Bailey,White,Female,PO,Police Officer,105 PCT,03728,0,0
 977756,Yes,12/01/2026 09:03:25 AM,Anna,Baj,White,Female,PO,Police Officer,TD 4,08251,2,0
-977757,Yes,12/01/2026 09:03:25 AM,Shiniqua,Baker,Black,Female,PO,Police Officer,019 PCT,31905,0,0
+977757,Yes,12/01/2026 09:03:25 AM,Shiniqua,Baker,Black,Female,PO,Police Officer,019 PCT,31905,1,0
 977759,No,08/02/2024 08:50:25 AM,Alex,Balin,Black,Male,PO,Police Officer,TD 1,31908,0,0
 977760,Yes,12/01/2026 09:03:25 AM,Oscar,Baltazar,Hispanic,Male,PO,Police Officer,TD 11,08286,3,0
 977761,Yes,12/01/2026 09:03:25 AM,Maelynn,Bao,Asian,Female,PO,Police Officer,066 PCT,08353,0,0
@@ -89815,7 +89815,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 978128,No,05/01/2025 10:17:18 AM,Yeneiry,Pena,Hispanic,Female,PO,Police Officer,TD 4,11080,0,0
 978129,Yes,12/01/2026 09:03:25 AM,Maria,Penamarte,Hispanic,Female,PO,Police Officer,PAID DTL,12745,0,0
 978130,Yes,12/01/2026 09:03:25 AM,Romisha,Pereira,Asian,Female,PO,Police Officer,HBM,18327,1,0
-978131,Yes,12/01/2026 09:03:25 AM,Elizabeth,Perez,Hispanic,Female,PO,Police Officer,044 PCT,13454,0,0
+978131,Yes,12/01/2026 09:03:25 AM,Elizabeth,Perez,Hispanic,Female,PO,Police Officer,044 PCT,13454,1,0
 978132,No,03/02/2026 11:00:16 AM,Anthony,Cambria,White,Male,PO,Police Officer,112 PCT,03922,0,0
 978133,Yes,12/01/2026 09:03:25 AM,Cecilia,Pessoa,Hispanic,Female,PO,Police Officer,TD 20,18382,1,0
 978134,Yes,12/01/2026 09:03:25 AM,Steven,Poulos,White,Male,PO,Police Officer,TD 2,07078,0,0
@@ -89934,7 +89934,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 978254,No,10/05/2026 03:26:45 PM,Kelly,Triarsi,White,Female,PO,Police Officer,044 PCT,06450,1,0
 978255,Yes,12/01/2026 09:03:25 AM,Tyree,Trought,Black,Male,PO,Police Officer,EXT LV,31884,0,0
 978256,Yes,12/01/2026 09:03:25 AM,Andy,Truong,Asian,Male,PO,Police Officer,028 PCT,31754,1,0
-978257,Yes,12/01/2026 09:03:25 AM,Tenzin,Tsepak,Asian,Male,PO,Police Officer,TD 11,30400,0,0
+978257,Yes,12/01/2026 09:03:25 AM,Tenzin,Tsepak,Asian,Male,PO,Police Officer,TD 11,30400,1,1
 978258,Yes,12/01/2026 09:03:25 AM,Patrick,Tully,White,Male,PO,Police Officer,052 PCT,22386,0,0
 978259,Yes,12/01/2026 09:03:25 AM,Sherresse,Tyler,Black,Female,PO,Police Officer,M COURT,00246,0,0
 978260,Yes,12/01/2026 09:03:25 AM,Kristopher,Tyner,Hispanic,Male,PO,Police Officer,100 PCT,19668,1,0
@@ -90126,7 +90126,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 978459,Yes,12/01/2026 09:03:25 AM,Maria,Coutroupis,White,Female,PO,Police Officer,PBXS,00333,1,0
 978460,Yes,12/01/2026 09:03:25 AM,Travis,Cox,Black,Male,PO,Police Officer,081 PCT,21534,0,0
 978461,Yes,12/01/2026 09:03:25 AM,Paris,Cright,Black,Female,PO,Police Officer,OPS DIV,03878,0,0
-978462,Yes,12/01/2026 09:03:25 AM,Miguel,Cruz,Hispanic,Male,PO,Police Officer,090 PCT,05579,1,0
+978462,Yes,12/01/2026 09:03:25 AM,Miguel,Cruz,Hispanic,Male,PO,Police Officer,090 PCT,05579,2,0
 978463,Yes,12/01/2026 09:03:25 AM,Treasure,Cruz,Black,Female,PO,Police Officer,033 PCT,01297,0,0
 978464,Yes,12/01/2026 09:03:25 AM,Robert,Curcio,White,Male,PO,Police Officer,068 PCT,02205,2,0
 978465,Yes,12/01/2026 09:03:25 AM,Matthew,Czelatka,White,Male,PO,Police Officer,077 PCT,05583,0,0
@@ -90147,7 +90147,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 978483,Yes,12/01/2026 09:03:25 AM,Abdelazim,Elhanafy,White,Male,PO,Police Officer,076 PCT,15082,1,0
 978484,Yes,12/01/2026 09:03:25 AM,Mostafa,Eltahawy,White,Male,PO,Police Officer,041 PCT,15806,1,0
 978485,Yes,12/01/2026 09:03:25 AM,Cesar,Escamilla,Hispanic,Male,PO,Police Officer,070 PCT,15897,0,0
-978486,Yes,12/01/2026 09:03:25 AM,Anthony,Esposito,White,Male,PO,Police Officer,120 PCT,14003,1,0
+978486,Yes,12/01/2026 09:03:25 AM,Anthony,Esposito,White,Male,PO,Police Officer,120 PCT,14003,2,0
 978487,Yes,12/01/2026 09:03:25 AM,Joan,Estevezperalta,Hispanic,Male,PO,Police Officer,042 PCT,18190,0,0
 978488,Yes,12/01/2026 09:03:25 AM,Andrejean,Estime,Black,Male,PO,Police Officer,048 PCT,05806,0,0
 978489,Yes,12/01/2026 09:03:25 AM,Anderson,Estrella,Hispanic,Male,PO,Police Officer,PSA 7,18995,0,0
@@ -90406,7 +90406,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 978751,Yes,12/01/2026 09:03:25 AM,Malik,Rohan,Black,Male,PO,Police Officer,TD 33,14955,0,0
 978752,Yes,12/01/2026 09:03:25 AM,Brittany,Romero,Hispanic,Female,PO,Police Officer,046 PCT,13037,0,0
 978753,Yes,12/01/2026 09:03:25 AM,Isabel,Romero,Hispanic,Female,PO,Police Officer,047 PCT,03034,0,0
-978754,Yes,12/01/2026 09:03:25 AM,Franklyn,Rondon,Hispanic,Male,PO,Police Officer,PSA 2,14965,1,0
+978754,Yes,12/01/2026 09:03:25 AM,Franklyn,Rondon,Hispanic,Male,PO,Police Officer,PSA 2,14965,2,0
 978755,Yes,12/01/2026 09:03:25 AM,Dominick,Rosa,Black,Male,PO,Police Officer,046 PCT,15013,3,1
 978756,Yes,12/01/2026 09:03:25 AM,Jayquan,Rose,Black,Male,PO,Police Officer,100 PCT,16814,0,0
 978757,Yes,12/01/2026 09:03:25 AM,Wandel,Rosso,Hispanic,Male,PO,Police Officer,045 PCT,19510,0,0
@@ -90631,7 +90631,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 978983,No,01/02/2026 12:00:15 PM,Briana,Rodriguezdalmao,Hispanic,Female,PO,Police Officer,Q COURT,06696,0,0
 978984,Yes,12/01/2026 09:03:25 AM,Daniel,Rodriguez,Hispanic,Male,PO,Police Officer,083 PCT,07212,0,0
 978985,Yes,12/01/2026 09:03:25 AM,Marquise,Rodriguez,Hispanic,Male,PO,Police Officer,083 PCT,14881,1,0
-978986,Yes,12/01/2026 09:03:25 AM,Daneiry,Rosado,Hispanic,Female,PO,Police Officer,PSA 8,20728,0,0
+978986,Yes,12/01/2026 09:03:25 AM,Daneiry,Rosado,Hispanic,Female,PO,Police Officer,PSA 8,20728,1,0
 978987,Yes,12/01/2026 09:03:25 AM,Daniella,Ruiz,Hispanic,Female,PO,Police Officer,106 PCT,20735,1,0
 978988,Yes,12/01/2026 09:03:25 AM,Katherine,Ryan,White,Female,PO,Police Officer,075 PCT,22440,0,0
 978989,Yes,12/01/2026 09:03:25 AM,Samuel,Sandoval,Hispanic,Male,PO,Police Officer,019 PCT,19646,0,0
@@ -90734,7 +90734,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 979091,Yes,12/01/2026 09:03:25 AM,Alan,Castillo,Hispanic,Male,PO,Police Officer,033 PCT,17274,0,0
 979092,Yes,12/01/2026 09:03:25 AM,Jason,Castillo,Hispanic,Male,PO,Police Officer,041 PCT,06812,0,0
 979093,Yes,12/01/2026 09:03:25 AM,Kevin,Castillolebreault,Hispanic,Male,PO,Police Officer,PSA 6,08636,0,0
-979094,Yes,12/01/2026 09:03:25 AM,Daysi,Castro,Hispanic,Female,PO,Police Officer,010 PCT,09202,0,0
+979094,Yes,12/01/2026 09:03:25 AM,Daysi,Castro,Hispanic,Female,PO,Police Officer,010 PCT,09202,1,1
 979095,Yes,12/01/2026 09:03:25 AM,Jack,Catapano,White,Male,PO,Police Officer,MTS PCT,30332,1,0
 979096,Yes,12/01/2026 09:03:25 AM,Matthew,Cecere,Hispanic,Male,PO,Police Officer,Q COURT,09899,0,0
 979097,No,06/01/2026 10:29:07 AM,Miguelangel,Cepeda,Hispanic,Male,PO,Police Officer,M COURT,11326,1,0
@@ -91024,7 +91024,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 979396,Yes,12/01/2026 09:03:25 AM,Edgar,Paviajusto,Hispanic,Male,PO,Police Officer,005 PCT,15398,0,0
 979397,Yes,12/01/2026 09:03:25 AM,David,Pena,Hispanic,Male,PO,Police Officer,046 PCT,05793,6,2
 979398,No,07/01/2026 02:27:18 PM,Angel,Penaburgos,Hispanic,Male,PO,Police Officer,BK COURT,16798,0,0
-979399,Yes,12/01/2026 09:03:25 AM,Brenda,Perez,Hispanic,Female,PO,Police Officer,043 PCT,08923,0,0
+979399,Yes,12/01/2026 09:03:25 AM,Brenda,Perez,Hispanic,Female,PO,Police Officer,043 PCT,08923,1,1
 979400,Yes,12/01/2026 09:03:25 AM,Deyssy,Perez,Hispanic,Female,PO,Police Officer,TD 20,09632,0,0
 979401,Yes,12/01/2026 09:03:25 AM,Divanny,Perez,Hispanic,Female,PO,Police Officer,026 PCT,10234,0,0
 979402,No,09/01/2026 02:27:49 PM,Jeremiah,Perez,Hispanic,Male,PO,Police Officer,048 PCT,18792,2,1
@@ -91085,7 +91085,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 979459,No,12/02/2024 06:52:10 PM,Abrianna,Rodriguez,Hispanic,Female,PO,Police Officer,TD 32,25952,0,0
 979460,Yes,12/01/2026 09:03:25 AM,Angel,Rodriguez,Hispanic,Male,PO,Police Officer,044 PCT,08501,0,0
 979461,No,10/05/2026 03:26:45 PM,Anthony,Rodriguez,Hispanic,Male,PO,Police Officer,005 PCT,04275,0,0
-979462,Yes,12/01/2026 09:03:25 AM,Jose,Rodriguez,Hispanic,Male,PO,Police Officer,076 PCT,30826,2,0
+979462,Yes,12/01/2026 09:03:25 AM,Jose,Rodriguez,Hispanic,Male,PO,Police Officer,076 PCT,30826,3,0
 979464,Yes,12/01/2026 09:03:25 AM,Lewin,Rodriguez,Hispanic,Male,PO,Police Officer,033 PCT,17368,0,0
 979465,Yes,12/01/2026 09:03:25 AM,Sydney,Rodriguez,Black,Female,PO,Police Officer,006 PCT,01832,0,0
 979466,Yes,12/01/2026 09:03:25 AM,Tyreece,Rogers,Black,Male,PO,Police Officer,110 PCT,13510,0,0
@@ -91282,7 +91282,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 979675,Yes,12/01/2026 09:03:25 AM,Roberto,Adorno,Hispanic,Male,PO,Police Officer,024 PCT,00462,0,0
 979676,Yes,12/01/2026 09:03:25 AM,Umbreena,Ahmad,Asian,Female,PO,Police Officer,PB RECRUIT,00925,0,0
 979677,Yes,12/01/2026 09:03:25 AM,Samia,Akther,Asian,Female,PO,Police Officer,TD 34,05020,0,0
-979678,No,10/05/2026 03:26:45 PM,Mdfazla,Alahi,Asian,Male,PO,Police Officer,025 PCT,00464,1,0
+979678,No,10/05/2026 03:26:45 PM,Mdfazla,Alahi,Asian,Male,PO,Police Officer,025 PCT,00464,2,0
 979679,Yes,12/01/2026 09:03:25 AM,Emmanuel,Alcantarilla,Hispanic,Male,PO,Police Officer,094 PCT,00648,0,0
 979680,Yes,12/01/2026 09:03:25 AM,Davyne,Alexander,Black,Male,PO,Police Officer,PSA 3,03436,0,0
 979681,Yes,12/01/2026 09:03:25 AM,Elijah,Alfred,Black,Male,PO,Police Officer,115 PCT,05046,1,0
@@ -91617,7 +91617,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 980024,Yes,12/01/2026 09:03:25 AM,Marvin,Marte,Hispanic,Male,PO,Police Officer,013 PCT,00792,1,0
 980025,Yes,12/01/2026 09:03:25 AM,Wilberto,Martes,Hispanic,Male,PO,Police Officer,040 PCT,17765,1,0
 980026,Yes,12/01/2026 09:03:25 AM,Bradly,Martinez,Hispanic,Male,PO,Police Officer,CPK PCT,02733,1,0
-980027,Yes,12/01/2026 09:03:25 AM,Pablo,Martinez,Hispanic,Male,PO,Police Officer,TD 32,18479,0,0
+980027,Yes,12/01/2026 09:03:25 AM,Pablo,Martinez,Hispanic,Male,PO,Police Officer,TD 32,18479,1,0
 980028,Yes,12/01/2026 09:03:25 AM,Arlette,Martinezaguilar,Hispanic,Female,PO,Police Officer,102 PCT,24297,1,0
 980029,Yes,12/01/2026 09:03:25 AM,Eliezer,Martinezprince,Hispanic,Male,PO,Police Officer,033 PCT,19366,0,0
 980030,Yes,12/01/2026 09:03:25 AM,Oscar,Martinezsanchez,Hispanic,Male,PO,Police Officer,046 PCT,00394,0,0
@@ -91715,7 +91715,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 980126,Yes,12/01/2026 09:03:25 AM,Ashiq,Rahman,Asian,Male,PO,Police Officer,MTS PCT,00843,0,0
 980127,Yes,12/01/2026 09:03:25 AM,Khondoker,Raiyan,Asian,Male,PO,Police Officer,030 PCT,12526,0,0
 980128,Yes,12/01/2026 09:03:25 AM,Bryan,Ram,Asian,Male,PO,Police Officer,PSA 1,01392,0,0
-980129,Yes,12/01/2026 09:03:25 AM,Besnik,Ramadani,White,Male,PO,Police Officer,024 PCT,19486,0,0
+980129,Yes,12/01/2026 09:03:25 AM,Besnik,Ramadani,White,Male,PO,Police Officer,024 PCT,19486,1,0
 980130,Yes,12/01/2026 09:03:25 AM,Adrian,Ramales,Hispanic,Male,PO,Police Officer,PSA 2,09113,0,0
 980131,Yes,12/01/2026 09:03:25 AM,Wendoly,Ramos,Hispanic,Female,PO,Police Officer,023 PCT,16347,1,0
 980132,Yes,12/01/2026 09:03:25 AM,Pedro,Ramosflores,Hispanic,Male,PO,Police Officer,EXT LV,11277,0,0
@@ -91727,7 +91727,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 980138,Yes,12/01/2026 09:03:25 AM,Alexa,Regina,White,Female,PO,Police Officer,120 PCT,18203,0,0
 980139,No,03/03/2025 04:59:07 PM,Richard,Reid,Black,Male,PO,Police Officer,MELD,19495,0,0
 980140,Yes,12/01/2026 09:03:25 AM,Rey,Reyes,Hispanic,Male,PO,Police Officer,044 PCT,12538,2,0
-980141,Yes,12/01/2026 09:03:25 AM,Savino,Reyes,Hispanic,Male,PO,Police Officer,026 PCT,09122,1,0
+980141,Yes,12/01/2026 09:03:25 AM,Savino,Reyes,Hispanic,Male,PO,Police Officer,026 PCT,09122,2,0
 980142,Yes,12/01/2026 09:03:25 AM,Yendely,Reyes,Hispanic,Female,PO,Police Officer,049 PCT,01396,0,0
 980143,Yes,12/01/2026 09:03:25 AM,Alex,Reynolds,White,Male,PO,Police Officer,043 PCT,00849,0,0
 980144,Yes,12/01/2026 09:03:25 AM,Kevin,Richardson,White,Male,PO,Police Officer,121 PCT,01488,0,0
@@ -91739,7 +91739,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 980150,Yes,12/01/2026 09:03:25 AM,Jonathan,Robbins,White,Male,PO,Police Officer,032 PCT,03220,1,0
 980151,Yes,12/01/2026 09:03:25 AM,Stacy,Roberts,Black,Female,PO,Police Officer,060 PCT,04279,0,0
 980152,No,02/03/2025 10:54:00 AM,Trey,Robinson,Black,Male,PO,Police Officer,RTS RECRUIT,21363,0,0
-980153,Yes,12/01/2026 09:03:25 AM,Christopher,Rodriguez,Hispanic,Male,PO,Police Officer,MTN PCT,18555,1,1
+980153,Yes,12/01/2026 09:03:25 AM,Christopher,Rodriguez,Hispanic,Male,PO,Police Officer,MTN PCT,18555,2,1
 980154,Yes,12/01/2026 09:03:25 AM,Christopher,Rodriguez,Hispanic,Male,PO,Police Officer,013 PCT,19613,3,0
 980155,No,02/02/2026 11:31:25 AM,Darryel,Rodriguez,Hispanic,Male,PO,Police Officer,TD 1,03228,1,0
 980156,Yes,12/01/2026 09:03:25 AM,Diana,Rodriguez,Hispanic,Female,PO,Police Officer,MS TIMES SQ,04300,0,0
@@ -92082,7 +92082,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 980507,Yes,12/01/2026 09:03:25 AM,Keith,Dsouza,Hispanic,Male,PO,Police Officer,075 PCT,05227,0,0
 980508,Yes,12/01/2026 09:03:25 AM,Edward,Echols,Black,Male,PO,Police Officer,PSA 9,00731,0,0
 980509,Yes,12/01/2026 09:03:25 AM,Javiar,Elcock,Black,Male,PO,Police Officer,090 PCT,13592,0,0
-980510,Yes,12/01/2026 09:03:25 AM,Mohamed,Elgandi,White,Male,PO,Police Officer,019 PCT,19919,0,0
+980510,Yes,12/01/2026 09:03:25 AM,Mohamed,Elgandi,White,Male,PO,Police Officer,019 PCT,19919,1,0
 980511,Yes,12/01/2026 09:03:25 AM,James,Errico,White,Male,PO,Police Officer,025 PCT,06652,0,0
 980512,Yes,12/01/2026 09:03:25 AM,Angel,Espinal,Hispanic,Male,PO,Police Officer,084 PCT,05261,0,0
 980513,No,07/01/2026 02:27:18 PM,Alejandro,Estrada,Hispanic,Male,PO,Police Officer,068 PCT,31415,1,0
@@ -93154,7 +93154,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 981640,Yes,12/01/2026 09:03:25 AM,Abu,Nasir,Asian,Male,PO,Police Officer,PSA 9,25422,0,0
 981641,Yes,12/01/2026 09:03:25 AM,Michelle,Naspud,Hispanic,Female,PO,Police Officer,PSA 3,25835,0,0
 981642,Yes,12/01/2026 09:03:25 AM,James,Navahuerta,Hispanic,Male,PO,Police Officer,049 PCT,26564,0,0
-981643,Yes,12/01/2026 09:03:25 AM,Christian,Nedd,Black,Male,PO,Police Officer,121 PCT,07186,1,0
+981643,Yes,12/01/2026 09:03:25 AM,Christian,Nedd,Black,Male,PO,Police Officer,121 PCT,07186,2,0
 981644,Yes,12/01/2026 09:03:25 AM,Todd,Negrepont,White,Male,PO,Police Officer,013 PCT,27061,0,0
 981645,Yes,12/01/2026 09:03:25 AM,Julianne,Nelson,White,Female,PO,Police Officer,042 PCT,03976,0,0
 981647,Yes,12/01/2026 09:03:25 AM,Stanley,Ng,Asian,Male,PO,Police Officer,019 PCT,28663,0,0
@@ -93181,7 +93181,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 981668,Yes,12/01/2026 09:03:25 AM,Jaire,Olivarez,Hispanic,Female,PO,Police Officer,MTN PCT,09365,0,0
 981669,Yes,12/01/2026 09:03:25 AM,Andy,Olmedo,Hispanic,Male,PO,Police Officer,026 PCT,20558,0,0
 981671,Yes,12/01/2026 09:03:25 AM,Salih,Onbasi,White,Male,PO,Police Officer,079 PCT,24215,0,0
-981672,Yes,12/01/2026 09:03:25 AM,Muhibur,Opu,Asian,Male,PO,Police Officer,024 PCT,15396,0,0
+981672,Yes,12/01/2026 09:03:25 AM,Muhibur,Opu,Asian,Male,PO,Police Officer,024 PCT,15396,1,1
 981673,No,05/01/2026 04:31:35 PM,Sebastian,Ordonez,Hispanic,Male,PO,Police Officer,101 PCT FTU,24988,0,0
 981674,Yes,12/01/2026 09:03:25 AM,Adriana,Orellana,Hispanic,Female,PO,Police Officer,EXT LV,25428,0,0
 981675,Yes,12/01/2026 09:03:25 AM,Shania,Ormsby,Black,Female,PO,Police Officer,067 PCT,25836,0,0
@@ -93300,7 +93300,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 981793,Yes,12/01/2026 09:03:25 AM,Kende,Roberts,Black,Male,PO,Police Officer,070 PCT,27848,1,0
 981794,Yes,12/01/2026 09:03:25 AM,Mycol,Robinson,Black,Male,PO,Police Officer,EXT LV,08550,0,0
 981795,Yes,12/01/2026 09:03:25 AM,Tashea,Robinson,Black,Female,PO,Police Officer,083 PCT,28686,0,0
-981796,Yes,12/01/2026 09:03:25 AM,Yashika,Robinson,Black,Female,PO,Police Officer,PSA 3,19226,0,0
+981796,Yes,12/01/2026 09:03:25 AM,Yashika,Robinson,Black,Female,PO,Police Officer,PSA 3,19226,1,0
 981797,Yes,12/01/2026 09:03:25 AM,Justin,Robledo,Hispanic,Male,PO,Police Officer,PSA 8,02214,0,0
 981798,Yes,12/01/2026 09:03:25 AM,Kevin,Roces,Hispanic,Male,PO,Police Officer,001 PCT,05837,2,0
 981799,Yes,12/01/2026 09:03:25 AM,Anthony,Rock,White,Male,PO,Police Officer,NARCBQS,18801,0,0
@@ -93759,7 +93759,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 982286,Yes,12/01/2026 09:03:25 AM,James,Fortunato,White,Male,PO,Police Officer,049 PCT,02649,0,0
 982287,Yes,12/01/2026 09:03:25 AM,Kiera,Fortune,Black,Female,PO,Police Officer,PSA 2,03188,0,0
 982288,Yes,12/01/2026 09:03:25 AM,Emily,Franco,Hispanic,Female,PO,Police Officer,067 PCT,03369,2,0
-982289,Yes,12/01/2026 09:03:25 AM,Charles,Franzo,White,Male,PO,Police Officer,075 PCT,03575,1,0
+982289,Yes,12/01/2026 09:03:25 AM,Charles,Franzo,White,Male,PO,Police Officer,075 PCT,03575,2,0
 982290,No,10/05/2026 03:26:45 PM,Leyna,Freilich,White,Female,PO,Police Officer,BK COURT,03741,0,0
 982291,Yes,12/01/2026 09:03:25 AM,Nicholas,Galarza,Hispanic,Male,PO,Police Officer,PSA 6,06206,0,0
 982292,Yes,12/01/2026 09:03:25 AM,Brandon,Galeano,Hispanic,Male,PO,Police Officer,013 PCT,07900,0,0
@@ -93848,7 +93848,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 982382,Yes,12/01/2026 09:03:25 AM,Willsmith,Jeanmary,Black,Male,PO,Police Officer,019 PCT,21806,0,0
 982383,Yes,12/01/2026 09:03:25 AM,Reina,Jennings,Black,Female,PO,Police Officer,MS TIMES SQ,20677,1,0
 982384,Yes,12/01/2026 09:03:25 AM,Hector,Jimenez,Hispanic,Male,PO,Police Officer,MTN PCT,22303,1,0
-982385,Yes,12/01/2026 09:03:25 AM,Ileana,Jimenez,Hispanic,Female,PO,Police Officer,076 PCT,21055,0,0
+982385,Yes,12/01/2026 09:03:25 AM,Ileana,Jimenez,Hispanic,Female,PO,Police Officer,076 PCT,21055,1,0
 982387,Yes,12/01/2026 09:03:25 AM,Marcus,Johnson,Black,Male,PO,Police Officer,101 PCT,21426,0,0
 982388,Yes,12/01/2026 09:03:25 AM,Naytwaun,Johnson,Black,Male,PO,Police Officer,PSA 2,23293,0,0
 982389,Yes,12/01/2026 09:03:25 AM,Robert,Johnson,Black,Male,PO,Police Officer,TD 2,29084,1,0
@@ -95223,7 +95223,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 983857,Yes,12/01/2026 09:03:25 AM,Wajahat,Tanveer,Asian,Male,PO,Police Officer,077 PCT FTU,28718,0,0
 983858,Yes,12/01/2026 09:03:25 AM,Atta,Tariq,Asian,Male,PO,Police Officer,079 PCT FTU,31679,0,0
 983859,Yes,12/01/2026 09:03:25 AM,Noah,Taylor,White,Male,PO,Police Officer,028 PCT,07921,0,0
-983860,Yes,12/01/2026 09:03:25 AM,Ruben,Teixeira,White,Male,PO,Police Officer,PSA 3,00635,0,0
+983860,Yes,12/01/2026 09:03:25 AM,Ruben,Teixeira,White,Male,PO,Police Officer,PSA 3,00635,1,0
 983861,Yes,12/01/2026 09:03:25 AM,John,Tejada,Hispanic,Male,PO,Police Officer,075 PCT FTU,24598,0,0
 983862,Yes,12/01/2026 09:03:25 AM,Diana,Tejeda,Hispanic,Female,PO,Police Officer,067 PCT,23924,0,0
 983863,No,02/02/2026 11:31:25 AM,Eniola,Tellez,Black,Female,PO,Police Officer,RTS RECRUIT,23990,0,0
@@ -95627,7 +95627,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 984277,Yes,12/01/2026 09:03:25 AM,Makayla,Eldridge,Black,Female,PO,Police Officer,032 PCT FTU,07405,0,0
 984278,Yes,12/01/2026 09:03:25 AM,Rubens,Elie,Black,Male,PO,Police Officer,113 PCT FTU,07592,0,0
 984279,Yes,12/01/2026 09:03:25 AM,Justyn,Ellam,Hispanic,Male,PO,Police Officer,060 PCT FTU,02109,0,0
-984280,Yes,12/01/2026 09:03:25 AM,Jesus,Ellerby,Black,Male,PO,Police Officer,073 PCT FTU,04139,0,0
+984280,Yes,12/01/2026 09:03:25 AM,Jesus,Ellerby,Black,Male,PO,Police Officer,073 PCT FTU,04139,1,0
 984281,Yes,12/01/2026 09:03:25 AM,Abdel,Elshemy,Black,Male,PO,Police Officer,120 PCT FTU,01586,0,0
 984282,Yes,12/01/2026 09:03:25 AM,Hassan,Eltabiegooma,White,Male,PO,Police Officer,040 PCT FTU,03453,0,0
 984283,Yes,12/01/2026 09:03:25 AM,Abdelghany,Emam,White,Male,PO,Police Officer,041 PCT FTU,05753,0,0
@@ -95661,7 +95661,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 984312,No,06/01/2026 10:29:07 AM,Slims,Florentino,Hispanic,Female,PO,Police Officer,RTS RECRUIT,02164,0,0
 984313,Yes,12/01/2026 09:03:25 AM,Erick,Flores,Hispanic,Male,PO,Police Officer,070 PCT FTU,19647,0,0
 984314,Yes,12/01/2026 09:03:25 AM,Matthew,Flores,Hispanic,Male,PO,Police Officer,043 PCT FTU,07980,0,0
-984315,Yes,12/01/2026 09:03:25 AM,Michael,Flores,Hispanic,Male,PO,Police Officer,073 PCT FTU,03523,0,0
+984315,Yes,12/01/2026 09:03:25 AM,Michael,Flores,Hispanic,Male,PO,Police Officer,073 PCT FTU,03523,1,0
 984316,Yes,12/01/2026 09:03:25 AM,Rachell,Flores,Hispanic,Female,PO,Police Officer,075 PCT FTU,20026,0,0
 984317,Yes,12/01/2026 09:03:25 AM,Jairo,Floreslopez,Hispanic,Male,PO,Police Officer,PSA 7 FTU,01759,0,0
 984318,Yes,12/01/2026 09:03:25 AM,Larry,Flunory,Black,Male,PO,Police Officer,073 PCT FTU,01964,0,0
@@ -95704,7 +95704,7 @@ Tax ID,Active Per Last Reported Status,Last Reported Active Date,Officer First N
 984356,Yes,12/01/2026 09:03:25 AM,Ganesh,Gokhul,Black,Male,PO,Police Officer,046 PCT FTU,06810,0,0
 984357,Yes,12/01/2026 09:03:25 AM,Sean,Goldrick,White,Male,PO,Police Officer,109 PCT FTU,06979,0,0
 984358,Yes,12/01/2026 09:03:25 AM,Jaylene,Gomez,Hispanic,Female,PO,Police Officer,120 PCT FTU,14844,0,0
-984359,Yes,12/01/2026 09:03:25 AM,Jose,Gomez,Hispanic,Male,PO,Police Officer,073 PCT FTU,07190,1,0
+984359,Yes,12/01/2026 09:03:25 AM,Jose,Gomez,Hispanic,Male,PO,Police Officer,073 PCT FTU,07190,2,0
 984360,Yes,12/01/2026 09:03:25 AM,Stephanie,Gomezminquini,Hispanic,Female,PO,Police Officer,PSA 2 FTU,07436,0,0
 984362,Yes,12/01/2026 09:03:25 AM,Malvin,Gomezsantos,Hispanic,Male,PO,Police Officer,PSA 8 FTU,01769,0,0
 984363,Yes,12/01/2026 09:03:25 AM,Arian,Gonzalezfeliz,Hispanic,Male,PO,Police Officer,083 PCT FTU,01967,0,0

@@ -2095604,144 +2095604,6 @@
     "board_disposition": "Unfounded"
   },
   {
-    "officer_id": "946365",
-    "complaint_id": "202503665",
-    "complaint_date": "2025-04-08",
-    "fado_type": "Abuse of Authority",
-    "allegation": "Frisk",
-    "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "Command Discipline - B",
-    "penalty_desc": "Command Discipline - B (Vacation: 1 day) / Formalized Training"
-  },
-  {
-    "officer_id": "946365",
-    "complaint_id": "202503665",
-    "complaint_date": "2025-04-08",
-    "fado_type": "Abuse of Authority",
-    "allegation": "Question",
-    "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "Command Discipline - B",
-    "penalty_desc": "Command Discipline - B (Vacation: 1 day) / Formalized Training"
-  },
-  {
-    "officer_id": "949582",
-    "complaint_id": "202503665",
-    "complaint_date": "2025-04-08",
-    "fado_type": "Abuse of Authority",
-    "allegation": "Frisk",
-    "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
-  },
-  {
-    "officer_id": "949582",
-    "complaint_id": "202503665",
-    "complaint_date": "2025-04-08",
-    "fado_type": "Abuse of Authority",
-    "allegation": "Frisk",
-    "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
-  },
-  {
-    "officer_id": "949582",
-    "complaint_id": "202503665",
-    "complaint_date": "2025-04-08",
-    "fado_type": "Abuse of Authority",
-    "allegation": "Frisk",
-    "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
-  },
-  {
-    "officer_id": "949582",
-    "complaint_id": "202503665",
-    "complaint_date": "2025-04-08",
-    "fado_type": "Abuse of Authority",
-    "allegation": "Question",
-    "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
-  },
-  {
-    "officer_id": "949582",
-    "complaint_id": "202503665",
-    "complaint_date": "2025-04-08",
-    "fado_type": "Abuse of Authority",
-    "allegation": "Racial Profiling (Race)",
-    "board_disposition": "Substantiated (Charges)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
-  },
-  {
-    "officer_id": "949582",
-    "complaint_id": "202503665",
-    "complaint_date": "2025-04-08",
-    "fado_type": "Abuse of Authority",
-    "allegation": "Search (of person)",
-    "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
-  },
-  {
-    "officer_id": "949582",
-    "complaint_id": "202503665",
-    "complaint_date": "2025-04-08",
-    "fado_type": "Abuse of Authority",
-    "allegation": "Search (of person)",
-    "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
-  },
-  {
-    "officer_id": "949582",
-    "complaint_id": "202503665",
-    "complaint_date": "2025-04-08",
-    "fado_type": "Abuse of Authority",
-    "allegation": "Search (of person)",
-    "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
-  },
-  {
-    "officer_id": "949582",
-    "complaint_id": "202503665",
-    "complaint_date": "2025-04-08",
-    "fado_type": "Abuse of Authority",
-    "allegation": "Stop",
-    "board_disposition": "Unable to Determine"
-  },
-  {
-    "officer_id": "949582",
-    "complaint_id": "202503665",
-    "complaint_date": "2025-04-08",
-    "fado_type": "Abuse of Authority",
-    "allegation": "Threat of arrest",
-    "board_disposition": "Substantiated (Command Discipline B)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
-  },
-  {
-    "officer_id": "949582",
-    "complaint_id": "202503665",
-    "complaint_date": "2025-04-08",
-    "fado_type": "Force",
-    "allegation": "Physical force",
-    "board_disposition": "Substantiated (Command Discipline B)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
-  },
-  {
-    "officer_id": "979845",
-    "complaint_id": "202503665",
-    "complaint_date": "2025-04-08",
-    "fado_type": "Force",
-    "allegation": "Physical force",
-    "board_disposition": "Substantiated (Command Discipline B)",
-    "nypd_disposition": "No Disciplinary Action-DUP",
-    "penalty_desc": "No penalty"
-  },
-  {
     "officer_id": "943934",
     "complaint_id": "202503671",
     "complaint_date": "2025-03-19",
@@ -2119202,8 +2119064,8 @@
     "fado_type": "Force",
     "allegation": "Physical force",
     "board_disposition": "Substantiated (Command Discipline B)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "nypd_disposition": "No Disciplinary Action-DUP",
+    "penalty_desc": "No penalty"
   },
   {
     "officer_id": "980769",
@@ -2122065,9 +2121927,7 @@
     "complaint_date": "2025-06-15",
     "fado_type": "Force",
     "allegation": "Physical force",
-    "board_disposition": "Substantiated (Command Discipline B)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "board_disposition": "Substantiated (Command Discipline B)"
   },
   {
     "officer_id": "979752",

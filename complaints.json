@@ -1785978,8 +1785978,8 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Threat of force (verbal or physical)",
     "board_disposition": "Substantiated (Command Discipline B)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "nypd_disposition": "APU Guilty",
+    "penalty_desc": "Forfeit vacation 13 days"
   },
   {
     "officer_id": "930874",
@@ -1785988,8 +1785988,8 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Unlawful Summons",
     "board_disposition": "Substantiated (Charges)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "nypd_disposition": "APU Guilty",
+    "penalty_desc": "Forfeit vacation 13 days"
   },
   {
     "officer_id": "945867",
@@ -1906429,8 +1906429,8 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Unlawful Summons",
     "board_disposition": "Substantiated (Charges)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "nypd_disposition": "APU Guilty",
+    "penalty_desc": "Forfeit vacation 13 days"
   },
   {
     "officer_id": "930874",
@@ -1906439,8 +1906439,8 @@
     "fado_type": "Abuse of Authority",
     "allegation": "Vehicle search",
     "board_disposition": "Substantiated (Command Discipline A)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "nypd_disposition": "APU Guilty",
+    "penalty_desc": "Forfeit vacation 13 days"
   },
   {
     "officer_id": "930874",
@@ -1906449,8 +1906449,8 @@
     "fado_type": "Force",
     "allegation": "Physical force",
     "board_disposition": "Substantiated (Command Discipline B)",
-    "nypd_disposition": "APU - Decision Pending",
-    "penalty_desc": "APU - Decision Pending"
+    "nypd_disposition": "APU Guilty",
+    "penalty_desc": "Forfeit vacation 13 days"
   },
   {
     "officer_id": "930874",
@@ -2115478,7 +2115478,9 @@
     "complaint_date": "2025-04-28",
     "fado_type": "Abuse of Authority",
     "allegation": "Search (of person)",
-    "board_disposition": "Substantiated (Formalized Training)"
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "Formalized Training",
+    "penalty_desc": "Formalized Training"
   },
   {
     "officer_id": "935991",
@@ -2118430,7 +2118432,9 @@
     "complaint_date": "2025-06-13",
     "fado_type": "Abuse of Authority",
     "allegation": "Failure to provide RTKA card",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - A",
+    "penalty_desc": "Command Discipline - A (Vacation: 1 day)"
   },
   {
     "officer_id": "977978",
@@ -2118454,7 +2118458,9 @@
     "complaint_date": "2025-06-13",
     "fado_type": "Abuse of Authority",
     "allegation": "Failure to provide RTKA card",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - A",
+    "penalty_desc": "Command Discipline - A (Vacation: 1 day)"
   },
   {
     "officer_id": "978072",
@@ -2118576,7 +2118582,9 @@
     "complaint_date": "2025-06-13",
     "fado_type": "Abuse of Authority",
     "allegation": "Failure to Explain",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - B",
+    "penalty_desc": "Command Discipline - B (Vacation: 3 days) / Formalized Training"
   },
   {
     "officer_id": "949822",
@@ -2118584,7 +2118592,9 @@
     "complaint_date": "2025-06-13",
     "fado_type": "Abuse of Authority",
     "allegation": "Frisk",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - B",
+    "penalty_desc": "Command Discipline - B (Vacation: 3 days) / Formalized Training"
   },
   {
     "officer_id": "949822",
@@ -2118608,7 +2118618,9 @@
     "complaint_date": "2025-06-13",
     "fado_type": "Abuse of Authority",
     "allegation": "Vehicle search",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - B",
+    "penalty_desc": "Command Discipline - B (Vacation: 3 days) / Formalized Training"
   },
   {
     "officer_id": "949822",
@@ -2118624,7 +2118636,9 @@
     "complaint_date": "2025-06-13",
     "fado_type": "Abuse of Authority",
     "allegation": "Frisk",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - B",
+    "penalty_desc": "Command Discipline - B (Vacation: 1 day) / Formalized Training"
   },
   {
     "officer_id": "952181",
@@ -2118632,7 +2118646,9 @@
     "complaint_date": "2025-06-13",
     "fado_type": "Abuse of Authority",
     "allegation": "Improper use of body-worn camera",
-    "board_disposition": "Substantiated (Formalized Training)"
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "Command Discipline - B",
+    "penalty_desc": "Command Discipline - B (Vacation: 1 day) / Formalized Training"
   },
   {
     "officer_id": "952181",
@@ -2118648,7 +2118664,9 @@
     "complaint_date": "2025-06-13",
     "fado_type": "Abuse of Authority",
     "allegation": "Search (of person)",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - B",
+    "penalty_desc": "Command Discipline - B (Vacation: 1 day) / Formalized Training"
   },
   {
     "officer_id": "952181",
@@ -2119512,7 +2119530,9 @@
     "complaint_date": "2025-06-15",
     "fado_type": "Abuse of Authority",
     "allegation": "Refusal to process civilian complaint",
-    "board_disposition": "Substantiated (Command Discipline B)"
+    "board_disposition": "Substantiated (Command Discipline B)",
+    "nypd_disposition": "Command Discipline - B",
+    "penalty_desc": "Command Discipline - B (Formalized Training)"
   },
   {
     "officer_id": "970658",
@@ -2123680,7 +2123700,9 @@
     "complaint_date": "2025-06-26",
     "fado_type": "Abuse of Authority",
     "allegation": "Refusal to obtain medical treatment",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
   },
   {
     "officer_id": "953298",
@@ -2123688,7 +2123710,9 @@
     "complaint_date": "2025-06-26",
     "fado_type": "Discourtesy",
     "allegation": "Word",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "APU - Decision Pending",
+    "penalty_desc": "APU - Decision Pending"
   },
   {
     "officer_id": "971639",
@@ -2126582,7 +2126606,9 @@
     "complaint_date": "2025-07-04",
     "fado_type": "Discourtesy",
     "allegation": "Word",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - A",
+    "penalty_desc": "Command Discipline - A (Vacation: 1 day)"
   },
   {
     "officer_id": "940030",
@@ -2130107,7 +2130133,9 @@
     "complaint_date": "2025-05-11",
     "fado_type": "Abuse of Authority",
     "allegation": "Failure to provide RTKA card",
-    "board_disposition": "Substantiated (Formalized Training)"
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "Formalized Training",
+    "penalty_desc": "Formalized Training"
   },
   {
     "officer_id": "942541",
@@ -2130115,7 +2130143,9 @@
     "complaint_date": "2025-05-11",
     "fado_type": "Abuse of Authority",
     "allegation": "Refusal to provide name",
-    "board_disposition": "Substantiated (Formalized Training)"
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "Formalized Training",
+    "penalty_desc": "Formalized Training"
   },
   {
     "officer_id": "942541",
@@ -2130123,7 +2130153,9 @@
     "complaint_date": "2025-05-11",
     "fado_type": "Abuse of Authority",
     "allegation": "Refusal to provide shield number",
-    "board_disposition": "Substantiated (Formalized Training)"
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "Formalized Training",
+    "penalty_desc": "Formalized Training"
   },
   {
     "officer_id": "960823",
@@ -2130131,7 +2130163,9 @@
     "complaint_date": "2025-05-11",
     "fado_type": "Abuse of Authority",
     "allegation": "Search (of person)",
-    "board_disposition": "Substantiated (Formalized Training)"
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "Formalized Training",
+    "penalty_desc": "Formalized Training"
   },
   {
     "officer_id": "960823",
@@ -2130155,7 +2130189,9 @@
     "complaint_date": "2025-05-11",
     "fado_type": "Abuse of Authority",
     "allegation": "Failure to provide RTKA card",
-    "board_disposition": "Substantiated (Formalized Training)"
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "Formalized Training",
+    "penalty_desc": "Formalized Training"
   },
   {
     "officer_id": "974888",
@@ -2130163,7 +2130199,9 @@
     "complaint_date": "2025-05-11",
     "fado_type": "Abuse of Authority",
     "allegation": "Refusal to provide name",
-    "board_disposition": "Substantiated (Formalized Training)"
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "Formalized Training",
+    "penalty_desc": "Formalized Training"
   },
   {
     "officer_id": "974888",
@@ -2130171,7 +2130209,9 @@
     "complaint_date": "2025-05-11",
     "fado_type": "Abuse of Authority",
     "allegation": "Refusal to provide shield number",
-    "board_disposition": "Substantiated (Formalized Training)"
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "Formalized Training",
+    "penalty_desc": "Formalized Training"
   },
   {
     "officer_id": "973569",
@@ -2130443,7 +2130483,9 @@
     "complaint_date": "2025-06-13",
     "fado_type": "Abuse of Authority",
     "allegation": "Vehicle search",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - A",
+    "penalty_desc": "Command Discipline - A (Vacation: 1 day)"
   },
   {
     "officer_id": "976617",
@@ -2130451,7 +2130493,9 @@
     "complaint_date": "2025-06-13",
     "fado_type": "Abuse of Authority",
     "allegation": "Vehicle search",
-    "board_disposition": "Substantiated (Command Discipline A)"
+    "board_disposition": "Substantiated (Command Discipline A)",
+    "nypd_disposition": "Command Discipline - A",
+    "penalty_desc": "Command Discipline - A (Vacation: 1 day)"
   },
   {
     "officer_id": "976617",
@@ -2130467,7 +2130511,9 @@
     "complaint_date": "2025-06-13",
     "fado_type": "Abuse of Authority",
     "allegation": "Improper use of body-worn camera",
-    "board_disposition": "Substantiated (Formalized Training)"
+    "board_disposition": "Substantiated (Formalized Training)",
+    "nypd_disposition": "Formalized Training",
+    "penalty_desc": "Formalized Training"
   },
   {
     "officer_id": "976822",
@@ -2194019,6 +2194065,30 @@
     "fado_type": "Force",
     "allegation": "Physical force",
     "board_disposition": "Closed - Pending Litigation"
+  },
+  {
+    "officer_id": "964447",
+    "complaint_id": "202611058",
+    "complaint_date": "2026-09-24",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Frisk",
+    "board_disposition": "Complaint Withdrawn"
+  },
+  {
+    "officer_id": "964447",
+    "complaint_id": "202611058",
+    "complaint_date": "2026-09-24",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Stop",
+    "board_disposition": "Complaint Withdrawn"
+  },
+  {
+    "officer_id": "979343",
+    "complaint_id": "202611058",
+    "complaint_date": "2026-09-24",
+    "fado_type": "Abuse of Authority",
+    "allegation": "Frisk",
+    "board_disposition": "Complaint Withdrawn"
   },
   {
     "officer_id": "950796",
